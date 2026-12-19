@@ -33,11 +33,25 @@
 
 ---
 
+## 演示视频
+
+| 版本 | 时长 | 大小 | 在线观看 / 下载 |
+| :--- | :---: | :---: | :--- |
+| **精简快览版** | 26s | 2.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_26s.mp4) |
+| **标准讲解版** | 2m35s | 4.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_2m35s.mp4) |
+| **全功能完整版** | 5m28s | 9.9 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_5m28s.mp4) |
+
+---
+
 ## 界面预览
 
-| 首页书城 | 书架 | 小说阅读 | 装扮中心 |
+| 首页聚合书城 | 拾卷书房 · 书架 | 纯净阅读体验 | 排版工坊 |
 | :---: | :---: | :---: | :---: |
-| ![首页书城](screenshots/01_home_bookmall.png) | ![书架](screenshots/02_bookshelf.png) | ![小说阅读](screenshots/03_novel_reader.png) | ![装扮中心](screenshots/09_appearance_center.png) |
+| ![首页聚合书城](screenshots/03_home_bookmall.png) | ![拾卷书房 · 书架](screenshots/07_bookshelf.png) | ![纯净阅读体验](screenshots/10_clean_reader.png) | ![排版工坊](screenshots/14_typography_panel.png) |
+
+| 宣纸风金句卡片 | 听书与伴读 BGM | 8 套主题装扮 | 一键全量搬家 |
+| :---: | :---: | :---: | :---: |
+| ![宣纸风金句卡片](screenshots/18_quote_card.png) | ![听书与伴读 BGM](screenshots/19_audio_bgm.png) | ![8 套主题装扮](screenshots/22_appearance_themes.png) | ![一键全量搬家](screenshots/29_full_backup.png) |
 
 ---
 

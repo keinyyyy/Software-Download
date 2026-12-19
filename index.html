@@ -353,6 +353,55 @@
       color: var(--ink-secondary);
     }
 
+    /* Videos */
+    .video-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .video-tab {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink-secondary);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .video-tab:hover { border-color: var(--accent); color: var(--ink); }
+    .video-tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .video-stage {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #141210;
+      display: flex;
+      justify-content: center;
+    }
+    .video-stage video {
+      display: block;
+      width: 100%;
+      max-height: 540px;
+      background: #141210;
+    }
+    .video-meta {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
     /* Screenshots */
     .gallery {
       display: grid;
@@ -494,7 +543,7 @@
         version: "ke-2.3.4",
         tag: "folio-ke-2.3.4",
         icon: "folio/icon.png",
-        heroImage: "folio/screenshots/03_novel_reader.png",
+        heroImage: "folio/screenshots/03_home_bookmall.png",
         tagline: "零广告、零账号、纯本地优先的三合一数字书房阅读器，集小说、漫画、听书于一体，专注干净沉浸的阅读体验。",
         badges: [
           { text: "正式签名版", ok: true },
@@ -549,11 +598,41 @@
             desc: "在「我的 → 一键全量搬家」导出备份包，即可带走书架、进度、书源、本地书籍、字体与封面壁纸；另支持 WebDAV 加密同步。"
           }
         ],
+        videos: [
+          {
+            id: "quick",
+            label: "精简快览版 · 26s",
+            desc: "26 秒快速浏览核心界面与阅读体验（2.2 MB）",
+            src: "folio/videos/folio_ke234_26s.mp4",
+            poster: "folio/screenshots/03_home_bookmall.png",
+            size: "2.2 MB"
+          },
+          {
+            id: "standard",
+            label: "标准讲解版 · 2m35s",
+            desc: "2 分 35 秒完整介绍书城、阅读、听书与换机功能（4.4 MB）",
+            src: "folio/videos/folio_ke234_2m35s.mp4",
+            poster: "folio/screenshots/10_clean_reader.png",
+            size: "4.4 MB"
+          },
+          {
+            id: "full",
+            label: "全功能完整版 · 5m28s",
+            desc: "5 分 28 秒逐项演示全部核心功能与设置细节（9.9 MB）",
+            src: "folio/videos/folio_ke234_5m28s.mp4",
+            poster: "folio/screenshots/22_appearance_themes.png",
+            size: "9.9 MB"
+          }
+        ],
         screenshots: [
-          { src: "folio/screenshots/01_home_bookmall.png", caption: "首页书城" },
-          { src: "folio/screenshots/02_bookshelf.png", caption: "书架管理" },
-          { src: "folio/screenshots/03_novel_reader.png", caption: "沉浸阅读" },
-          { src: "folio/screenshots/09_appearance_center.png", caption: "装扮中心" }
+          { src: "folio/screenshots/03_home_bookmall.png", caption: "首页聚合书城" },
+          { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 书架" },
+          { src: "folio/screenshots/10_clean_reader.png", caption: "纯净阅读体验" },
+          { src: "folio/screenshots/14_typography_panel.png", caption: "排版工坊" },
+          { src: "folio/screenshots/18_quote_card.png", caption: "宣纸风金句卡片" },
+          { src: "folio/screenshots/19_audio_bgm.png", caption: "听书与伴读 BGM" },
+          { src: "folio/screenshots/22_appearance_themes.png", caption: "8 套主题装扮" },
+          { src: "folio/screenshots/29_full_backup.png", caption: "一键全量搬家" }
         ],
         tips: [
           "不确定手机架构时，直接点击上方「下载推荐版（arm64-v8a）」即可；极少数老旧手机再选择 armeabi-v7a。",
@@ -704,6 +783,25 @@
           </div>
         </section>
 
+        ${app.videos && app.videos.length ? `
+        <section class="section-card" id="videos">
+          <h2 class="section-title">演示视频</h2>
+          <p class="section-sub">切换不同版本在线预览新版 <code>${app.version}</code> 实际界面与功能流程。</p>
+          <div class="video-tabs" id="videoTabs">
+            ${app.videos.map((v, i) => `
+              <button class="video-tab ${i === 0 ? "active" : ""}" data-video-idx="${i}">${v.label}</button>
+            `).join("")}
+          </div>
+          <div class="video-stage">
+            <video id="demoVideo" controls playsinline preload="metadata" poster="${app.videos[0].poster}" src="${app.videos[0].src}"></video>
+          </div>
+          <div class="video-meta">
+            <span id="demoVideoDesc">${app.videos[0].desc}</span>
+            <a id="demoVideoDl" class="btn btn-secondary btn-sm" href="${app.videos[0].src}" download>下载视频（${app.videos[0].size}）</a>
+          </div>
+        </section>
+        ` : ""}
+
         <section class="section-card">
           <h2 class="section-title">界面预览</h2>
           <p class="section-sub">点击任意截图可放大查看。</p>
@@ -732,6 +830,27 @@
       document.querySelectorAll("[data-preview]").forEach(el => {
         el.addEventListener("click", () => openLightbox(el.dataset.preview));
       });
+      if (app.videos && app.videos.length) {
+        const videoEl = document.getElementById("demoVideo");
+        const descEl = document.getElementById("demoVideoDesc");
+        const dlEl = document.getElementById("demoVideoDl");
+        document.querySelectorAll("[data-video-idx]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.videoIdx);
+            const v = app.videos[idx];
+            if (!v || !videoEl) return;
+            document.querySelectorAll("[data-video-idx]").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            videoEl.pause();
+            videoEl.poster = v.poster;
+            videoEl.src = v.src;
+            videoEl.load();
+            descEl.textContent = v.desc;
+            dlEl.href = v.src;
+            dlEl.textContent = `下载视频（${v.size}）`;
+          });
+        });
+      }
     }
 
     const initialId = (location.hash || "").replace("#", "") || APPS[0].id;
