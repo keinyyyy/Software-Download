@@ -11,7 +11,7 @@
 
 | 软件 | 简介 | 当前版本 | 平台 | 说明与下载 |
 | :--- | :--- | :---: | :---: | :--- |
-| **[拾卷 · Folio](folio/)** | 零广告、零账号、纯本地优先的三合一数字书房阅读器（小说 + 漫画 + 听书） | `ke-2.3.4` | Android | [详情介绍](folio/) · [下载正式版](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.4) |
+| **[拾卷 · Folio](folio/)** | 零广告、零账号、纯本地优先的三合一数字书房阅读器（小说 + 漫画 + 听书） | `ke-2.3.4` | Android | [详情介绍](folio/) · [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iEUsr4k9guwh) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.4) |
 
 ---
 

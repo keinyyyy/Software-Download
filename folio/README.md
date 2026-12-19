@@ -7,6 +7,7 @@
 **零广告、零账号、纯本地优先的三合一数字书房阅读器**，集**小说、漫画、听书**于一体，专注干净沉浸的阅读体验。
 
 - **网页一键下载**：https://keinyyyy.github.io/Software-Download/#folio
+- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/iEUsr4k9guwh（提取码：**`2222`**）
 - **GitHub Releases**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.4
 
 ---

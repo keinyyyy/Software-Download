@@ -522,7 +522,7 @@
 
     <footer>
       <p>所有安装包均为正式签名版本，直接来自 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链分发。</p>
-      <p>若国内网络直连较慢，可依次尝试「备用加速 1 / 2 / 3」（分别对应 <code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>，下载后建议核对 MD5）。</p>
+      <p>国内用户优先推荐使用蓝奏云高速分流；海外或需要直接拉取原文件时可使用 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 直链或「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）。</p>
     </footer>
   </div>
 
@@ -556,6 +556,12 @@
           { text: "零广告 · 零账号", ok: true }
         ],
         readmeUrl: "https://github.com/keinyyyy/Software-Download/tree/main/folio",
+        lanzou: {
+          label: "蓝奏云高速下载",
+          url: "https://kein2.lanzouw.com/iEUsr4k9guwh",
+          code: "2222",
+          note: "国内推荐 · 满速免登录 · 若下载后后缀为 .apk.1 或 .zip 请重命名/解压安装"
+        },
         apks: [
           {
             arch: "arm64-v8a",
@@ -661,8 +667,9 @@
     }
 
     function copyText(text) {
+      const display = text.length > 12 ? text.slice(0, 12) + "..." : text;
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(() => showToast("已复制：" + text.slice(0, 12) + "..."));
+        navigator.clipboard.writeText(text).then(() => showToast("已复制：" + display));
       } else {
         const ta = document.createElement("textarea");
         ta.value = text;
@@ -670,7 +677,7 @@
         ta.select();
         document.execCommand("copy");
         document.body.removeChild(ta);
-        showToast("已复制校验值");
+        showToast("已复制：" + display);
       }
     }
 
@@ -729,15 +736,27 @@
             </div>
             <p class="tagline">${app.tagline}</p>
             <div class="primary-actions">
+              ${app.lanzou ? `
+              <a class="btn btn-primary" href="${app.lanzou.url}" target="_blank" rel="noopener">
+                ${app.lanzou.label}（密码 ${app.lanzou.code}）
+              </a>
+              <button class="btn btn-secondary" type="button" data-copy="${app.lanzou.code}">
+                复制提取码 ${app.lanzou.code}
+              </button>
+              <a class="btn btn-secondary" href="${primaryUrl}" rel="noopener">
+                GitHub 直链（${primary.arch}）
+              </a>
+              ` : `
               <a class="btn btn-primary" href="${primaryUrl}" rel="noopener">
                 下载推荐版（${primary.arch} · ${primary.size}）
               </a>
               <a class="btn btn-secondary" href="${primaryAccel}" rel="noopener">
                 国内备用加速
               </a>
+              `}
             </div>
             <div class="download-meta">
-              直链来源：GitHub Releases（<code>${app.tag}</code>）· 不限速 · <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">查看详细介绍</a>
+              ${app.lanzou ? `<strong>国内优先推荐蓝奏云</strong>（提取码 <code>${app.lanzou.code}</code>） · ` : ""}直链备份：GitHub Releases（<code>${app.tag}</code>）· <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">查看详细介绍</a>
             </div>
           </div>
           <div class="hero-preview">
@@ -750,6 +769,21 @@
         <section class="section-card" id="downloads">
           <h2 class="section-title">全部架构安装包</h2>
           <p class="section-sub">请根据设备架构选择对应 APK，下载后可核对 MD5 校验值确保文件完整未被篡改。</p>
+          ${app.lanzou ? `
+          <div class="apk-row recommended" style="margin-bottom:14px;">
+            <div>
+              <div class="apk-name">
+                <span>国内高速分流 · 蓝奏云</span>
+                <span class="badge ok">国内推荐</span>
+              </div>
+              <div class="apk-desc">提取码：<strong><code>${app.lanzou.code}</code></strong><button class="copy-btn" data-copy="${app.lanzou.code}">复制</button> · 适合国内网络满速下载（免登录）</div>
+            </div>
+            <div class="apk-size">不限速</div>
+            <div class="apk-actions">
+              <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">打开蓝奏云</a>
+            </div>
+          </div>
+          ` : ""}
           <div class="apk-list">
             ${app.apks.map(apk => {
               const url = releaseUrl(app.tag, apk.file);
