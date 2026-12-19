@@ -522,7 +522,7 @@
 
     <footer>
       <p>所有安装包均为正式签名版本，直接来自 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链分发。</p>
-      <p>若国内网络直连较慢，可点击下载按钮旁的「备用加速」（通过公共代理转发原官方文件，下载后建议核对 MD5）。</p>
+      <p>若国内网络直连较慢，可依次尝试「备用加速 1 / 2 / 3」（分别对应 <code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>，下载后建议核对 MD5）。</p>
     </footer>
   </div>
 
@@ -534,7 +534,12 @@
   <script>
     // 后续新增软件时，只需在此数组中追加一项即可
     const REPO = "keinyyyy/Software-Download";
-    const ACCEL_PREFIX = "https://ghfast.top/";
+    const ACCEL_MIRRORS = [
+      { label: "备用加速 1", prefix: "https://gh-proxy.com/" },
+      { label: "备用加速 2", prefix: "https://cdn.gh-proxy.com/" },
+      { label: "备用加速 3", prefix: "https://gh-proxy.org/" }
+    ];
+    const ACCEL_PREFIX = ACCEL_MIRRORS[0].prefix;
 
     const APPS = [
       {
@@ -762,7 +767,7 @@
                   <div class="apk-size">${apk.size}</div>
                   <div class="apk-actions">
                     <a class="btn btn-primary btn-sm" href="${url}" rel="noopener">官方直链</a>
-                    <a class="btn btn-secondary btn-sm" href="${accel}" rel="noopener">备用加速</a>
+                    ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + url}" rel="noopener">${m.label}</a>`).join("")}
                   </div>
                 </div>
               `;
