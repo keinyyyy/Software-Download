@@ -1,36 +1,107 @@
 # 拾卷 · Folio
 
-![Version](https://img.shields.io/badge/version-ke--2.3.4-6B5B45)
-![Platform](https://img.shields.io/badge/platform-Android-3DDC84)
+![Version](https://img.shields.io/badge/version-ke--2.3.5-6B5B45)
+![Android](https://img.shields.io/badge/Android-正式签名加固版-3DDC84)
+![iOS](https://img.shields.io/badge/iOS-ke--2.3.5%20最终纪念版-8A5A19)
 ![Ad-Free](https://img.shields.io/badge/纯净体验-零广告%20%C2%B7%20零账号-5C7C6B)
 
-**零广告、零账号、纯本地优先的三合一数字书房阅读器**，集**小说、漫画、听书**于一体，专注干净沉浸的阅读体验。
+**零广告、零账号、纯本地优先的三合一数字书房阅读器**，集**小说、漫画、听书、开放文学与期刊杂志**于一体，专注干净沉浸的阅读体验。
 
-- **网页一键下载**：https://keinyyyy.github.io/Software-Download/#folio
-- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/iEUsr4k9guwh（提取码：**`2222`**）
-- **GitHub Releases**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.4
+- **公开下载页**：https://keinyyyy.github.io/Software-Download/
+- **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
+- **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
+- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）
+- **历史版本归档**：https://github.com/keinyyyy/Software-Download/releases
 
 ---
 
-## 核心功能
+## `ke-2.3.5`（`2.3.5+11`）更新日志
 
-### 三合一阅读体验
-- **小说阅读器**：支持仿真、覆盖、滑动、滚动与墨水屏 5 种翻页模式，中文避头尾精致排版与横屏双栏阅读。
-- **漫画阅读器**：支持条漫、左翻、右翻、双页 4 种浏览模式，提供缩放锁定与白边裁剪。
-- **听书模式**：内置多种语音朗读方案（Edge TTS / 系统 TTS / HTTP TTS）、伴读氛围 BGM、睡眠定时与侧边悬浮书签。
+> 发布日期：2026-12-24 · 相比 `ke-2.3.4` 正式版主要更新：
 
-### 书源与内容管理
-- **书源生态**：兼容主流 JSON 书源规则，支持净化替换、正文正则高亮、划词词典、坏章校验与自动换源。
-- **书架与养肥区**：支持自定义书架分组、养肥区囤章提醒、阅读统计与局域网无线传书。
-- **本地多格式支持**：支持 TXT / EPUB / DOCX / CBZ / ZIP 本地导入，以及 TXT / EPUB 电子书导出。
+1. **局域网扫码直连**：新增纯 Dart 零依赖二维码生成组件，在「我的 → 局域网传书」直接展示可扫码二维码，并支持多网卡 IP 一键切换。
+2. **局域网 Web 管理台升级为四标签页**：电脑浏览器支持拖拽传 TXT / EPUB，新增**书源读取 / 编辑保存 / 启停 / 删除 / 批量测速**、**未保存草稿全链路实时调试**（搜书 → 详情 → 目录 → 正文）以及**一键备份导出 / 恢复**。
+3. **iOS 原生能力对齐与最终纪念版留档**：补齐屏幕常亮、窗口亮度保存/恢复、真实电量读取、Keychain 安全存储与局域网权限说明，并在 macOS 云端首次实编产出 `Folio-ke-2.3.5-ios-unsigned.ipa`。
+4. **Android 加固发版与命名规范统一**：7 份内置资产经 AES-256-GCM 加密 + V2 正式签名 + 零明文泄漏校验通过；全部安装包统一带上版本号，便于识别与留存。
+5. **回归测试与文档同步**：`flutter analyze` 0 issues、159/159 单元与组件测试全部通过，同步更新使用手册与归档说明。
 
-### 个性化与装扮
-- 内置 8 套主题配色（宣纸素雅 / 青瓷微澜 / 经典棕色 / 典雅蓝 / 黑白素雅 / 星夜深炭 / A屏纯墨 / 墨水纯白）。
-- 支持自定义背景壁纸、导入 `.ttf / .otf` 字体，以及音量键等物理按键翻页录制。
+---
 
-### 数据安全与零账号换机
-- **一键全量搬家**：无需注册账号或依赖云端服务器，在「我的 → 一键全量搬家」即可导出 `.zip` 备份包，完整带走书架、阅读进度、分组、书签、书源、规则、本地导入书籍、自定义字体、自选封面与壁纸；换新手机后一键导入恢复。
-- **WebDAV 加密云同步**：支持连接自有 WebDAV 网盘，端到端加密同步书架进度与规则。
+## 核心功能全景
+
+### 三合一阅读引擎 + 开放文学杂志
+- **小说阅读器**：自研中文分页画布，支持仿真、覆盖、平移、滚动与墨水屏（E-Ink）5 种翻页模式，避头尾精致排版、横屏双栏、九宫格自定义点击区、18 项页眉页脚、简繁转换、自定义 `.ttf / .otf` 字体、正文正则高亮、只读段评与 AI / Google 章节翻译缓存。
+- **漫画阅读器**：支持竖向条漫、单页左翻、日漫右翻、横屏双页 4 种浏览模式，提供留白滑块、缩放锁定与按保留话数自动清理旧话缓存。
+- **听书模式**：内置微软 Edge Neural TTS（11 音色）、系统 TTS、`qsread` HTTP TTS 导入、有声书源、±15s 快进快退、睡眠定时、独立伴读氛围 BGM 与侧边悬浮书签。
+- **开放文学与期刊杂志**：内置名著、短文、诗集馆与开源期刊 / RSS 订阅聚合，支持宣纸风金句卡片分享与阅读笔记汇集。
+
+### 书源生态与局域网工坊
+- **统一书源引擎**：兼容 Legado 主流 JSON 书源规则与跨端 JS 沙盒，支持 `QueryTTF` 混淆字体解码、异常书源「停用不删除」与一键复测复活。
+- **搜书、净化与体检**：支持聚合同名源、净化替换、划词词典、目录与正文坏章质量校验、自动换源。
+- **局域网无线传书与控制台**：手机扫码直连电脑浏览器，拖拽传书、大屏编辑与实时调试书源、管理净化规则、一键备份与恢复。
+
+### 个性化装扮与效率工具
+- **装扮中心**：内置 8 套主题配色（宣纸素雅 / 青瓷微澜 / 经典棕色 / 典雅蓝 / 黑白素雅 / 星夜深炭 / A屏纯墨 / 墨水纯白）、WCAG 2.1 实时对比度校验、壁纸暗化/高斯模糊与「我的套装」一键切换分享。
+- **书房效率**：自定义书架分组、养肥区囤章提醒、书架清理、物理按键翻页录制、阅读时长统计、设置关键词搜索与内置使用说明书。
+
+### 本地多格式与零账号换机
+- **导入与导出**：支持 TXT / EPUB / DOCX / CBZ / ZIP 本地导入，以及 TXT / EPUB 电子书导出（带 ZIP 安全校验）。
+- **一键全量搬家（`folio_full_v2`）**：无需注册账号或依赖云端服务器，在「我的 → 一键全量搬家」导出 `.zip` 备份包，完整带走书架、阅读进度、分组、书签、书源、规则、翻译缓存、本地导入书籍、自定义字体、自选封面与壁纸；换新机后一键导入恢复。
+- **WebDAV 加密云同步**：支持自有 WebDAV 网盘，基于 PBKDF2-HMAC-SHA256 + AES-256-GCM 端到端加密同步书架进度与规则。
+
+---
+
+## 下载安装包（`ke-2.3.5`）
+
+**统一高速下载入口（蓝奏云 · 含 Android + iOS）**：  
+**链接**：https://kein2.lanzouw.com/iGkPJ4knl67c  
+**提取码**：**`2222`**
+
+> 注：GitHub Releases 目前保留历史版本（`folio-ke-2.3.4`），最新版 `ke-2.3.5` 请统一从上方蓝奏云获取。下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
+
+### Android 正式签名加固版（持续维护主力版）
+
+| 文件名 | 适用设备 | 大小 | MD5 校验 |
+| :--- | :--- | :---: | :---: |
+| **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 30.46 MB | `E0B954DBE96548A38FC4513BCB01CE10` |
+| `Folio-ke-2.3.5-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 28.57 MB | `5879F3971392B683634997A23DDC7D63` |
+| `Folio-ke-2.3.5-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 32.01 MB | `117B049282C4CFC662BE9F01CFDCB8D4` |
+
+<details>
+<summary>查看 Android SHA-256 校验值</summary>
+
+- `Folio-ke-2.3.5-arm64-v8a-release.apk`: `206D0ED1131E93CE2BAB0B26C7E8D1FC38BBAC591B791B792F7132D943D22344`
+- `Folio-ke-2.3.5-armeabi-v7a-release.apk`: `64196060375213980B9ED596CC30F0B3326F6D33A1713A00AB4C188938EDFBDE`
+- `Folio-ke-2.3.5-x86_64-release.apk`: `D8A2F0704F9A7B47EC1954FD74E04B8D046A3B93A74930146F4CEF01ED357C5BF`
+
+</details>
+
+---
+
+## iOS 最终纪念版下载与安装说明
+
+> **重要说明**：自 **`ke-2.3.5`** 起，本项目**仅继续开发、构建与维护 Android 版，不再制作或维护 iOS 版**。  
+> 原因：iOS 免费 Apple ID 自签每 7 天过期、TestFlight / Ad-Hoc / App Store 均需持续投入 **$99/年** 开发者账号成本，且上架审核无法保留内置第三方书源。因此将 `ke-2.3.5` 作为 **iOS 最终纪念版** 永久留存。
+
+| 文件名 | 最低系统 | Bundle ID | 大小 | MD5 校验 |
+| :--- | :---: | :---: | :---: | :---: |
+| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | `5DFDA10BF4FB22627863ADF631F12409` |
+
+- **SHA-256**：`E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546`
+- **构建来源**：GitHub Actions `macos-15` 首次实编验证通过（119 个条目校验完好，含 `device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
+- **与 Android 差异**：本包使用明文默认资产，不含 Android 端对应的 `libfolio_shield.so` 原生加固库；这是**无签名 IPA**，不能直接点开安装。
+
+### iOS 安装与自签方式（三选一）
+
+1. **方式 A · 免费 Apple ID 自签（最常用）**：在电脑使用 **Sideloadly**，或配合 **AltStore / SideStore** 导入 `Folio-ke-2.3.5-ios-unsigned.ipa` 并用自己的 Apple ID 签名装机。免费账号每 **7 天**需续签一次，建议保留原 IPA 文件。
+2. **方式 B · 自有苹果开发者账号 Ad-Hoc**：使用个人 **$99/年** Apple Developer 账号绑定设备 UDID 后重签，单次有效期 1 年。
+3. **方式 C · 巨魔商店 TrollStore（旧系统专属）**：若设备处于 TrollStore 支持的旧版 iOS 系统，可直接免签永久安装。
+
+### iOS 长期使用提示
+
+- 以后仅更新 Android 版不会影响已安装的本 iOS 版正常打开使用。
+- 随时间推移，部分外部在线书源网站或云端 TTS 接口可能改版失效；本地 TXT / EPUB 阅读、系统 TTS 与自行导入的常规书源可长期使用。
+- 若未来 Android 新版升级数据库结构或备份格式，老 iOS 版可能无法恢复新版备份，建议定期用 `backup.zip` / WebDAV 保存个人数据。
 
 ---
 
@@ -41,6 +112,8 @@
 | **精简快览版** | 26s | 2.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_26s.mp4) |
 | **标准讲解版** | 2m35s | 4.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_2m35s.mp4) |
 | **全功能完整版** | 5m28s | 9.9 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_5m28s.mp4) |
+
+> 视频基于 `ke-2.3.4` 实拍，核心阅读界面与交互体验与 `ke-2.3.5` 一致。
 
 ---
 
@@ -56,38 +129,22 @@
 
 ---
 
-## 下载正式版（`ke-2.3.4`）
-
-| 架构版本 | 适用设备 | 大小 | 直链下载 | MD5 校验 |
-| :--- | :--- | :---: | :---: | :--- |
-| **`arm64-v8a`（推荐）** | 主流安卓手机（近 6 年绝大多数机型） | 30.4 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.4/app-arm64-v8a-release.apk) | `B59406B3BF5B18D13DA2DFBE71093EDA` |
-| `armeabi-v7a` | 较老的 32 位安卓手机 | 28.5 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.4/app-armeabi-v7a-release.apk) | `8F53AA2FC9AACD6E010B0121FAA2D330` |
-| `x86_64` | 电脑安卓模拟器 / x86 平板 | 32.0 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.4/app-x86_64-release.apk) | `851582E90545E53CDE444A4F912B7511` |
-
-<details>
-<summary>查看 SHA-256 校验值</summary>
-
-- `app-arm64-v8a-release.apk`: `079E8C0DA0A70E3184DFB55121C73C03C62F40A76CD803977A77ED72279E8F39`
-- `app-armeabi-v7a-release.apk`: `10E4189BEC20EAB1C02E662E513779C41D7569B4D7BC92DF80CFBCAF56BA2B49`
-- `app-x86_64-release.apk`: `12FCD10FD6F16E3EC1954FD74E04B8D046A3B93A74930146F4CEF01ED357C5BF`
-
-</details>
-
----
-
 ## 常见问题
 
-**1. 应该选哪个安装包？**
-不确定机型时，直接下载 **`arm64-v8a`**（推荐）即可；若提示无法安装或设备非常老旧，再尝试 `armeabi-v7a`。
+**1. Android 应该选哪个安装包？**  
+不确定机型时，直接下载 **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
 
-**2. 换手机怎么迁移数据？**
-在旧手机打开 **「我的 → 一键全量搬家」** 导出备份包，通过微信、QQ、数据线或网盘传到新手机，再在新手机同一页面选择导入即可。
+**2. 蓝奏云下载后文件后缀不对怎么办？**  
+部分手机浏览器可能会把文件名改成 `.apk.1`、`.ipa.1` 或打成 `.zip`。只需重命名去掉多余后缀（或先解压）即可正常安装或导入自签工具。
 
-**3. 为什么从某些旧版本直接覆盖安装失败？**
-若之前安装过签名不同的旧版本，请先在「我的 → 一键全量搬家」导出备份包，卸载旧版后安装本页面正式版，再导入恢复备份。
+**3. 从旧版升级到 `ke-2.3.5` 会丢书架吗？**  
+从 `ke-2.3.4` 等正式签名版升级可直接覆盖安装，数据完整保留；若之前安装的是签名不同的测试版（debug），请先在 **「我的 → 一键全量搬家」** 导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。
+
+**4. 换手机怎么迁移数据？**  
+在旧手机打开 **「我的 → 一键全量搬家」** 导出 `.zip` 备份包，传到新手机后同一页面导入即可（支持携带本地书、字体、封面与壁纸）。
 
 ---
 
 ## 声明
 
-本软件坚持免费、零广告、纯净使用。请勿对安装包进行篡改、重打包或用于任何收费倒卖行为。
+本软件由 **kein** 独立制作，坚持完全免费、零广告、纯净使用。严禁修改包名、更换图标、植入广告 SDK、解包重签、重新上架或任何形式的收费倒卖。

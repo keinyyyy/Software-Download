@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>软件下载中心 · 正式版 APK 直链下载</title>
-  <meta name="description" content="提供正式签名 Android 安装包（APK）不限速直链下载，纯净无广告。" />
+  <title>软件下载中心 · 拾卷 Folio</title>
+  <meta name="description" content="提供拾卷 · Folio 正式签名 Android 安装包（APK）与 iOS 最终纪念版（无签名 IPA）下载，纯净无广告、零账号。" />
   <style>
     :root {
       --bg: #f6f3ed;
@@ -18,6 +18,8 @@
       --accent-soft: #efe9de;
       --ok: #3e6b56;
       --ok-soft: #e6f0eb;
+      --warn: #8a5a19;
+      --warn-soft: #f8eedc;
       --border: #e5dfd5;
       --shadow: 0 12px 32px rgba(31, 29, 26, 0.06);
       --radius: 18px;
@@ -78,6 +80,7 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      flex-wrap: wrap;
     }
     .chip-link {
       padding: 7px 14px;
@@ -177,6 +180,10 @@
       background: var(--ok-soft);
       color: var(--ok);
     }
+    .badge.warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+    }
     .tagline {
       margin: 12px 0 22px;
       color: var(--ink-secondary);
@@ -249,6 +256,7 @@
     /* Sections */
     section {
       margin-top: 28px;
+      scroll-margin-top: 18px;
     }
     .section-card {
       background: var(--surface);
@@ -268,6 +276,19 @@
       color: var(--ink-muted);
     }
 
+    /* Changelog */
+    .changelog-list {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+    .changelog-list strong {
+      color: var(--ink);
+    }
+
     /* Architecture table */
     .apk-list {
       display: grid;
@@ -275,7 +296,7 @@
     }
     .apk-row {
       display: grid;
-      grid-template-columns: 1.35fr 0.7fr auto;
+      grid-template-columns: 1.4fr 0.55fr auto;
       gap: 14px;
       align-items: center;
       padding: 15px 16px;
@@ -287,6 +308,10 @@
       border-color: #c9b99e;
       background: #fbf8f1;
     }
+    .apk-row.ios-row {
+      border-color: #d6c8b2;
+      background: #fcfaf6;
+    }
     .apk-name {
       display: flex;
       align-items: center;
@@ -294,6 +319,12 @@
       flex-wrap: wrap;
       font-weight: 700;
       font-size: 15px;
+    }
+    .apk-file {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-top: 2px;
     }
     .apk-desc {
       font-size: 13px;
@@ -330,6 +361,38 @@
       margin-left: 6px;
     }
     .copy-btn:hover { border-color: var(--accent); color: var(--ink); }
+
+    /* iOS Notice box */
+    .notice-box {
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid #e7d5b7;
+      background: var(--warn-soft);
+      color: #6b4513;
+      font-size: 13.5px;
+      margin-bottom: 16px;
+    }
+    .ios-methods {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+    .ios-method {
+      padding: 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .ios-method h3 {
+      margin: 0 0 6px;
+      font-size: 14.5px;
+    }
+    .ios-method p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
 
     /* Features grid */
     .features-grid {
@@ -499,6 +562,7 @@
       .apk-row { grid-template-columns: 1fr; text-align: left; }
       .apk-size { text-align: left; }
       .apk-actions { justify-content: flex-start; }
+      .ios-methods { grid-template-columns: 1fr; }
       .features-grid { grid-template-columns: 1fr; }
       .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -512,8 +576,12 @@
         <span>软件下载中心</span>
       </div>
       <div class="header-links">
-        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download" target="_blank" rel="noopener">仓库目录</a>
-        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">全部版本</a>
+        <a class="chip-link" href="#changelog">更新日志</a>
+        <a class="chip-link" href="#downloads">下载包列表</a>
+        <a class="chip-link" href="#ios">iOS 最终版</a>
+        <a class="chip-link" href="#videos">演示视频</a>
+        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">仓库介绍</a>
+        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">历史版本</a>
       </div>
     </header>
 
@@ -521,15 +589,16 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>所有安装包均为正式签名版本，直接来自 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链分发。</p>
-      <p>国内用户优先推荐使用蓝奏云高速分流；海外或需要直接拉取原文件时可使用 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 直链或「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）。</p>
+      <p>国内用户请优先使用蓝奏云高速下载（提取码 <code>2222</code>），下载后可核对页面公布的 MD5 / SHA-256 校验值。</p>
+      <p>历史归档与版本发布见 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> · 仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a>。</p>
+      <p>本软件由 <strong>kein</strong> 独立开发维护，完全免费、零广告、零账号，严禁篡改、重打包或二次倒卖。</p>
     </footer>
   </div>
 
   <div id="lightbox" class="lightbox" role="dialog" aria-label="图片预览">
     <img id="lightboxImg" src="" alt="预览大图" />
   </div>
-  <div id="toast" class="toast">已复制校验值</div>
+  <div id="toast" class="toast">已复制</div>
 
   <script>
     // 后续新增软件时，只需在此数组中追加一项即可
@@ -545,75 +614,123 @@
       {
         id: "folio",
         name: "拾卷 · Folio",
-        version: "ke-2.3.4",
-        tag: "folio-ke-2.3.4",
+        version: "ke-2.3.5",
+        buildInfo: "2.3.5+11 · 2026-12-24",
+        tag: "folio-ke-2.3.5",
+        releasesUploaded: false, // 将 ke-2.3.5 安装包上传至 GitHub Releases 后改为 true 即可启用直链与加速按钮
         icon: "folio/icon.png",
         heroImage: "folio/screenshots/03_home_bookmall.png",
-        tagline: "零广告、零账号、纯本地优先的三合一数字书房阅读器，集小说、漫画、听书于一体，专注干净沉浸的阅读体验。",
+        tagline: "零广告、零账号、纯本地优先的三合一数字书房阅读器，集小说、漫画、听书、开放文学与期刊杂志于一体。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
         badges: [
-          { text: "正式签名版", ok: true },
-          { text: "Android" },
+          { text: "正式签名加固版", ok: true },
+          { text: "Android 主力版" },
+          { text: "iOS 最终纪念版", warn: true },
           { text: "零广告 · 零账号", ok: true }
         ],
         readmeUrl: "https://github.com/keinyyyy/Software-Download/tree/main/folio",
         lanzou: {
-          label: "蓝奏云高速下载",
-          url: "https://kein2.lanzouw.com/iEUsr4k9guwh",
+          label: "蓝奏云高速下载（Android + iOS）",
+          url: "https://kein2.lanzouw.com/iGkPJ4knl67c",
           code: "2222",
-          note: "国内推荐 · 满速免登录 · 若下载后后缀为 .apk.1 或 .zip 请重命名/解压安装"
+          note: "国内推荐 · 满速免登录 · 内含 Android 三架构正式加固 APK 与 iOS 最终纪念版无签名 IPA"
         },
+        changelog: [
+          { title: "局域网扫码直连", body: "新增纯 Dart 零依赖二维码生成组件，手机端「局域网传书」直接展示可扫码二维码，并支持多网卡 IP 一键切换。" },
+          { title: "Web 管理台升级为四标签页", body: "电脑浏览器支持拖拽传 TXT/EPUB，新增书源读取/编辑保存/启停/删除/批量测速、书源草稿全链路实时调试（搜书→详情→目录→正文）及一键备份导出/恢复。" },
+          { title: "iOS 原生能力补齐并归档冻结", body: "补齐屏幕常亮、窗口亮度保存恢复、真实电量读取、Keychain 安全存储与局域网权限说明，并完成 macOS 云端首次实编产出 ke-2.3.5 最终纪念版（无签名 IPA）。" },
+          { title: "Android 加固发版与命名统一", body: "升级至 ke-2.3.5（2.3.5+11），7 份内置资产经 AES-256-GCM 加密 + V2 正式签名 + 零明文泄漏校验通过；全量安装包统一带上版本号，便于识别与留存。" },
+          { title: "回归测试与文档同步", body: "flutter analyze 0 issues，159/159 单元与组件测试全部通过，同步更新使用说明与归档档案。" }
+        ],
         apks: [
           {
             arch: "arm64-v8a",
-            file: "app-arm64-v8a-release.apk",
-            size: "30.4 MB",
+            file: "Folio-ke-2.3.5-arm64-v8a-release.apk",
+            size: "30.46 MB",
             desc: "主流安卓手机首选（近 6 年绝大多数机型）",
-            md5: "B59406B3BF5B18D13DA2DFBE71093EDA",
-            sha256: "079E8C0DA0A70E3184DFB55121C73C03C62F40A76CD803977A77ED72279E8F39",
+            md5: "E0B954DBE96548A38FC4513BCB01CE10",
+            sha256: "206D0ED1131E93CE2BAB0B26C7E8D1FC38BBAC591B791B792F7132D943D22344",
             recommended: true
           },
           {
             arch: "armeabi-v7a",
-            file: "app-armeabi-v7a-release.apk",
-            size: "28.5 MB",
+            file: "Folio-ke-2.3.5-armeabi-v7a-release.apk",
+            size: "28.57 MB",
             desc: "较老的 32 位安卓手机",
-            md5: "8F53AA2FC9AACD6E010B0121FAA2D330",
-            sha256: "10E4189BEC20EAB1C02E662E513779C41D7569B4D7BC92DF80CFBCAF56BA2B49",
+            md5: "5879F3971392B683634997A23DDC7D63",
+            sha256: "64196060375213980B9ED596CC30F0B3326F6D33A1713A00AB4C188938EDFBDE",
             recommended: false
           },
           {
             arch: "x86_64",
-            file: "app-x86_64-release.apk",
-            size: "32.0 MB",
+            file: "Folio-ke-2.3.5-x86_64-release.apk",
+            size: "32.01 MB",
             desc: "电脑安卓模拟器 / x86 平板",
-            md5: "851582E90545E53CDE444A4F912B7511",
-            sha256: "12FCD10FD6F16E3EC1954FD74E04B8D046A3B93A74930146F4CEF01ED357C5BF",
+            md5: "117B049282C4CFC662BE9F01CFDCB8D4",
+            sha256: "D8A2F0704F9A7B47EC1954FD74E04B8D046A3B93A74930146F4CEF01ED357C5BF",
             recommended: false
           }
         ],
+        ios: {
+          file: "Folio-ke-2.3.5-ios-unsigned.ipa",
+          size: "15.37 MB",
+          bytes: "16,121,281 字节",
+          minOs: "iOS 15.0",
+          bundleId: "com.folio.reader",
+          md5: "5DFDA10BF4FB22627863ADF631F12409",
+          sha256: "E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546",
+          notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA）」。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架限制较多，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
+          extraNotes: [
+            "本包已在 GitHub Actions macOS-15 环境实编验证通过（含屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体共 119 个条目校验完好。",
+            "iOS 端使用明文默认资产（不含 Android 端对应的 libfolio_shield.so 原生加固库）。",
+            "以后仅更新 Android 版不影响已安装的本 iOS 版正常打开；本地 TXT/EPUB 阅读、系统 TTS 和自行导入的常规书源可长期使用。",
+            "若未来 Android 新版升级备份格式或数据库结构，老 iOS 版可能无法恢复新版备份，建议定期用 backup.zip 或 WebDAV 保存数据。"
+          ],
+          methods: [
+            {
+              title: "方式 A · 免费 Apple ID 自签",
+              desc: "使用 Windows / macOS 上的 Sideloadly、AltStore 或 SideStore 导入本 IPA 签名安装。免费账号每 7 天需续签一次，请妥善保留原 IPA 文件。"
+            },
+            {
+              title: "方式 B · 自有开发者账号",
+              desc: "使用个人 $99/年 Apple Developer 账号绑定设备 UDID 后进行 Ad-Hoc 重签，单次有效期 1 年，免去每周续签烦恼。"
+            },
+            {
+              title: "方式 C · 巨魔商店 TrollStore",
+              desc: "若 iPhone / iPad 处于受支持的旧版 iOS 系统，可直接使用 TrollStore 免签永久安装。"
+            }
+          ]
+        },
         features: [
           {
-            title: "三合一阅读引擎",
-            desc: "小说支持 5 种翻页与避头尾排版；漫画支持条漫/左翻/右翻/双页与白边裁剪；听书支持多种 TTS、伴读 BGM 与睡眠定时。"
+            title: "三合一阅读引擎 + 开放文学杂志",
+            desc: "小说支持仿真/覆盖/平移/滚动/E-Ink 5 种翻页、避头尾排版与横屏双栏；漫画支持条漫/左翻/右翻/双页与白边裁剪；听书支持 Edge Neural TTS、系统 TTS、HTTP TTS、伴读 BGM 与睡眠定时；另含开放文学馆与开源期刊/RSS 订阅。"
           },
           {
-            title: "书源生态与净化",
-            desc: "兼容主流 JSON 书源规则，内置净化替换、正则高亮、划词词典、坏章质量校验与自动换源。"
+            title: "书源生态、净化与实时调试",
+            desc: "兼容主流 Legado JSON 书源规则与跨端 JS 沙盒，支持 QueryTTF 混淆字体解码、异常源「停用不删除」、净化替换、正则高亮、划词词典、坏章质量体检与自动换源。"
           },
           {
-            title: "本地导入与装扮",
-            desc: "支持 TXT / EPUB / DOCX / CBZ / ZIP 导入及导出；内置 8 套主题配色、自定义壁纸与字体、物理按键翻页。"
+            title: "局域网书房控制台（本版升级）",
+            desc: "手机扫码直连电脑浏览器，四标签管理台支持拖拽传 TXT/EPUB、大屏编辑/启停/测速书源、实时调试未保存草稿、管理净化规则与一键导出恢复备份。"
           },
           {
-            title: "零账号一键换机",
-            desc: "在「我的 → 一键全量搬家」导出备份包，即可带走书架、进度、书源、本地书籍、字体与封面壁纸；另支持 WebDAV 加密同步。"
+            title: "装扮中心、笔记金句与本地导入",
+            desc: "支持 TXT / EPUB / DOCX / CBZ / ZIP 导入及 TXT / EPUB 导出；内置 8 套主题配色、WCAG 对比度校验、壁纸与自定义字体、物理按键录制、宣纸风金句卡片与阅读统计。"
+          },
+          {
+            title: "零账号一键换机（folio_full_v2）",
+            desc: "无需注册账号或自建服务器，在「我的 → 一键全量搬家」导出备份包，即可完整带走书架、进度、分组、书签、书源、本地导入书籍、自定义字体、自选封面与壁纸。"
+          },
+          {
+            title: "WebDAV 加密同步与正式版加固",
+            desc: "支持自有 WebDAV 端到端加密（PBKDF2 + AES-256-GCM）同步进度与规则；Android 正式版经 Dart 混淆、R8 压缩、NDK 防篡改库与随包资产 AES-256-GCM 加密加固。"
           }
         ],
         videos: [
           {
             id: "quick",
             label: "精简快览版 · 26s",
-            desc: "26 秒快速浏览核心界面与阅读体验（2.2 MB）",
+            desc: "26 秒快速浏览核心界面与阅读体验（2.2 MB · 演示录像基于 ke-2.3.4 实拍，核心体验一致）",
             src: "folio/videos/folio_ke234_26s.mp4",
             poster: "folio/screenshots/03_home_bookmall.png",
             size: "2.2 MB"
@@ -621,7 +738,7 @@
           {
             id: "standard",
             label: "标准讲解版 · 2m35s",
-            desc: "2 分 35 秒完整介绍书城、阅读、听书与换机功能（4.4 MB）",
+            desc: "2 分 35 秒完整介绍书城、阅读、听书与换机功能（4.4 MB · 演示录像基于 ke-2.3.4 实拍）",
             src: "folio/videos/folio_ke234_2m35s.mp4",
             poster: "folio/screenshots/10_clean_reader.png",
             size: "4.4 MB"
@@ -629,7 +746,7 @@
           {
             id: "full",
             label: "全功能完整版 · 5m28s",
-            desc: "5 分 28 秒逐项演示全部核心功能与设置细节（9.9 MB）",
+            desc: "5 分 28 秒逐项演示全部核心功能与设置细节（9.9 MB · 演示录像基于 ke-2.3.4 实拍）",
             src: "folio/videos/folio_ke234_5m28s.mp4",
             poster: "folio/screenshots/22_appearance_themes.png",
             size: "9.9 MB"
@@ -646,10 +763,12 @@
           { src: "folio/screenshots/29_full_backup.png", caption: "一键全量搬家" }
         ],
         tips: [
-          "不确定手机架构时，直接点击上方「下载推荐版（arm64-v8a）」即可；极少数老旧手机再选择 armeabi-v7a。",
-          "换手机迁移数据：在旧手机「我的 → 一键全量搬家」导出 .zip 备份包，传到新手机后同一页面导入恢复。",
-          "若此前安装过签名不同的旧版本导致无法覆盖安装，请先导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。",
-          "本软件坚持免费、零广告、纯净使用，请勿篡改、重打包或倒卖。"
+          "Android 机型选择：绝大多数近 6 年发布的手机直接安装 arm64-v8a（推荐）；极老的 32 位手机选 armeabi-v7a；电脑模拟器或 x86 平板选 x86_64。",
+          "从旧正式版（如 ke-2.3.4 正式签名版）升级到 ke-2.3.5 可直接覆盖安装，书架与进度完整保留。",
+          "若此前安装的是签名不同的 debug 测试版，请先在「我的 → 一键全量搬家」导出备份包 → 卸载旧版 → 安装正式版 → 恢复备份。",
+          "蓝奏云若在部分浏览器下载后文件后缀变成 .apk.1、.ipa.1 或 .zip，重命名去掉多余后缀（或解压）即可正常安装/导入自签工具。",
+          "iOS 版为无签名 IPA 最终纪念版（不再更新），自签教程与长期使用提示见上方「iOS 最终纪念版」专栏。",
+          "本软件坚持完全免费、零广告、零账号，请勿篡改、重打包、植入广告或二次倒卖。"
         ]
       }
     ];
@@ -667,7 +786,7 @@
     }
 
     function copyText(text) {
-      const display = text.length > 12 ? text.slice(0, 12) + "..." : text;
+      const display = text.length > 16 ? text.slice(0, 14) + "..." : text;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(() => showToast("已复制：" + display));
       } else {
@@ -712,14 +831,19 @@
       });
     }
 
-    function renderApp(id) {
+    function badgeClass(b) {
+      if (b.ok) return "badge ok";
+      if (b.warn) return "badge warn";
+      return "badge";
+    }
+
+    function renderApp(id, scrollTargetId) {
       const app = APPS.find(a => a.id === id) || APPS[0];
       renderTabs(app.id);
-      document.title = `${app.name} ${app.version} · 正式版 APK 下载`;
+      document.title = `${app.name} ${app.version} · Android 正式版 & iOS 最终纪念版下载`;
 
       const primary = app.apks.find(a => a.recommended) || app.apks[0];
       const primaryUrl = releaseUrl(app.tag, primary.file);
-      const primaryAccel = ACCEL_PREFIX + primaryUrl;
 
       document.getElementById("appRoot").innerHTML = `
         <div class="hero-card">
@@ -730,33 +854,22 @@
                 <h1 class="app-title">${app.name}</h1>
                 <div class="badges">
                   <span class="badge">版本 ${app.version}</span>
-                  ${app.badges.map(b => `<span class="badge ${b.ok ? "ok" : ""}">${b.text}</span>`).join("")}
+                  ${app.badges.map(b => `<span class="${badgeClass(b)}">${b.text}</span>`).join("")}
                 </div>
               </div>
             </div>
             <p class="tagline">${app.tagline}</p>
             <div class="primary-actions">
-              ${app.lanzou ? `
               <a class="btn btn-primary" href="${app.lanzou.url}" target="_blank" rel="noopener">
-                ${app.lanzou.label}（密码 ${app.lanzou.code}）
+                ${app.lanzou.label}
               </a>
               <button class="btn btn-secondary" type="button" data-copy="${app.lanzou.code}">
                 复制提取码 ${app.lanzou.code}
               </button>
-              <a class="btn btn-secondary" href="${primaryUrl}" rel="noopener">
-                GitHub 直链（${primary.arch}）
-              </a>
-              ` : `
-              <a class="btn btn-primary" href="${primaryUrl}" rel="noopener">
-                下载推荐版（${primary.arch} · ${primary.size}）
-              </a>
-              <a class="btn btn-secondary" href="${primaryAccel}" rel="noopener">
-                国内备用加速
-              </a>
-              `}
+              <a class="btn btn-secondary" href="#ios">iOS 安装说明</a>
             </div>
             <div class="download-meta">
-              ${app.lanzou ? `<strong>国内优先推荐蓝奏云</strong>（提取码 <code>${app.lanzou.code}</code>） · ` : ""}直链备份：GitHub Releases（<code>${app.tag}</code>）· <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">查看详细介绍</a>
+              版本构建：<code>${app.buildInfo}</code> · 提取码：<code>${app.lanzou.code}</code> · <a href="#videos" style="text-decoration:underline;">观看演示视频</a> · <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">仓库详细介绍</a>
             </div>
           </div>
           <div class="hero-preview">
@@ -766,51 +879,107 @@
           </div>
         </div>
 
+        <section class="section-card" id="changelog">
+          <h2 class="section-title">${app.version} 更新了什么</h2>
+          <p class="section-sub">相比 ke-2.3.4 正式版的主要新增与工程升级：</p>
+          <ul class="changelog-list">
+            ${app.changelog.map(item => `<li><strong>${item.title}：</strong>${item.body}</li>`).join("")}
+          </ul>
+        </section>
+
         <section class="section-card" id="downloads">
-          <h2 class="section-title">全部架构安装包</h2>
-          <p class="section-sub">请根据设备架构选择对应 APK，下载后可核对 MD5 校验值确保文件完整未被篡改。</p>
-          ${app.lanzou ? `
+          <h2 class="section-title">下载安装包（Android 正式加固版）</h2>
+          <p class="section-sub">请前往蓝奏云下载对应架构 APK，下载后可核对 MD5 / SHA-256 确保文件完整未被篡改。</p>
           <div class="apk-row recommended" style="margin-bottom:14px;">
             <div>
               <div class="apk-name">
-                <span>国内高速分流 · 蓝奏云</span>
-                <span class="badge ok">国内推荐</span>
+                <span>国内高速分流 · 蓝奏云（包含 Android + iOS）</span>
+                <span class="badge ok">唯一主入口</span>
               </div>
-              <div class="apk-desc">提取码：<strong><code>${app.lanzou.code}</code></strong><button class="copy-btn" data-copy="${app.lanzou.code}">复制</button> · 适合国内网络满速下载（免登录）</div>
+              <div class="apk-desc">${app.lanzou.note}</div>
+              <div class="apk-desc">提取码：<strong><code>${app.lanzou.code}</code></strong><button class="copy-btn" data-copy="${app.lanzou.code}">复制</button> · 链接：<code>${app.lanzou.url}</code><button class="copy-btn" data-copy="${app.lanzou.url}">复制</button></div>
             </div>
             <div class="apk-size">不限速</div>
             <div class="apk-actions">
               <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">打开蓝奏云</a>
             </div>
           </div>
-          ` : ""}
           <div class="apk-list">
             ${app.apks.map(apk => {
               const url = releaseUrl(app.tag, apk.file);
-              const accel = ACCEL_PREFIX + url;
               return `
                 <div class="apk-row ${apk.recommended ? "recommended" : ""}">
                   <div>
                     <div class="apk-name">
-                      <span>${apk.arch}</span>
+                      <span>Android · ${apk.arch}</span>
                       ${apk.recommended ? `<span class="badge ok">推荐</span>` : ""}
                     </div>
+                    <div class="apk-file">${apk.file}</div>
                     <div class="apk-desc">${apk.desc}</div>
                     <div class="apk-hash">MD5: ${apk.md5}<button class="copy-btn" data-copy="${apk.md5}">复制</button></div>
+                    <div class="apk-hash">SHA-256: ${apk.sha256}<button class="copy-btn" data-copy="${apk.sha256}">复制</button></div>
                   </div>
                   <div class="apk-size">${apk.size}</div>
                   <div class="apk-actions">
-                    <a class="btn btn-primary btn-sm" href="${url}" rel="noopener">官方直链</a>
-                    ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + url}" rel="noopener">${m.label}</a>`).join("")}
+                    ${app.releasesUploaded ? `
+                      <a class="btn btn-primary btn-sm" href="${url}" rel="noopener">官方直链</a>
+                      ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + url}" rel="noopener">${m.label}</a>`).join("")}
+                    ` : `
+                      <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">前往蓝奏云</a>
+                    `}
                   </div>
                 </div>
               `;
             }).join("")}
           </div>
+          ${!app.releasesUploaded ? `
+            <p class="download-meta" style="margin-top:12px;">
+              说明：GitHub Releases 目前保留历史版本（如 <code>folio-ke-2.3.4</code>），最新版 <code>${app.version}</code> 请统一从上方蓝奏云获取（提取码 <code>${app.lanzou.code}</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener" style="text-decoration:underline;">查看历史版本</a>
+            </p>
+          ` : ""}
         </section>
 
-        <section class="section-card">
-          <h2 class="section-title">核心功能</h2>
+        ${app.ios ? `
+        <section class="section-card" id="ios">
+          <h2 class="section-title">iOS 最终纪念版（无签名 IPA）</h2>
+          <p class="section-sub">与 Android ${app.version} 同步归档，仅供自签 / 开发者重签 / TrollStore 安装留存。</p>
+          <div class="notice-box">${app.ios.notice}</div>
+          <div class="apk-row ios-row">
+            <div>
+              <div class="apk-name">
+                <span>iOS · 无签名安装包</span>
+                <span class="badge warn">最终纪念版 · 已停更</span>
+              </div>
+              <div class="apk-file">${app.ios.file}</div>
+              <div class="apk-desc">最低系统：${app.ios.minOs} · Bundle ID：<code>${app.ios.bundleId}</code> · 大小：${app.ios.bytes}</div>
+              <div class="apk-hash">MD5: ${app.ios.md5}<button class="copy-btn" data-copy="${app.ios.md5}">复制</button></div>
+              <div class="apk-hash">SHA-256: ${app.ios.sha256}<button class="copy-btn" data-copy="${app.ios.sha256}">复制</button></div>
+            </div>
+            <div class="apk-size">${app.ios.size}</div>
+            <div class="apk-actions">
+              ${app.releasesUploaded ? `
+                <a class="btn btn-primary btn-sm" href="${releaseUrl(app.tag, app.ios.file)}" rel="noopener">官方直链</a>
+              ` : `
+                <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">前往蓝奏云</a>
+              `}
+            </div>
+          </div>
+          <div class="ios-methods">
+            ${app.ios.methods.map(m => `
+              <div class="ios-method">
+                <h3>${m.title}</h3>
+                <p>${m.desc}</p>
+              </div>
+            `).join("")}
+          </div>
+          <ul class="tips-list" style="margin-top:14px;">
+            ${app.ios.extraNotes.map(n => `<li>${n}</li>`).join("")}
+          </ul>
+        </section>
+        ` : ""}
+
+        <section class="section-card" id="features">
+          <h2 class="section-title">核心功能介绍</h2>
           <p class="section-sub">纯净、本地优先，无开屏广告与多余打扰。</p>
           <div class="features-grid">
             ${app.features.map(f => `
@@ -825,7 +994,7 @@
         ${app.videos && app.videos.length ? `
         <section class="section-card" id="videos">
           <h2 class="section-title">演示视频</h2>
-          <p class="section-sub">切换不同版本在线预览新版 <code>${app.version}</code> 实际界面与功能流程。</p>
+          <p class="section-sub">切换不同版本在线预览拾卷 · Folio 实际界面与核心功能流程。</p>
           <div class="video-tabs" id="videoTabs">
             ${app.videos.map((v, i) => `
               <button class="video-tab ${i === 0 ? "active" : ""}" data-video-idx="${i}">${v.label}</button>
@@ -841,7 +1010,7 @@
         </section>
         ` : ""}
 
-        <section class="section-card">
+        <section class="section-card" id="screenshots">
           <h2 class="section-title">界面预览</h2>
           <p class="section-sub">点击任意截图可放大查看。</p>
           <div class="gallery">
@@ -854,9 +1023,9 @@
           </div>
         </section>
 
-        <section class="section-card">
+        <section class="section-card" id="tips">
           <h2 class="section-title">安装与使用提示</h2>
-          <p class="section-sub">首次安装或从旧版本切换前请留意以下说明。</p>
+          <p class="section-sub">首次安装、覆盖升级或跨设备迁移前请留意以下说明。</p>
           <ul class="tips-list">
             ${app.tips.map(t => `<li>${t}</li>`).join("")}
           </ul>
@@ -890,13 +1059,27 @@
           });
         });
       }
+
+      if (scrollTargetId) {
+        const target = document.getElementById(scrollTargetId);
+        if (target) {
+          requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth", block: "start" }));
+        }
+      }
     }
 
-    const initialId = (location.hash || "").replace("#", "") || APPS[0].id;
-    renderApp(initialId);
-    window.addEventListener("hashchange", () => {
-      renderApp((location.hash || "").replace("#", "") || APPS[0].id);
-    });
+    const SECTION_ANCHORS = new Set(["changelog", "downloads", "ios", "features", "videos", "screenshots", "tips"]);
+    function handleHash() {
+      const hash = (location.hash || "").replace("#", "");
+      if (SECTION_ANCHORS.has(hash)) {
+        renderApp(APPS[0].id, hash);
+      } else {
+        renderApp(hash || APPS[0].id);
+      }
+    }
+
+    handleHash();
+    window.addEventListener("hashchange", handleHash);
   </script>
 </body>
 </html>
