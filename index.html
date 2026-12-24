@@ -379,10 +379,46 @@
       margin-top: 14px;
     }
     .ios-method {
-      padding: 14px;
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      padding: 15px 16px;
       border-radius: 14px;
       border: 1px solid var(--border);
       background: var(--surface-soft);
+      transition: transform 0.14s ease, border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    }
+    .ios-method:hover,
+    .ios-method:focus-visible {
+      outline: none;
+      border-color: var(--accent);
+      background: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(31, 29, 26, 0.08);
+    }
+    .ios-method-tag {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .ios-method-tag.ok {
+      background: var(--ok-soft);
+      color: var(--ok);
+    }
+    .ios-method-tag.warn {
+      background: var(--warn-soft);
+      color: var(--warn);
     }
     .ios-method h3 {
       margin: 0 0 6px;
@@ -392,6 +428,214 @@
       margin: 0;
       font-size: 13px;
       color: var(--ink-secondary);
+      flex: 1;
+    }
+    .ios-method-cta {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .ios-method:hover .ios-method-cta {
+      color: var(--accent-hover);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Guide Modal */
+    .guide-modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 18, 16, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 1050;
+    }
+    .guide-modal.open { display: flex; }
+    .guide-dialog {
+      width: min(760px, 100%);
+      max-height: 88vh;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.28);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .guide-head {
+      padding: 18px 22px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface-soft);
+    }
+    .guide-head h3 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.3;
+    }
+    .guide-head p {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .guide-close {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      font-size: 18px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      transition: all 0.16s ease;
+    }
+    .guide-close:hover {
+      border-color: var(--accent);
+      color: var(--ink);
+    }
+    .guide-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 12px 22px;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .guide-tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--ink-secondary);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .guide-tab:hover { border-color: var(--accent); color: var(--ink); }
+    .guide-tab.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .guide-body {
+      padding: 18px 22px 22px;
+      overflow-y: auto;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+    .guide-stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .guide-stat {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .guide-stat-label {
+      font-size: 11.5px;
+      color: var(--ink-muted);
+    }
+    .guide-stat-value {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+    .guide-block {
+      margin-top: 16px;
+    }
+    .guide-block h4 {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+    .guide-block ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 5px;
+    }
+    .guide-steps {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+    .guide-step {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+    .guide-step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-top: 1px;
+    }
+    .guide-step strong {
+      color: var(--ink);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .guide-links {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .guide-note {
+      margin-top: 14px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid #e7d5b7;
+      background: var(--warn-soft);
+      color: #6b4513;
+      font-size: 13px;
+    }
+    .guide-body code {
+      background: var(--accent-soft);
+      color: var(--ink);
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+    }
+    @media (max-width: 640px) {
+      .guide-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .guide-head, .guide-tabs, .guide-body { padding-left: 16px; padding-right: 16px; }
     }
 
     /* Features grid */
@@ -598,6 +842,19 @@
   <div id="lightbox" class="lightbox" role="dialog" aria-label="图片预览">
     <img id="lightboxImg" src="" alt="预览大图" />
   </div>
+  <div id="guideModal" class="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guideTitle">
+    <div class="guide-dialog">
+      <div class="guide-head">
+        <div>
+          <h3 id="guideTitle">iOS 安装详细教程</h3>
+          <p id="guideSubtitle">选择对应方式，按步骤完成签名与安装。</p>
+        </div>
+        <button id="guideClose" class="guide-close" type="button" aria-label="关闭教程">&times;</button>
+      </div>
+      <div id="guideTabs" class="guide-tabs"></div>
+      <div id="guideBody" class="guide-body"></div>
+    </div>
+  </div>
   <div id="toast" class="toast">已复制</div>
 
   <script>
@@ -687,16 +944,180 @@
           ],
           methods: [
             {
+              id: "sideload-free",
+              shortLabel: "方式 A · 免费自签",
+              tag: "推荐大多数人 · 免费",
+              tagTone: "ok",
               title: "方式 A · 免费 Apple ID 自签",
-              desc: "使用 Windows / macOS 上的 Sideloadly、AltStore 或 SideStore 导入本 IPA 签名安装。免费账号每 7 天需续签一次，请妥善保留原 IPA 文件。"
+              desc: "使用 Sideloadly / AltStore / SideStore + 自己的 Apple ID 签名装机，零费用；每 7 天需续签一次。",
+              subtitle: "零费用、无需越狱，适合所有 iOS 15.0+ 设备（Windows / macOS 均可用）",
+              stats: [
+                { label: "费用", value: "完全免费" },
+                { label: "有效期", value: "7 天（可无限续签）" },
+                { label: "适用系统", value: "iOS 15.0+" },
+                { label: "操作难度", value: "★★☆ 简单" }
+              ],
+              prereqs: [
+                "一台运行 Windows 或 macOS 的电脑 + 原装或 MFI 认证数据线",
+                "已下载本页的 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>（约 15.37 MB）",
+                "任意一个普通 Apple ID（建议单独注册一个小号，更安全也免打扰主号）",
+                "Windows 用户需提前安装<strong>非 Microsoft Store 官网版</strong> iTunes 与 iCloud（Sideloadly 依赖其驱动）"
+              ],
+              steps: [
+                {
+                  title: "安装签名工具（三选一）",
+                  detail: "新手最推荐 <strong>Sideloadly</strong>（操作最直观、无需在手机额外装商店 App）；如果希望以后脱离数据线、在同一 Wi-Fi 下自动续签，可选 <strong>AltStore</strong> 或 <strong>SideStore</strong>。"
+                },
+                {
+                  title: "连接手机并信任电脑",
+                  detail: "用数据线将 iPhone / iPad 连上电脑，解锁屏幕，在弹窗中点击 <strong>「信任此电脑」</strong> 并输入锁屏密码。"
+                },
+                {
+                  title: "导入 IPA 并填写 Apple ID",
+                  detail: "打开 Sideloadly，确认顶部 <code>iDevice</code> 已识别到你的手机；把 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code> 拖入左侧 IPA 图标框，在 <code>Apple Account</code> 栏填入 Apple ID 邮箱。"
+                },
+                {
+                  title: "开始签名与安装",
+                  detail: "点击 <strong>Start</strong>，按提示输入 Apple ID 密码和 6 位双重认证验证码，等待进度条走到 <code>Done</code>（约 15–40 秒），手机桌面会出现「拾卷」图标。"
+                },
+                {
+                  title: "信任开发者描述文件（首次必做）",
+                  detail: "打开手机 <strong>设置 → 通用 → VPN 与设备管理 → 开发者 APP</strong>，点进你的 Apple ID 邮箱，点击 <strong>「信任」</strong>。"
+                },
+                {
+                  title: "开启开发者模式（iOS 16+ 必做）",
+                  detail: "进入 <strong>设置 → 隐私与安全性 → 开发者模式</strong>（拉到最底部），开启开关并按提示重启手机，重启后再次确认开启即可正常打开「拾卷」。"
+                }
+              ],
+              tips: [
+                "<strong>关于 7 天续签</strong>：免费 Apple ID 签出的 App 到期后无法打开（但<strong>不会丢数据</strong>）。到期前连接电脑用同一 Apple ID 重新覆盖安装一次即可恢复 7 天；若使用 Sideloadly，也可勾选 Wi-Fi 自动续签。",
+                "<strong>数量限制</strong>：每个免费 Apple ID 在同一台设备上最多同时激活 <strong>3 个</strong>自签 App。",
+                "<strong>保留原 IPA</strong>：续签和换机都需要用到 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>，建议另存一份备份。"
+              ],
+              faqs: [
+                "<strong>提示 <code>Unable to sign / -22411 / Anisette</code></strong>：确认已安装官网版 iTunes/iCloud 并登录过一次；Sideloadly 设置里可将 Anisette 切换为 Remote 或重启工具重试。",
+                "<strong>提示 <code>Maximum number of apps reached</code></strong>：免费账号 7 天内已签满 3 个 App（含 AltStore/SideStore 自身），删掉不用的或换另一个 Apple ID 即可。",
+                "<strong>提示「此 App 无法安装，因为无法验证其完整性」</strong>：检查手机是否联网、是否在「VPN 与设备管理」信任了证书，或是否超过 7 天需要重新续签。"
+              ],
+              links: [
+                { label: "Sideloadly 官网", url: "https://sideloadly.io/" },
+                { label: "AltStore 官网", url: "https://altstore.io/" },
+                { label: "SideStore 官网", url: "https://sidestore.io/" }
+              ]
             },
             {
+              id: "developer-adhoc",
+              shortLabel: "方式 B · 开发者账号",
+              tag: "1 年免续签 · 付费",
+              tagTone: "",
               title: "方式 B · 自有开发者账号",
-              desc: "使用个人 $99/年 Apple Developer 账号绑定设备 UDID 后进行 Ad-Hoc 重签，单次有效期 1 年，免去每周续签烦恼。"
+              desc: "使用个人 $99/年 Apple Developer 账号绑定设备 UDID 后 Ad-Hoc 重签，一次签名稳定使用 1 年。",
+              subtitle: "适合已有 Apple Developer 账号的用户，一次重签有效期最长 365 天",
+              stats: [
+                { label: "费用", value: "$99 / 年（苹果官方）" },
+                { label: "有效期", value: "最长 1 年（随证书）" },
+                { label: "适用系统", value: "iOS 15.0+" },
+                { label: "操作难度", value: "★★★ 中等" }
+              ],
+              prereqs: [
+                "已开通并激活的个人或组织 <strong>Apple Developer Program</strong> 账号（$99/年）",
+                "目标 iPhone / iPad 的 <strong>UDID</strong>（可在 macOS Finder 或 Windows iTunes / Sideloadly 查看设备信息获取）",
+                "已下载本页的 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>",
+                "重签工具：macOS 可用 Xcode / iOS App Signer；跨平台也可用 Sideloadly（填入开发者账号）"
+              ],
+              steps: [
+                {
+                  title: "登记测试设备 UDID",
+                  detail: "登录 <strong>Apple Developer Console</strong> → <code>Certificates, Identifiers & Profiles</code> → <code>Devices</code>，点击 <code>+</code> 添加你的 iPhone / iPad UDID（每年最多登记 100 台）。"
+                },
+                {
+                  title: "创建证书与 App ID",
+                  detail: "在 <code>Certificates</code> 创建 <strong>Apple Distribution</strong>（或 Development）证书并下载安装到本机钥匙串；在 <code>Identifiers</code> 注册 <code>com.folio.reader</code>（如被占用可改为你自己的唯一 Bundle ID，例如 <code>com.你的名字.folio</code>）。"
+                },
+                {
+                  title: "生成 Ad-Hoc 描述文件",
+                  detail: "在 <code>Profiles</code> 新建 <strong>Ad Hoc</strong> 类型的 Provisioning Profile，关联刚创建的 App ID、证书与目标设备 UDID，下载保存为 <code>.mobileprovision</code> 文件。"
+                },
+                {
+                  title: "使用工具对 IPA 重签",
+                  detail: "打开重签工具（如 <strong>iOS App Signer</strong> / <strong>zsign</strong> / <strong>Sideloadly</strong>）：选择 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>、你的签名证书及 <code>.mobileprovision</code> 描述文件，输出已签名的 <code>.ipa</code>。"
+                },
+                {
+                  title: "安装到设备并开启开发者模式",
+                  detail: "通过 Finder（macOS）、Apple Configurator、Xcode（<code>Window → Devices and Simulators</code>）或 Sideloadly 将重签后的 IPA 装入手机。如使用 Development 证书，iOS 16+ 同样需开启「开发者模式」。"
+                }
+              ],
+              tips: [
+                "<strong>最省事方案</strong>：如果只是给自己装，直接使用 <strong>Sideloadly</strong> 登录你的 $99 开发者账号导入本 IPA 签名即可自动获得 <strong>1 年有效期</strong>（无需手动配描述文件）。",
+                "<strong>安全性提醒</strong>：请勿使用来路不明的第三方共享企业签 / 淘宝拼单证书，既容易突然掉签丢数据，也存在被二次重签篡改的风险。",
+                "<strong>年度续费提醒</strong>：开发者证书到期或账号未续费时，已签名的 App 会失效；重新续签覆盖安装即可保留全部本地数据。"
+              ],
+              faqs: [
+                "<strong>提示 Bundle ID 已被占用</strong>：苹果要求 App ID 全球唯一，重签时改成你自己的域名后缀（如 <code>com.myname.folio</code>）即可正常安装。",
+                "<strong>装好后闪退或提示无法验证</strong>：核对手机 UDID 是否真的勾选在了本次生成的 <code>.mobileprovision</code> 描述文件里，重新生成并重签即可。",
+                "<strong>Windows 上怎么重签？</strong>：可直接用 Windows 版 Sideloadly 登录开发者账号签名安装，或使用开源命令行工具 <code>zsign</code> 配合证书与描述文件重签。"
+              ],
+              links: [
+                { label: "Apple Developer 官网", url: "https://developer.apple.com/account/" },
+                { label: "Sideloadly 官网", url: "https://sideloadly.io/" },
+                { label: "zsign 开源项目", url: "https://github.com/zhlynn/zsign" }
+              ]
             },
             {
+              id: "trollstore",
+              shortLabel: "方式 C · 巨魔商店",
+              tag: "免签永久 · 旧系统专属",
+              tagTone: "warn",
               title: "方式 C · 巨魔商店 TrollStore",
-              desc: "若 iPhone / iPad 处于受支持的旧版 iOS 系统，可直接使用 TrollStore 免签永久安装。"
+              desc: "若设备处于受支持的旧版 iOS 系统，可免签永久安装，无需 7 天续签也无需开发者账号。",
+              subtitle: "利用系统 CoreTrust 漏洞实现永久免签安装，仅支持特定旧版 iOS",
+              stats: [
+                { label: "费用", value: "完全免费" },
+                { label: "有效期", value: "永久（不掉签）" },
+                { label: "适用系统", value: "仅特定旧版 iOS" },
+                { label: "操作难度", value: "★★☆ 视系统而定" }
+              ],
+              prereqs: [
+                "确认你的 iPhone / iPad 系统版本是否支持 TrollStore（<strong>仅支持部分 iOS 14.0 – 16.6.1、16.7 RC（20H18）及 17.0</strong>，具体以官方兼容表为准）",
+                "已按官方指南在设备上装好 <strong>TrollStore（巨魔商店）</strong> 本体",
+                "已通过 Safari / 蓝奏云 / GitHub 下载 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code> 到手机「文件」App"
+              ],
+              steps: [
+                {
+                  title: "核对设备系统版本是否受支持",
+                  detail: "打开手机 <strong>设置 → 通用 → 关于本机</strong> 查看 iOS 版本号。注意：<strong>iOS 17.0.1 及以上（含 iOS 18 / 26）均不支持 TrollStore</strong>，请改用方式 A 或方式 B。"
+                },
+                {
+                  title: "提前安装 TrollStore（如未安装）",
+                  detail: "若手机尚未安装巨魔商店，请前往官方推荐的兼容性向导（<code>ios.cfw.guide/installing-trollstore</code>）按你的机型芯片与系统版本完成 TrollStore 本体安装。"
+                },
+                {
+                  title: "将 IPA 下载到手机本地",
+                  detail: "直接用手机浏览器从本页 GitHub 直链或蓝奏云（提取码 <code>2222</code>）下载 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>；若后缀变成 <code>.ipa.1</code> 或 <code>.zip</code>，在「文件」App 长按重命名改回 <code>.ipa</code>。"
+                },
+                {
+                  title: "导入 TrollStore 一键永久安装",
+                  detail: "在「文件」App 点击或长按「共享」→ 选择 <strong>用 TrollStore 打开</strong>（或在 TrollStore 内点右上角 <code>+</code> → <code>Install IPA File</code> 选中该文件），确认点击 <strong>Install</strong> 即可。"
+                },
+                {
+                  title: "完成启动与使用",
+                  detail: "安装完成后桌面立即出现「拾卷」，<strong>无需信任证书、无需开启开发者模式、永不掉签</strong>。如需卸载，在 TrollStore 内左滑删除或直接在桌面删除即可。"
+                }
+              ],
+              tips: [
+                "<strong>强烈提醒</strong>：TrollStore 仅依赖旧系统漏洞；一旦把手机升级到不支持的新 iOS 版本，将无法继续使用 TrollStore。",
+                "<strong>辨别假官网</strong>：TrollStore 完全开源免费，请仅从 GitHub 官方仓库 <code>opa334/TrollStore</code> 获取，切勿相信任何付费代装或假网站。",
+                "<strong>数据保护</strong>：由于 iOS 版 <code>ke-2.3.5</code> 为最终纪念版不再更新，建议定期在「我的 → 备份与恢复」中导出 <code>backup.zip</code> 或开启 WebDAV 同步。"
+              ],
+              faqs: [
+                "<strong>iOS 17.0 以后升级了还能装巨魔吗？</strong>：不能。苹果已修补相关 CoreTrust 漏洞，请使用「方式 A（免费 Apple ID 自签）」或「方式 B（自有开发者账号）」。",
+                "<strong>「共享」菜单里找不到 TrollStore</strong>：可先打开 TrollStore App → 右上角 <code>+</code> → <code>Install IPA File</code>，手动去「文件 → 浏览 → 我的 iPhone → 下载」里选择 IPA。",
+                "<strong>安装后图标白屏或打不开</strong>：打开 TrollStore → <code>Settings</code> → 点击 <strong>Refresh App Registrations</strong> 刷新注册后即可恢复。"
+              ],
+              links: [
+                { label: "TrollStore 官方仓库", url: "https://github.com/opa334/TrollStore" },
+                { label: "官方兼容性与安装向导", url: "https://ios.cfw.guide/installing-trollstore/" }
+              ]
             }
           ]
         },
@@ -808,6 +1229,100 @@
 
     document.getElementById("lightbox").addEventListener("click", () => {
       document.getElementById("lightbox").classList.remove("open");
+    });
+
+    function openIosGuide(methods, activeIdx) {
+      const modal = document.getElementById("guideModal");
+      const tabsEl = document.getElementById("guideTabs");
+      const bodyEl = document.getElementById("guideBody");
+      const titleEl = document.getElementById("guideTitle");
+      const subEl = document.getElementById("guideSubtitle");
+      if (!modal || !methods || !methods.length) return;
+
+      function renderGuide(idx) {
+        const m = methods[idx] || methods[0];
+        titleEl.textContent = m.title;
+        subEl.textContent = m.subtitle || "";
+        tabsEl.innerHTML = methods.map((item, i) => `
+          <button type="button" class="guide-tab ${i === idx ? "active" : ""}" data-guide-tab="${i}">${item.shortLabel || item.title}</button>
+        `).join("");
+        tabsEl.querySelectorAll("[data-guide-tab]").forEach(btn => {
+          btn.addEventListener("click", () => renderGuide(Number(btn.dataset.guideTab)));
+        });
+
+        bodyEl.innerHTML = `
+          ${m.stats && m.stats.length ? `
+          <div class="guide-stats">
+            ${m.stats.map(s => `
+              <div class="guide-stat">
+                <div class="guide-stat-label">${s.label}</div>
+                <div class="guide-stat-value">${s.value}</div>
+              </div>
+            `).join("")}
+          </div>
+          ` : ""}
+          ${m.prereqs && m.prereqs.length ? `
+          <div class="guide-block">
+            <h4>安装前准备</h4>
+            <ul>${m.prereqs.map(p => `<li>${p}</li>`).join("")}</ul>
+          </div>
+          ` : ""}
+          ${m.steps && m.steps.length ? `
+          <div class="guide-block">
+            <h4>详细操作步骤</h4>
+            <ol class="guide-steps">
+              ${m.steps.map((st, i) => `
+                <li class="guide-step">
+                  <div class="guide-step-num">${i + 1}</div>
+                  <div><strong>${st.title}</strong><span>${st.detail}</span></div>
+                </li>
+              `).join("")}
+            </ol>
+          </div>
+          ` : ""}
+          ${m.tips && m.tips.length ? `
+          <div class="guide-note">
+            <ul style="margin:0;padding-left:18px;display:grid;gap:5px;">
+              ${m.tips.map(t => `<li>${t}</li>`).join("")}
+            </ul>
+          </div>
+          ` : ""}
+          ${m.faqs && m.faqs.length ? `
+          <div class="guide-block">
+            <h4>常见报错与排查</h4>
+            <ul>${m.faqs.map(f => `<li>${f}</li>`).join("")}</ul>
+          </div>
+          ` : ""}
+          ${m.links && m.links.length ? `
+          <div class="guide-block">
+            <h4>官方工具与参考</h4>
+            <div class="guide-links">
+              ${m.links.map(l => `<a class="btn btn-secondary btn-sm" href="${l.url}" target="_blank" rel="noopener">${l.label} ↗</a>`).join("")}
+            </div>
+          </div>
+          ` : ""}
+        `;
+        bodyEl.scrollTop = 0;
+      }
+
+      renderGuide(activeIdx);
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeIosGuide() {
+      const modal = document.getElementById("guideModal");
+      if (!modal) return;
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    document.getElementById("guideClose").addEventListener("click", closeIosGuide);
+    document.getElementById("guideModal").addEventListener("click", e => {
+      if (e.target.id === "guideModal") closeIosGuide();
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeIosGuide();
     });
 
     function renderTabs(activeId) {
@@ -964,21 +1479,21 @@
             </div>
             <div class="apk-size">${app.ios.size}</div>
             <div class="apk-actions">
+              <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">蓝奏云高速下载（密码 ${app.lanzou.code}）</a>
               ${app.releasesUploaded ? `
-                <a class="btn btn-primary btn-sm" href="${releaseUrl(app.tag, app.ios.file)}" rel="noopener">官方直链</a>
+                <a class="btn btn-secondary btn-sm" href="${releaseUrl(app.tag, app.ios.file)}" rel="noopener">官方直链</a>
                 ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + releaseUrl(app.tag, app.ios.file)}" rel="noopener">${m.label}</a>`).join("")}
-                <a class="btn btn-secondary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">蓝奏云</a>
-              ` : `
-                <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">前往蓝奏云</a>
-              `}
+              ` : ""}
             </div>
           </div>
           <div class="ios-methods">
-            ${app.ios.methods.map(m => `
-              <div class="ios-method">
+            ${app.ios.methods.map((m, idx) => `
+              <button type="button" class="ios-method" data-ios-guide="${idx}" aria-label="查看${m.title}详细教程">
+                <span class="ios-method-tag ${m.tagTone || ""}">${m.tag || "安装方式"}</span>
                 <h3>${m.title}</h3>
                 <p>${m.desc}</p>
-              </div>
+                <span class="ios-method-cta">查看详细教程 →</span>
+              </button>
             `).join("")}
           </div>
           <ul class="tips-list" style="margin-top:14px;">
@@ -1047,6 +1562,11 @@
       document.querySelectorAll("[data-preview]").forEach(el => {
         el.addEventListener("click", () => openLightbox(el.dataset.preview));
       });
+      if (app.ios && app.ios.methods) {
+        document.querySelectorAll("[data-ios-guide]").forEach(btn => {
+          btn.addEventListener("click", () => openIosGuide(app.ios.methods, Number(btn.dataset.iosGuide)));
+        });
+      }
       if (app.videos && app.videos.length) {
         const videoEl = document.getElementById("demoVideo");
         const descEl = document.getElementById("demoVideoDesc");

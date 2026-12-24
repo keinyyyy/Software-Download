@@ -83,19 +83,58 @@
 > **重要说明**：自 **`ke-2.3.5`** 起，本项目**仅继续开发、构建与维护 Android 版，不再制作或维护 iOS 版**。  
 > 原因：iOS 免费 Apple ID 自签每 7 天过期、TestFlight / Ad-Hoc / App Store 均需持续投入 **$99/年** 开发者账号成本，且上架审核无法保留内置第三方书源。因此将 `ke-2.3.5` 作为 **iOS 最终纪念版** 永久留存。
 
-| 文件名 | 最低系统 | Bundle ID | 大小 | 直链下载 | MD5 校验 |
+| 文件名 | 最低系统 | Bundle ID | 大小 | 下载入口 | MD5 校验 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | [下载 IPA](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `5DFDA10BF4FB22627863ADF631F12409` |
+| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | [**蓝奏云（密码 `2222`）**](https://kein2.lanzouw.com/iGkPJ4knl67c)<br>[GitHub 直链](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `5DFDA10BF4FB22627863ADF631F12409` |
 
 - **SHA-256**：`E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546`
 - **构建来源**：GitHub Actions `macos-15` 首次实编验证通过（119 个条目校验完好，含 `device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
 - **与 Android 差异**：本包使用明文默认资产，不含 Android 端对应的 `libfolio_shield.so` 原生加固库；这是**无签名 IPA**，不能直接点开安装。
 
-### iOS 安装与自签方式（三选一）
+### iOS 安装与自签方式（点击展开详细教程）
 
-1. **方式 A · 免费 Apple ID 自签（最常用）**：在电脑使用 **Sideloadly**，或配合 **AltStore / SideStore** 导入 `Folio-ke-2.3.5-ios-unsigned.ipa` 并用自己的 Apple ID 签名装机。免费账号每 **7 天**需续签一次，建议保留原 IPA 文件。
-2. **方式 B · 自有苹果开发者账号 Ad-Hoc**：使用个人 **$99/年** Apple Developer 账号绑定设备 UDID 后重签，单次有效期 1 年。
-3. **方式 C · 巨魔商店 TrollStore（旧系统专属）**：若设备处于 TrollStore 支持的旧版 iOS 系统，可直接免签永久安装。
+<details>
+<summary><strong>方式 A · 免费 Apple ID 自签（推荐大多数人 · 零费用 · 每 7 天续签）</strong></summary>
+
+- **准备条件**：Windows / macOS 电脑 + 数据线 + 已下载 `Folio-ke-2.3.5-ios-unsigned.ipa` + 任意普通 Apple ID（Windows 需安装**官网版** iTunes 与 iCloud）。
+- **步骤**：
+  1. 安装签名工具：新手首选 [Sideloadly](https://sideloadly.io/)；如需无线自动续签可选 [AltStore](https://altstore.io/) 或 [SideStore](https://sidestore.io/)。
+  2. 数据线连接手机并解锁，弹窗点击「信任此电脑」。
+  3. 打开 Sideloadly，确认识别到设备，拖入 `Folio-ke-2.3.5-ios-unsigned.ipa`，填入 Apple ID 邮箱。
+  4. 点击 **Start**，输入密码与 6 位验证码，等待显示 `Done` 安装完成。
+  5. **首次必做**：前往 **设置 → 通用 → VPN 与设备管理 → 开发者 APP**，信任你的 Apple ID。
+  6. **iOS 16+ 必做**：前往 **设置 → 隐私与安全性 → 开发者模式**，开启后重启并确认。
+- **提醒**：免费账号最多同时激活 **3 个**自签 App；7 天到期后不会丢数据，用同一 Apple ID 重新覆盖安装即可续签 7 天。
+
+</details>
+
+<details>
+<summary><strong>方式 B · 自有开发者账号 Ad-Hoc（$99/年 · 最长 1 年免续签）</strong></summary>
+
+- **准备条件**：已开通的 Apple Developer 账号（$99/年）、设备 UDID、`Folio-ke-2.3.5-ios-unsigned.ipa`。
+- **最省事方式**：直接用 Sideloadly 登录开发者账号导入 IPA 签名，即可自动获得 1 年有效期。
+- **标准重签步骤**：
+  1. 在 [Apple Developer 后台](https://developer.apple.com/account/) → `Devices` 添加设备 UDID。
+  2. 在 `Certificates` 创建证书，在 `Identifiers` 注册唯一 Bundle ID（若 `com.folio.reader` 被占用请改用自己的）。
+  3. 在 `Profiles` 创建 **Ad Hoc** 描述文件并下载 `.mobileprovision`。
+  4. 使用 iOS App Signer / [zsign](https://github.com/zhlynn/zsign) 等工具重签输出已签名 `.ipa`。
+  5. 通过 Finder、Apple Configurator、Xcode 或 Sideloadly 装机即可。
+- **提醒**：请勿使用来路不明的共享企业签/拼单证书，存在掉签丢数据与被二次重签风险。
+
+</details>
+
+<details>
+<summary><strong>方式 C · 巨魔商店 TrollStore（永久免签 · 仅支持特定旧版 iOS）</strong></summary>
+
+- **适用系统**：仅支持部分 **iOS 14.0 – 16.6.1、16.7 RC（20H18）及 17.0**（**iOS 17.0.1 及以上不支持**，请以[官方兼容表](https://ios.cfw.guide/installing-trollstore/)为准）。
+- **步骤**：
+  1. 在 **设置 → 通用 → 关于本机** 核对系统版本受支持后，参考官方仓库 [opa334/TrollStore](https://github.com/opa334/TrollStore) 安装 TrollStore 本体。
+  2. 在手机下载 `Folio-ke-2.3.5-ios-unsigned.ipa`（若蓝奏云后缀变为 `.ipa.1` 或 `.zip` 请改回 `.ipa`）。
+  3. 在「文件」App 共享给 TrollStore，或在 TrollStore 点右上角 `+` → `Install IPA File` 选择安装。
+  4. 装完即永久可用，无需信任证书或开发者模式。
+- **提醒**：请仅从 GitHub 官方仓库获取 TrollStore，切勿使用付费代装；如需保留永久免签能力请勿升级系统。
+
+</details>
 
 ### iOS 长期使用提示
 
