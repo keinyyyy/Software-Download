@@ -581,7 +581,7 @@
         <a class="chip-link" href="#ios">iOS 最终版</a>
         <a class="chip-link" href="#videos">演示视频</a>
         <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">仓库介绍</a>
-        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">历史版本</a>
+        <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">全部版本</a>
       </div>
     </header>
 
@@ -589,8 +589,8 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>国内用户请优先使用蓝奏云高速下载（提取码 <code>2222</code>），下载后可核对页面公布的 MD5 / SHA-256 校验值。</p>
-      <p>历史归档与版本发布见 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> · 仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a>。</p>
+      <p>所有安装包均为官方校验版本，支持 <strong>蓝奏云高速分流</strong>（提取码 <code>2222</code>）与 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链双通道下载。</p>
+      <p>国内用户优先推荐使用蓝奏云；海外或需要拉取原文件时可使用 GitHub Releases 或「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）· 仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a>。</p>
       <p>本软件由 <strong>kein</strong> 独立开发维护，完全免费、零广告、零账号，严禁篡改、重打包或二次倒卖。</p>
     </footer>
   </div>
@@ -617,7 +617,7 @@
         version: "ke-2.3.5",
         buildInfo: "2.3.5+11 · 2026-12-24",
         tag: "folio-ke-2.3.5",
-        releasesUploaded: false, // 将 ke-2.3.5 安装包上传至 GitHub Releases 后改为 true 即可启用直链与加速按钮
+        releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.3.5，启用官方直链与加速线路
         icon: "folio/icon.png",
         heroImage: "folio/screenshots/03_home_bookmall.png",
         tagline: "零广告、零账号、纯本地优先的三合一数字书房阅读器，集小说、漫画、听书、开放文学与期刊杂志于一体。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
@@ -866,6 +866,9 @@
               <button class="btn btn-secondary" type="button" data-copy="${app.lanzou.code}">
                 复制提取码 ${app.lanzou.code}
               </button>
+              <a class="btn btn-secondary" href="${primaryUrl}" rel="noopener">
+                GitHub 直链（${primary.arch}）
+              </a>
               <a class="btn btn-secondary" href="#ios">iOS 安装说明</a>
             </div>
             <div class="download-meta">
@@ -936,7 +939,11 @@
             <p class="download-meta" style="margin-top:12px;">
               说明：GitHub Releases 目前保留历史版本（如 <code>folio-ke-2.3.4</code>），最新版 <code>${app.version}</code> 请统一从上方蓝奏云获取（提取码 <code>${app.lanzou.code}</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener" style="text-decoration:underline;">查看历史版本</a>
             </p>
-          ` : ""}
+          ` : `
+            <p class="download-meta" style="margin-top:12px;">
+              当前为双通道分发：<strong>国内优先蓝奏云</strong>（提取码 <code>${app.lanzou.code}</code>），海外或原文件直下可使用 <strong>GitHub Releases</strong>（<code>${app.tag}</code>）及「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases/tag/${app.tag}" target="_blank" rel="noopener" style="text-decoration:underline;">打开 Release 页面</a>
+            </p>
+          `}
         </section>
 
         ${app.ios ? `
@@ -959,6 +966,8 @@
             <div class="apk-actions">
               ${app.releasesUploaded ? `
                 <a class="btn btn-primary btn-sm" href="${releaseUrl(app.tag, app.ios.file)}" rel="noopener">官方直链</a>
+                ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + releaseUrl(app.tag, app.ios.file)}" rel="noopener">${m.label}</a>`).join("")}
+                <a class="btn btn-secondary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">蓝奏云</a>
               ` : `
                 <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">前往蓝奏云</a>
               `}

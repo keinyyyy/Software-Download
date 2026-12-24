@@ -11,7 +11,7 @@
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
 - **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）
-- **历史版本归档**：https://github.com/keinyyyy/Software-Download/releases
+- **GitHub Releases（`folio-ke-2.3.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
 
 ---
 
@@ -53,19 +53,19 @@
 
 ## 下载安装包（`ke-2.3.5`）
 
-**统一高速下载入口（蓝奏云 · 含 Android + iOS）**：  
-**链接**：https://kein2.lanzouw.com/iGkPJ4knl67c  
-**提取码**：**`2222`**
+**双通道下载入口（含 Android + iOS）**：  
+- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）  
+- **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
 
-> 注：GitHub Releases 目前保留历史版本（`folio-ke-2.3.4`），最新版 `ke-2.3.5` 请统一从上方蓝奏云获取。下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
+下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
 ### Android 正式签名加固版（持续维护主力版）
 
-| 文件名 | 适用设备 | 大小 | MD5 校验 |
-| :--- | :--- | :---: | :---: |
-| **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 30.46 MB | `E0B954DBE96548A38FC4513BCB01CE10` |
-| `Folio-ke-2.3.5-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 28.57 MB | `5879F3971392B683634997A23DDC7D63` |
-| `Folio-ke-2.3.5-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 32.01 MB | `117B049282C4CFC662BE9F01CFDCB8D4` |
+| 文件名 | 适用设备 | 大小 | 直链下载 | MD5 校验 |
+| :--- | :--- | :---: | :---: | :--- |
+| **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 30.46 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-arm64-v8a-release.apk) | `E0B954DBE96548A38FC4513BCB01CE10` |
+| `Folio-ke-2.3.5-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 28.57 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-armeabi-v7a-release.apk) | `5879F3971392B683634997A23DDC7D63` |
+| `Folio-ke-2.3.5-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 32.01 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-x86_64-release.apk) | `117B049282C4CFC662BE9F01CFDCB8D4` |
 
 <details>
 <summary>查看 Android SHA-256 校验值</summary>
@@ -83,9 +83,9 @@
 > **重要说明**：自 **`ke-2.3.5`** 起，本项目**仅继续开发、构建与维护 Android 版，不再制作或维护 iOS 版**。  
 > 原因：iOS 免费 Apple ID 自签每 7 天过期、TestFlight / Ad-Hoc / App Store 均需持续投入 **$99/年** 开发者账号成本，且上架审核无法保留内置第三方书源。因此将 `ke-2.3.5` 作为 **iOS 最终纪念版** 永久留存。
 
-| 文件名 | 最低系统 | Bundle ID | 大小 | MD5 校验 |
-| :--- | :---: | :---: | :---: | :---: |
-| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | `5DFDA10BF4FB22627863ADF631F12409` |
+| 文件名 | 最低系统 | Bundle ID | 大小 | 直链下载 | MD5 校验 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | [下载 IPA](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `5DFDA10BF4FB22627863ADF631F12409` |
 
 - **SHA-256**：`E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546`
 - **构建来源**：GitHub Actions `macos-15` 首次实编验证通过（119 个条目校验完好，含 `device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
