@@ -10,7 +10,7 @@
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）
+- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/i8YYB4knusne（提取码：**`2222`**）
 - **GitHub Releases（`folio-ke-2.3.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
 
 ---
@@ -54,7 +54,7 @@
 ## 下载安装包（`ke-2.3.5`）
 
 **双通道下载入口（含 Android + iOS）**：  
-- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）  
+- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/i8YYB4knusne（提取码：**`2222`**）  
 - **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
@@ -85,7 +85,7 @@
 
 | 文件名 | 最低系统 | Bundle ID | 大小 | 下载入口 | MD5 校验 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名 · 资产已加密） | iOS 15.0 | `com.folio.reader` | 14.32 MB（15,020,270 字节） | [**蓝奏云（密码 `2222`）**](https://kein2.lanzouw.com/iGkPJ4knl67c)<br>[GitHub 直链](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `32F5C2822EB316BB683F1F9B15F6A2D7` |
+| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名 · 资产已加密） | iOS 15.0 | `com.folio.reader` | 14.32 MB（15,020,270 字节） | [**蓝奏云（密码 `2222`）**](https://kein2.lanzouw.com/i8YYB4knusne)<br>[GitHub 直链](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `32F5C2822EB316BB683F1F9B15F6A2D7` |
 
 - **SHA-256**：`15BC009B716CA2C045B222ED4582255BA73C50A30F2BA3C1EF460E0D8D0BF37A`
 - **构建来源**：GitHub Actions `macos-15` 实编验证通过（Run `51531460645`，119 个条目校验完好，含 `CryptoKit` `AES-256-GCM` 资产解密、Dart `--obfuscate` 混淆、`device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
