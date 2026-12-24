@@ -1,6 +1,6 @@
 # 拾卷 · Folio
 
-![Version](https://img.shields.io/badge/version-ke--2.3.5-6B5B45)
+![Version](https://img.shields.io/badge/version-ke--2.3.6-6B5B45)
 ![Android](https://img.shields.io/badge/Android-正式签名加固版-3DDC84)
 ![iOS](https://img.shields.io/badge/iOS-ke--2.3.5%20最终纪念版-8A5A19)
 ![Ad-Free](https://img.shields.io/badge/纯净体验-零广告%20%C2%B7%20零账号-5C7C6B)
@@ -11,19 +11,19 @@
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
 - **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iGkPJ4knl67c
-- **GitHub Releases（`folio-ke-2.3.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
+- **GitHub Releases（`folio-ke-2.3.6`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6
 
 ---
 
-## `ke-2.3.5`（`2.3.5+11`）更新日志
+## `ke-2.3.6`（`2.3.6+12`）更新日志
 
-> 发布日期：2026-12-24 · 相比 `ke-2.3.4` 正式版主要更新：
+> 发布日期：2026-12-24 · 相比 `ke-2.3.5` 正式版主要更新：
 
-1. **局域网扫码直连**：新增纯 Dart 零依赖二维码生成组件，在「我的 → 局域网传书」直接展示可扫码二维码，并支持多网卡 IP 一键切换。
-2. **局域网 Web 管理台升级为四标签页**：电脑浏览器支持拖拽传 TXT / EPUB，新增**书源读取 / 编辑保存 / 启停 / 删除 / 批量测速**、**未保存草稿全链路实时调试**（搜书 → 详情 → 目录 → 正文）以及**一键备份导出 / 恢复**。
-3. **iOS 原生能力对齐与最终纪念版留档**：补齐屏幕常亮、窗口亮度保存/恢复、真实电量读取、Keychain 安全存储与局域网权限说明，并在 macOS 云端首次实编产出 `Folio-ke-2.3.5-ios-unsigned.ipa`。
-4. **Android 加固发版与命名规范统一**：7 份内置资产经 AES-256-GCM 加密 + V2 正式签名 + 零明文泄漏校验通过；全部安装包统一带上版本号，便于识别与留存。
-5. **回归测试与文档同步**：`flutter analyze` 0 issues、159/159 单元与组件测试全部通过，同步更新使用手册与归档说明。
+1. **彻底修复阅读界面卡顿与文字跳动**：锁定小说与漫画阅读页安全区与软键盘高度（`resizeToAvoidBottomInset: false` + 稳定安全区内边距），呼出菜单、开弹窗、弹键盘时正文不再跳动或全章重排。
+2. **全项目 `BackdropFilter` 清零 & 3D 曲面卷页 Shader**：壁纸改用 `RepaintBoundary` + `ImageFiltered`，控制栏改为实感半透明面板；仿真翻页采用单层 GLSL Shader（`shaders/page_curl.frag`，自动回退贝塞尔）。
+3. **免网盘多设备同步**：新增本地/Syncthing 目录双向合并同步，以及同一 Wi-Fi 下双机直连一次性令牌双向同步。
+4. **原生拖选光标划线与书源订阅管理**：升级选段面板为原生 `SelectableText` 蓝条光标划词；新增书源订阅管理面板与重启自动恢复定时检查。
+5. **系统能力与验证**：新增 Android 桌面小组件、App Shortcuts、网络安全配置、更新检查、FTS5 正文全文搜索、「用拾卷打开」TXT/EPUB；`flutter analyze` 0 问题，**177/177** 测试全绿。
 
 ---
 
@@ -51,11 +51,11 @@
 
 ---
 
-## 下载安装包（`ke-2.3.5`）
+## 下载安装包（`ke-2.3.6`）
 
 **Android 正式版下载入口**：  
 - **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）  
-- **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
+- **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
@@ -63,16 +63,16 @@
 
 | 文件名 | 适用设备 | 大小 | 直链下载 | MD5 校验 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 30.46 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-arm64-v8a-release.apk) | `E0B954DBE96548A38FC4513BCB01CE10` |
-| `Folio-ke-2.3.5-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 28.57 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-armeabi-v7a-release.apk) | `5879F3971392B683634997A23DDC7D63` |
-| `Folio-ke-2.3.5-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 32.01 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-x86_64-release.apk) | `117B049282C4CFC662BE9F01CFDCB8D4` |
+| **`Folio-ke-2.3.6-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 30.69 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.6/Folio-ke-2.3.6-arm64-v8a-release.apk) | `53AAC8A7B02EE25635A57FED68A004D7` |
+| `Folio-ke-2.3.6-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 28.84 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.6/Folio-ke-2.3.6-armeabi-v7a-release.apk) | `C17C5B5675976B957F926199430C5E71` |
+| `Folio-ke-2.3.6-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 32.31 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.6/Folio-ke-2.3.6-x86_64-release.apk) | `EE62451C4E521946C6F52264394B5AFB` |
 
 <details>
 <summary>查看 Android SHA-256 校验值</summary>
 
-- `Folio-ke-2.3.5-arm64-v8a-release.apk`: `206D0ED1131E93CE2BAB0B26C7E8D1FC38BBAC591B791B792F7132D943D22344`
-- `Folio-ke-2.3.5-armeabi-v7a-release.apk`: `64196060375213980B9ED596CC30F0B3326F6D33A1713A00AB4C188938EDFBDE`
-- `Folio-ke-2.3.5-x86_64-release.apk`: `D8A2F0704F9A7B47EC1954FD74E04B8D046A3B93A74930146F4CEF01ED357C5BF`
+- `Folio-ke-2.3.6-arm64-v8a-release.apk`: `BB09B119DD3E0CDB0C694B6AD945BBFB77D9464EEB18F11299D4A7F92B87DC99`
+- `Folio-ke-2.3.6-armeabi-v7a-release.apk`: `F17FDC0A4BE0791D78F05B64CDE10C2D09A6D8BFDEA5492D30BB4B2ED3F411B7`
+- `Folio-ke-2.3.6-x86_64-release.apk`: `3BBE9223B527F8AF35BB3F6D3625215610FA492F822D0A35`
 
 </details>
 
@@ -183,12 +183,12 @@
 ## 常见问题
 
 **1. Android 应该选哪个安装包？**  
-不确定机型时，直接下载 **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
+不确定机型时，直接下载 **`Folio-ke-2.3.6-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
 
 **2. 蓝奏云下载后文件后缀不对怎么办？**  
 部分手机浏览器可能会把文件名改成 `.apk.1`、`.ipa.1` 或打成 `.zip`。只需重命名去掉多余后缀（或先解压）即可正常安装 / 导入自签工具。
 
-**3. 从旧版升级到 `ke-2.3.5` 会丢书架吗？**  
+**3. 从旧版升级到 `ke-2.3.6` 会丢书架吗？**  
 从 `ke-2.3.4` 等正式签名版升级可直接覆盖安装，数据完整保留；若之前安装的是签名不同的测试版（debug），请先在 **「我的 → 一键全量搬家」** 导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。
 
 **4. 换手机怎么迁移数据？**  
