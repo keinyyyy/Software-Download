@@ -148,15 +148,27 @@
 
 | 版本 | 时长 | 大小 | 在线观看 / 下载 |
 | :--- | :---: | :---: | :--- |
-| **精简快览版** | 26s | 2.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_26s.mp4) |
-| **标准讲解版** | 2m35s | 4.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_2m35s.mp4) |
-| **全功能完整版** | 5m28s | 9.9 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke234_5m28s.mp4) |
+| **精简快览版** | 28s | 2.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_28s.mp4) |
+| **标准讲解版** | 2m55s | 5.0 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_2m55s.mp4) |
+| **全功能完整版** | 6m05s | 10.8 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_6m05s.mp4) |
 
-> 视频基于 `ke-2.3.4` 实拍，核心阅读界面与交互体验与 `ke-2.3.5` 一致。
+> 全部视频已同步更新为 `ke-2.3.5` 实拍，包含局域网扫码直连与四标签页电脑端 Web 控制台演示。
 
 ---
 
 ## 界面预览
+
+### `ke-2.3.5` 更新内容截图
+
+| 欢迎引导页 · `ke-2.3.5` | 局域网扫码直连（含二维码与令牌） |
+| :---: | :---: |
+| ![欢迎引导页](screenshots/01_welcome_ke235.png) | ![局域网扫码直连](screenshots/31_lan_qr_ke235.png) |
+
+**四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）**
+
+![四标签页电脑端 Web 控制台](screenshots/33_lan_web_console.png)
+
+### 核心界面一览
 
 | 首页聚合书城 | 拾卷书房 · 书架 | 纯净阅读体验 | 排版工坊 |
 | :---: | :---: | :---: | :---: |

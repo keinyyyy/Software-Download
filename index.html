@@ -717,18 +717,50 @@
     }
     .shot {
       margin: 0;
+      position: relative;
       cursor: zoom-in;
       border-radius: 14px;
       overflow: hidden;
       border: 1px solid var(--border);
       background: var(--surface-soft);
+      display: flex;
+      flex-direction: column;
       transition: transform 0.16s ease;
     }
     .shot:hover { transform: translateY(-3px); }
+    .shot.wide { grid-column: span 2; }
+    .shot-media {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-soft);
+    }
+    .shot.wide .shot-media {
+      padding: 12px;
+      background: #f8f5ef;
+    }
     .shot img {
       display: block;
       width: 100%;
       height: auto;
+    }
+    .shot.wide img {
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .shot-badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(47, 93, 91, 0.92);
+      color: #fff;
+      letter-spacing: 0.2px;
+      pointer-events: none;
     }
     .shot figcaption {
       padding: 8px 10px;
@@ -776,6 +808,9 @@
       max-height: 90vh;
       border-radius: 16px;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .lightbox img.wide {
+      max-width: min(94vw, 1080px);
     }
 
     /* Toast */
@@ -1150,30 +1185,33 @@
         videos: [
           {
             id: "quick",
-            label: "精简快览版 · 26s",
-            desc: "26 秒快速浏览核心界面与阅读体验（2.2 MB · 演示录像基于 ke-2.3.4 实拍，核心体验一致）",
-            src: "folio/videos/folio_ke234_26s.mp4",
-            poster: "folio/screenshots/03_home_bookmall.png",
+            label: "精简快览版 · 28s",
+            desc: "28 秒快速浏览核心界面与 ke-2.3.5 新版亮点（2.2 MB · 无旁白淡入淡出）",
+            src: "folio/videos/folio_ke235_28s.mp4",
+            poster: "folio/screenshots/01_welcome_ke235.png",
             size: "2.2 MB"
           },
           {
             id: "standard",
-            label: "标准讲解版 · 2m35s",
-            desc: "2 分 35 秒完整介绍书城、阅读、听书与换机功能（4.4 MB · 演示录像基于 ke-2.3.4 实拍）",
-            src: "folio/videos/folio_ke234_2m35s.mp4",
+            label: "标准讲解版 · 2m55s",
+            desc: "2 分 55 秒讲解书城、阅读、听书、局域网扫码直连与换机功能（5.0 MB · 含旁白字幕）",
+            src: "folio/videos/folio_ke235_2m55s.mp4",
             poster: "folio/screenshots/10_clean_reader.png",
-            size: "4.4 MB"
+            size: "5.0 MB"
           },
           {
             id: "full",
-            label: "全功能完整版 · 5m28s",
-            desc: "5 分 28 秒逐项演示全部核心功能与设置细节（9.9 MB · 演示录像基于 ke-2.3.4 实拍）",
-            src: "folio/videos/folio_ke234_5m28s.mp4",
-            poster: "folio/screenshots/22_appearance_themes.png",
-            size: "9.9 MB"
+            label: "全功能完整版 · 6m05s",
+            desc: "6 分 05 秒逐项演示全部核心功能、扫码传书与四标签页 Web 控制台（10.8 MB · 含旁白字幕）",
+            src: "folio/videos/folio_ke235_6m05s.mp4",
+            poster: "folio/screenshots/31_lan_qr_ke235.png",
+            size: "10.8 MB"
           }
         ],
         screenshots: [
+          { src: "folio/screenshots/01_welcome_ke235.png", caption: "欢迎引导页 · ke-2.3.5", badge: "ke-2.3.5" },
+          { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连（含二维码与令牌）", badge: "ke-2.3.5 新增" },
+          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）", badge: "ke-2.3.5 升级", wide: true },
           { src: "folio/screenshots/03_home_bookmall.png", caption: "首页聚合书城" },
           { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 书架" },
           { src: "folio/screenshots/10_clean_reader.png", caption: "纯净阅读体验" },
@@ -1221,9 +1259,11 @@
       }
     }
 
-    function openLightbox(src) {
+    function openLightbox(src, isWide) {
       const box = document.getElementById("lightbox");
-      document.getElementById("lightboxImg").src = src;
+      const img = document.getElementById("lightboxImg");
+      img.classList.toggle("wide", Boolean(isWide));
+      img.src = src;
       box.classList.add("open");
     }
 
@@ -1399,7 +1439,7 @@
 
         <section class="section-card" id="changelog">
           <h2 class="section-title">${app.version} 更新了什么</h2>
-          <p class="section-sub">相比 ke-2.3.4 正式版的主要新增与工程升级：</p>
+          <p class="section-sub">相比 ke-2.3.4 正式版的主要新增与工程升级（<a href="#screenshots" style="text-decoration:underline;color:var(--accent);">查看本次更新截图 ↓</a>）：</p>
           <ul class="changelog-list">
             ${app.changelog.map(item => `<li><strong>${item.title}：</strong>${item.body}</li>`).join("")}
           </ul>
@@ -1536,11 +1576,14 @@
 
         <section class="section-card" id="screenshots">
           <h2 class="section-title">界面预览</h2>
-          <p class="section-sub">点击任意截图可放大查看。</p>
+          <p class="section-sub">首行为 ${app.version} 更新内容截图，点击任意截图可放大查看。</p>
           <div class="gallery">
             ${app.screenshots.map(s => `
-              <figure class="shot" data-preview="${s.src}">
-                <img src="${s.src}" alt="${s.caption}" loading="lazy" />
+              <figure class="shot${s.wide ? " wide" : ""}" data-preview="${s.src}"${s.wide ? ' data-wide="1"' : ""}>
+                ${s.badge ? `<span class="shot-badge">${s.badge}</span>` : ""}
+                <div class="shot-media">
+                  <img src="${s.src}" alt="${s.caption}" loading="lazy" />
+                </div>
                 <figcaption>${s.caption}</figcaption>
               </figure>
             `).join("")}
@@ -1560,7 +1603,7 @@
         btn.addEventListener("click", () => copyText(btn.dataset.copy));
       });
       document.querySelectorAll("[data-preview]").forEach(el => {
-        el.addEventListener("click", () => openLightbox(el.dataset.preview));
+        el.addEventListener("click", () => openLightbox(el.dataset.preview, el.dataset.wide === "1"));
       });
       if (app.ios && app.ios.methods) {
         document.querySelectorAll("[data-ios-guide]").forEach(btn => {
