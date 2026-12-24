@@ -868,8 +868,8 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>所有安装包均为官方校验版本，支持 <strong>蓝奏云高速分流</strong>（提取码 <code>2222</code>）与 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链双通道下载。</p>
-      <p>国内用户优先推荐使用蓝奏云；海外或需要拉取原文件时可使用 GitHub Releases 或「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）· 仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a>。</p>
+      <p>Android 正式版安装包通过 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5" target="_blank" rel="noopener">GitHub Releases</a> 不限速直链与「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）分发。</p>
+      <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · 下载后可核对页面公布的 MD5 / SHA-256 校验值以确保文件完整。</p>
       <p>本软件由 <strong>kein</strong> 独立开发维护，完全免费、零广告、零账号，严禁篡改、重打包或二次倒卖。</p>
     </footer>
   </div>
@@ -920,12 +920,6 @@
           { text: "零广告 · 零账号", ok: true }
         ],
         readmeUrl: "https://github.com/keinyyyy/Software-Download/tree/main/folio",
-        lanzou: {
-          label: "蓝奏云高速下载（Android + iOS）",
-          url: "https://kein2.lanzouw.com/i8YYB4knusne",
-          code: "2222",
-          note: "国内推荐 · 满速免登录 · 内含 Android 三架构正式加固 APK 与 iOS 最终纪念版无签名 IPA"
-        },
         changelog: [
           { title: "局域网扫码直连", body: "新增纯 Dart 零依赖二维码生成组件，手机端「局域网传书」直接展示可扫码二维码，并支持多网卡 IP 一键切换。" },
           { title: "Web 管理台升级为四标签页", body: "电脑浏览器支持拖拽传 TXT/EPUB，新增书源读取/编辑保存/启停/删除/批量测速、书源草稿全链路实时调试（搜书→详情→目录→正文）及一键备份导出/恢复。" },
@@ -970,6 +964,10 @@
           bundleId: "com.folio.reader",
           md5: "32F5C2822EB316BB683F1F9B15F6A2D7",
           sha256: "15BC009B716CA2C045B222ED4582255BA73C50A30F2BA3C1EF460E0D8D0BF37A",
+          lanzou: {
+            url: "https://kein2.lanzouw.com/i8YYB4knusne",
+            code: "2222"
+          },
           notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA · 资产已加密）」。7 份内置资产已全部通过 AES-256-GCM 加密为 .fenc 并启用 Dart 混淆（解压无法直接提取明文书源与规则）。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架限制较多，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
           extraNotes: [
             "本包已在 GitHub Actions macOS-15 环境实编验证通过（含 CryptoKit AES-256-GCM 资产解密、Dart 混淆、屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体 119 个条目校验完好且 0 明文资产泄漏。",
@@ -1225,7 +1223,7 @@
           "Android 机型选择：绝大多数近 6 年发布的手机直接安装 arm64-v8a（推荐）；极老的 32 位手机选 armeabi-v7a；电脑模拟器或 x86 平板选 x86_64。",
           "从旧正式版（如 ke-2.3.4 正式签名版）升级到 ke-2.3.5 可直接覆盖安装，书架与进度完整保留。",
           "若此前安装的是签名不同的 debug 测试版，请先在「我的 → 一键全量搬家」导出备份包 → 卸载旧版 → 安装正式版 → 恢复备份。",
-          "蓝奏云若在部分浏览器下载后文件后缀变成 .apk.1、.ipa.1 或 .zip，重命名去掉多余后缀（或解压）即可正常安装/导入自签工具。",
+          "iOS 蓝奏云下载后若文件后缀变成 .ipa.1 或 .zip，重命名去掉多余后缀（或先解压）即可导入自签工具。",
           "iOS 版为无签名 IPA 最终纪念版（不再更新），自签教程与长期使用提示见上方「iOS 最终纪念版」专栏。",
           "本软件坚持完全免费、零广告、零账号，请勿篡改、重打包、植入广告或二次倒卖。"
         ]
@@ -1415,19 +1413,16 @@
             </div>
             <p class="tagline">${app.tagline}</p>
             <div class="primary-actions">
-              <a class="btn btn-primary" href="${app.lanzou.url}" target="_blank" rel="noopener">
-                ${app.lanzou.label}
+              <a class="btn btn-primary" href="${primaryUrl}" rel="noopener">
+                下载 Android 推荐版（${primary.arch} · ${primary.size}）
               </a>
-              <button class="btn btn-secondary" type="button" data-copy="${app.lanzou.code}">
-                复制提取码 ${app.lanzou.code}
-              </button>
-              <a class="btn btn-secondary" href="${primaryUrl}" rel="noopener">
-                GitHub 直链（${primary.arch}）
+              <a class="btn btn-secondary" href="${ACCEL_PREFIX + primaryUrl}" rel="noopener">
+                国内备用加速
               </a>
-              <a class="btn btn-secondary" href="#ios">iOS 安装说明</a>
+              <a class="btn btn-secondary" href="#downloads">全部架构</a>
             </div>
             <div class="download-meta">
-              版本构建：<code>${app.buildInfo}</code> · 提取码：<code>${app.lanzou.code}</code> · <a href="#videos" style="text-decoration:underline;">观看演示视频</a> · <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">仓库详细介绍</a>
+              版本构建：<code>${app.buildInfo}</code> · <a href="#videos" style="text-decoration:underline;">观看演示视频</a> · <a href="${app.readmeUrl}" target="_blank" rel="noopener" style="text-decoration:underline;">仓库详细介绍</a> · <a href="#ios" style="text-decoration:underline;">iOS 最终纪念版 ↓</a>
             </div>
           </div>
           <div class="hero-preview">
@@ -1447,21 +1442,7 @@
 
         <section class="section-card" id="downloads">
           <h2 class="section-title">下载安装包（Android 正式加固版）</h2>
-          <p class="section-sub">请前往蓝奏云下载对应架构 APK，下载后可核对 MD5 / SHA-256 确保文件完整未被篡改。</p>
-          <div class="apk-row recommended" style="margin-bottom:14px;">
-            <div>
-              <div class="apk-name">
-                <span>国内高速分流 · 蓝奏云（包含 Android + iOS）</span>
-                <span class="badge ok">唯一主入口</span>
-              </div>
-              <div class="apk-desc">${app.lanzou.note}</div>
-              <div class="apk-desc">提取码：<strong><code>${app.lanzou.code}</code></strong><button class="copy-btn" data-copy="${app.lanzou.code}">复制</button> · 链接：<code>${app.lanzou.url}</code><button class="copy-btn" data-copy="${app.lanzou.url}">复制</button></div>
-            </div>
-            <div class="apk-size">不限速</div>
-            <div class="apk-actions">
-              <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">打开蓝奏云</a>
-            </div>
-          </div>
+          <p class="section-sub">请根据设备架构选择对应 APK（GitHub Releases 官方直链 + 备用加速 1 / 2 / 3），下载后可核对 MD5 / SHA-256 确保文件完整未被篡改。</p>
           <div class="apk-list">
             ${app.apks.map(apk => {
               const url = releaseUrl(app.tag, apk.file);
@@ -1479,26 +1460,16 @@
                   </div>
                   <div class="apk-size">${apk.size}</div>
                   <div class="apk-actions">
-                    ${app.releasesUploaded ? `
-                      <a class="btn btn-primary btn-sm" href="${url}" rel="noopener">官方直链</a>
-                      ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + url}" rel="noopener">${m.label}</a>`).join("")}
-                    ` : `
-                      <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">前往蓝奏云</a>
-                    `}
+                    <a class="btn btn-primary btn-sm" href="${url}" rel="noopener">官方直链</a>
+                    ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + url}" rel="noopener">${m.label}</a>`).join("")}
                   </div>
                 </div>
               `;
             }).join("")}
           </div>
-          ${!app.releasesUploaded ? `
-            <p class="download-meta" style="margin-top:12px;">
-              说明：GitHub Releases 目前保留历史版本（如 <code>folio-ke-2.3.4</code>），最新版 <code>${app.version}</code> 请统一从上方蓝奏云获取（提取码 <code>${app.lanzou.code}</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener" style="text-decoration:underline;">查看历史版本</a>
-            </p>
-          ` : `
-            <p class="download-meta" style="margin-top:12px;">
-              当前为双通道分发：<strong>国内优先蓝奏云</strong>（提取码 <code>${app.lanzou.code}</code>），海外或原文件直下可使用 <strong>GitHub Releases</strong>（<code>${app.tag}</code>）及「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases/tag/${app.tag}" target="_blank" rel="noopener" style="text-decoration:underline;">打开 Release 页面</a>
-            </p>
-          `}
+          <p class="download-meta" style="margin-top:12px;">
+            Android 版通过 <strong>GitHub Releases</strong>（<code>${app.tag}</code>）及「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）分发。<a href="https://github.com/keinyyyy/Software-Download/releases/tag/${app.tag}" target="_blank" rel="noopener" style="text-decoration:underline;">打开 Release 页面</a>
+          </p>
         </section>
 
         ${app.ios ? `
@@ -1514,12 +1485,13 @@
               </div>
               <div class="apk-file">${app.ios.file}</div>
               <div class="apk-desc">最低系统：${app.ios.minOs} · Bundle ID：<code>${app.ios.bundleId}</code> · 大小：${app.ios.bytes}</div>
+              ${app.ios.lanzou ? `<div class="apk-desc">iOS 蓝奏云提取码：<strong><code>${app.ios.lanzou.code}</code></strong><button class="copy-btn" data-copy="${app.ios.lanzou.code}">复制</button> · 链接：<code>${app.ios.lanzou.url}</code><button class="copy-btn" data-copy="${app.ios.lanzou.url}">复制</button></div>` : ""}
               <div class="apk-hash">MD5: ${app.ios.md5}<button class="copy-btn" data-copy="${app.ios.md5}">复制</button></div>
               <div class="apk-hash">SHA-256: ${app.ios.sha256}<button class="copy-btn" data-copy="${app.ios.sha256}">复制</button></div>
             </div>
             <div class="apk-size">${app.ios.size}</div>
             <div class="apk-actions">
-              <a class="btn btn-primary btn-sm" href="${app.lanzou.url}" target="_blank" rel="noopener">蓝奏云高速下载（密码 ${app.lanzou.code}）</a>
+              ${app.ios.lanzou ? `<a class="btn btn-primary btn-sm" href="${app.ios.lanzou.url}" target="_blank" rel="noopener">蓝奏云高速下载（密码 ${app.ios.lanzou.code}）</a>` : ""}
               ${app.releasesUploaded ? `
                 <a class="btn btn-secondary btn-sm" href="${releaseUrl(app.tag, app.ios.file)}" rel="noopener">官方直链</a>
                 ${ACCEL_MIRRORS.map(m => `<a class="btn btn-secondary btn-sm" href="${m.prefix + releaseUrl(app.tag, app.ios.file)}" rel="noopener">${m.label}</a>`).join("")}

@@ -10,7 +10,6 @@
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **国内高速下载（蓝奏云）**：https://kein2.lanzouw.com/i8YYB4knusne（提取码：**`2222`**）
 - **GitHub Releases（`folio-ke-2.3.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
 
 ---
@@ -53,10 +52,7 @@
 
 ## 下载安装包（`ke-2.3.5`）
 
-**双通道下载入口（含 Android + iOS）**：  
-- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/i8YYB4knusne（提取码：**`2222`**）  
-- **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5
-
+**Android 正式版下载入口**：[GitHub Releases 官方直链](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.5)（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）。  
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
 ### Android 正式签名加固版（持续维护主力版）
@@ -185,8 +181,8 @@
 **1. Android 应该选哪个安装包？**  
 不确定机型时，直接下载 **`Folio-ke-2.3.5-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
 
-**2. 蓝奏云下载后文件后缀不对怎么办？**  
-部分手机浏览器可能会把文件名改成 `.apk.1`、`.ipa.1` 或打成 `.zip`。只需重命名去掉多余后缀（或先解压）即可正常安装或导入自签工具。
+**2. iOS 蓝奏云下载后文件后缀不对怎么办？**  
+部分手机浏览器可能会把文件名改成 `.ipa.1` 或打成 `.zip`。只需重命名去掉多余后缀（或先解压）即可导入自签工具。
 
 **3. 从旧版升级到 `ke-2.3.5` 会丢书架吗？**  
 从 `ke-2.3.4` 等正式签名版升级可直接覆盖安装，数据完整保留；若之前安装的是签名不同的测试版（debug），请先在 **「我的 → 一键全量搬家」** 导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。
