@@ -5,7 +5,7 @@
 - **公开下载页（推荐）**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iGkPJ4knl67c
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iKphp4ko9l2b
 - **GitHub Releases（`folio-ke-2.3.6`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6
 
 ---
@@ -14,7 +14,7 @@
 
 | 软件 | 简介 | 当前版本 | 平台 | 说明与下载 |
 | :--- | :--- | :---: | :---: | :--- |
-| **[拾卷 · Folio](folio/)** | 零广告、零账号、纯本地优先的三合一数字书房阅读器（小说 + 漫画 + 听书 + 开放文学杂志） | `ke-2.3.6` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [Android 蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iGkPJ4knl67c) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6) |
+| **[拾卷 · Folio](folio/)** | 零广告、零账号、纯本地优先的三合一数字书房阅读器（小说 + 漫画 + 听书 + 开放文学杂志） | `ke-2.3.6` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [Android 蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iKphp4ko9l2b) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6) |
 
 ---
 

@@ -10,7 +10,7 @@
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iGkPJ4knl67c
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iKphp4ko9l2b
 - **GitHub Releases（`folio-ke-2.3.6`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6
 
 ---
@@ -54,7 +54,7 @@
 ## 下载安装包（`ke-2.3.6`）
 
 **Android 正式版下载入口**：  
-- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/iGkPJ4knl67c（提取码：**`2222`**）  
+- **国内高速分流（蓝奏云）**：https://kein2.lanzouw.com/iKphp4ko9l2b（提取码：**`2222`**）  
 - **GitHub Releases 官方直链**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
