@@ -148,21 +148,25 @@
 
 | 版本 | 时长 | 大小 | 在线观看 / 下载 |
 | :--- | :---: | :---: | :--- |
-| **精简快览版** | 28s | 2.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_28s.mp4) |
-| **标准讲解版** | 2m55s | 5.0 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_2m55s.mp4) |
-| **全功能完整版** | 6m05s | 10.8 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke235_6m05s.mp4) |
+| **精简快览版** | 30s | 2.3 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_30s.mp4) |
+| **标准讲解版** | 3m05s | 5.1 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_3m05s.mp4) |
+| **全功能完整版** | 6m33s | 11.5 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_6m33s.mp4) |
 
-> 全部视频已同步更新为 `ke-2.3.5` 实拍，包含局域网扫码直连与四标签页电脑端 Web 控制台演示。
+> 全部视频已同步更新为 `ke-2.3.6` 实拍，完整演示阅读流畅度大修复、3D 卷页 Shader、免网盘双机/目录同步、书源订阅管理、FTS5 离线全文搜索及桌面小组件生态。
 
 ---
 
 ## 界面预览
 
-### `ke-2.3.5` 更新内容截图
+### `ke-2.3.6` 更新内容截图
 
-| 欢迎引导页 · `ke-2.3.5` | 局域网扫码直连（含二维码与令牌） |
+| 欢迎引导页 · `ke-2.3.6` | 免网盘双机 / 目录同步 | 书源订阅管理 | FTS5 离线正文全文搜索 |
+| :---: | :---: | :---: | :---: |
+| ![欢迎引导页](screenshots/01_welcome_ke236.png) | ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![书源订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) |
+
+| 只读检查版本更新 | 局域网扫码直连 |
 | :---: | :---: |
-| ![欢迎引导页](screenshots/01_welcome_ke235.png) | ![局域网扫码直连](screenshots/31_lan_qr_ke235.png) |
+| ![只读检查版本更新](screenshots/36_profile_update_ke236.png) | ![局域网扫码直连](screenshots/31_lan_qr_ke235.png) |
 
 **四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）**
 

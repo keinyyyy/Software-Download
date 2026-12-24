@@ -1189,33 +1189,37 @@
         videos: [
           {
             id: "quick",
-            label: "精简快览版 · 28s",
-            desc: "28 秒快速浏览核心界面与 ke-2.3.5 新版亮点（2.2 MB · 无旁白淡入淡出）",
-            src: "folio/videos/folio_ke235_28s.mp4",
-            poster: "folio/screenshots/01_welcome_ke235.png",
-            size: "2.2 MB"
+            label: "精简快览版 · 30s",
+            desc: "30 秒快速浏览核心界面与 ke-2.3.6 新版亮点（2.3 MB · 无旁白淡入淡出）",
+            src: "folio/videos/folio_ke236_30s.mp4",
+            poster: "folio/screenshots/01_welcome_ke236.png",
+            size: "2.3 MB"
           },
           {
             id: "standard",
-            label: "标准讲解版 · 2m55s",
-            desc: "2 分 55 秒讲解书城、阅读、听书、局域网扫码直连与换机功能（5.0 MB · 含旁白字幕）",
-            src: "folio/videos/folio_ke235_2m55s.mp4",
-            poster: "folio/screenshots/10_clean_reader.png",
-            size: "5.0 MB"
+            label: "标准讲解版 · 3m05s",
+            desc: "3 分 05 秒讲解流畅度优化、书源订阅、FTS5 搜索、免网盘同步与核心功能（5.1 MB · 含旁白字幕）",
+            src: "folio/videos/folio_ke236_3m05s.mp4",
+            poster: "folio/screenshots/30_sync_lan_dir_ke236.png",
+            size: "5.1 MB"
           },
           {
             id: "full",
-            label: "全功能完整版 · 6m05s",
-            desc: "6 分 05 秒逐项演示全部核心功能、扫码传书与四标签页 Web 控制台（10.8 MB · 含旁白字幕）",
-            src: "folio/videos/folio_ke235_6m05s.mp4",
-            poster: "folio/screenshots/31_lan_qr_ke235.png",
-            size: "10.8 MB"
+            label: "全功能完整版 · 6m33s",
+            desc: "6 分 33 秒逐项演示全部核心功能、ke-2.3.6 新特性与四标签页 Web 控制台（11.5 MB · 含旁白字幕）",
+            src: "folio/videos/folio_ke236_6m33s.mp4",
+            poster: "folio/screenshots/35_fts5_search_ke236.png",
+            size: "11.5 MB"
           }
         ],
         screenshots: [
-          { src: "folio/screenshots/01_welcome_ke235.png", caption: "欢迎引导页 · ke-2.3.5", badge: "ke-2.3.5" },
-          { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连（含二维码与令牌）", badge: "ke-2.3.5 新增" },
-          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）", badge: "ke-2.3.5 升级", wide: true },
+          { src: "folio/screenshots/01_welcome_ke236.png", caption: "欢迎引导页 · ke-2.3.6", badge: "ke-2.3.6" },
+          { src: "folio/screenshots/30_sync_lan_dir_ke236.png", caption: "免网盘本地 / 局域网双机同步", badge: "ke-2.3.6 升级" },
+          { src: "folio/screenshots/34_source_sub_ke236.png", caption: "书源订阅管理（定时自动检查）", badge: "ke-2.3.6 新增" },
+          { src: "folio/screenshots/35_fts5_search_ke236.png", caption: "FTS5 离线正文全文搜索", badge: "ke-2.3.6 新增" },
+          { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连（含二维码与令牌）" },
+          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）", wide: true },
+          { src: "folio/screenshots/36_profile_update_ke236.png", caption: "只读检查版本更新（无强制弹窗）", badge: "ke-2.3.6 新增" },
           { src: "folio/screenshots/03_home_bookmall.png", caption: "首页聚合书城" },
           { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 书架" },
           { src: "folio/screenshots/10_clean_reader.png", caption: "纯净阅读体验" },
@@ -1443,7 +1447,7 @@
 
         <section class="section-card" id="changelog">
           <h2 class="section-title">${app.version} 更新了什么</h2>
-          <p class="section-sub">相比 ke-2.3.4 正式版的主要新增与工程升级（<a href="#screenshots" style="text-decoration:underline;color:var(--accent);">查看本次更新截图 ↓</a>）：</p>
+          <p class="section-sub">相比 ke-2.3.5 正式版的主要新增与工程升级（<a href="#screenshots" style="text-decoration:underline;color:var(--accent);">查看本次更新截图 ↓</a>）：</p>
           <ul class="changelog-list">
             ${app.changelog.map(item => `<li><strong>${item.title}：</strong>${item.body}</li>`).join("")}
           </ul>
