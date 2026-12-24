@@ -85,11 +85,11 @@
 
 | 文件名 | 最低系统 | Bundle ID | 大小 | 下载入口 | MD5 校验 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名） | iOS 15.0 | `com.folio.reader` | 15.37 MB（16,121,281 字节） | [**蓝奏云（密码 `2222`）**](https://kein2.lanzouw.com/iGkPJ4knl67c)<br>[GitHub 直链](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `5DFDA10BF4FB22627863ADF631F12409` |
+| **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名 · 资产已加密） | iOS 15.0 | `com.folio.reader` | 14.32 MB（15,020,270 字节） | [**蓝奏云（密码 `2222`）**](https://kein2.lanzouw.com/iGkPJ4knl67c)<br>[GitHub 直链](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.3.5/Folio-ke-2.3.5-ios-unsigned.ipa) | `32F5C2822EB316BB683F1F9B15F6A2D7` |
 
-- **SHA-256**：`E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546`
-- **构建来源**：GitHub Actions `macos-15` 首次实编验证通过（119 个条目校验完好，含 `device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
-- **与 Android 差异**：本包使用明文默认资产，不含 Android 端对应的 `libfolio_shield.so` 原生加固库；这是**无签名 IPA**，不能直接点开安装。
+- **SHA-256**：`15BC009B716CA2C045B222ED4582255BA73C50A30F2BA3C1EF460E0D8D0BF37A`
+- **构建来源**：GitHub Actions `macos-15` 实编验证通过（Run `51531460645`，119 个条目校验完好，含 `CryptoKit` `AES-256-GCM` 资产解密、Dart `--obfuscate` 混淆、`device_control` / Keychain `secure_store` 原生通道与局域网权限说明）。
+- **加密保护**：7 份默认资产已全部加密为 `.fenc`（`0` 明文泄漏，解压无法直接读取书源与规则 JSON）；因免费分发为无签名 IPA（供用户自签），不包含 Android 端绑定 RSA 证书指纹的防重签校验。
 
 ### iOS 安装与自签方式（点击展开详细教程）
 

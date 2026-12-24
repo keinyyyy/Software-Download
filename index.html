@@ -964,16 +964,16 @@
         ],
         ios: {
           file: "Folio-ke-2.3.5-ios-unsigned.ipa",
-          size: "15.37 MB",
-          bytes: "16,121,281 字节",
+          size: "14.32 MB",
+          bytes: "15,020,270 字节",
           minOs: "iOS 15.0",
           bundleId: "com.folio.reader",
-          md5: "5DFDA10BF4FB22627863ADF631F12409",
-          sha256: "E5137C26BCD524A16FA440299A80F7CB5F559EBD7CC5ADAAD72D35DED0CFB546",
-          notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA）」。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架限制较多，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
+          md5: "32F5C2822EB316BB683F1F9B15F6A2D7",
+          sha256: "15BC009B716CA2C045B222ED4582255BA73C50A30F2BA3C1EF460E0D8D0BF37A",
+          notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA · 资产已加密）」。7 份内置资产已全部通过 AES-256-GCM 加密为 .fenc 并启用 Dart 混淆（解压无法直接提取明文书源与规则）。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架限制较多，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
           extraNotes: [
-            "本包已在 GitHub Actions macOS-15 环境实编验证通过（含屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体共 119 个条目校验完好。",
-            "iOS 端使用明文默认资产（不含 Android 端对应的 libfolio_shield.so 原生加固库）。",
+            "本包已在 GitHub Actions macOS-15 环境实编验证通过（含 CryptoKit AES-256-GCM 资产解密、Dart 混淆、屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体 119 个条目校验完好且 0 明文资产泄漏。",
+            "因免费分发为无签名 IPA（供用户自签），不包含 Android 端绑定 RSA 正式证书指纹的防重签校验。",
             "以后仅更新 Android 版不影响已安装的本 iOS 版正常打开；本地 TXT/EPUB 阅读、系统 TTS 和自行导入的常规书源可长期使用。",
             "若未来 Android 新版升级备份格式或数据库结构，老 iOS 版可能无法恢复新版备份，建议定期用 backup.zip 或 WebDAV 保存数据。"
           ],
@@ -994,7 +994,7 @@
               ],
               prereqs: [
                 "一台运行 Windows 或 macOS 的电脑 + 原装或 MFI 认证数据线",
-                "已下载本页的 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>（约 15.37 MB）",
+                "已下载本页的 <code>Folio-ke-2.3.5-ios-unsigned.ipa</code>（约 14.32 MB）",
                 "任意一个普通 Apple ID（建议单独注册一个小号，更安全也免打扰主号）",
                 "Windows 用户需提前安装<strong>非 Microsoft Store 官网版</strong> iTunes 与 iCloud（Sideloadly 依赖其驱动）"
               ],
