@@ -1,6 +1,8 @@
 # 软件下载中心 · Software Download
 
-集中发布 **拾卷 · Folio** 等个人独立开发软件的介绍、演示视频与正式版下载入口（Android 正式签名加固版 + iOS 最终纪念版无签名 IPA）。
+集中发布 **拾卷 · Folio** 等独立维护软件的介绍、演示视频与正式版下载入口（Android 正式签名加固版 + iOS 最终纪念版无签名 IPA）。
+
+> **账号隔离说明**：本仓库与 `keinyyyy` 账号专职用于公开软件分发与版本发布，与开发者个人主账号严格隔离。
 
 - **公开下载页（推荐）**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
@@ -14,7 +16,7 @@
 
 | 软件 | 简介 | 当前版本 | 平台 | 说明与下载 |
 | :--- | :--- | :---: | :---: | :--- |
-| **[拾卷 · Folio](folio/)** | 零广告、零账号、纯本地优先的三合一数字书房阅读器（小说 + 漫画 + 听书 + 开放文学杂志） | `ke-2.3.6` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [Android 蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iKphp4ko9l2b) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6) |
+| **[拾卷 · Folio](folio/)** | 本地优先的开源阅读器与文本排版工具（本地电子书 · 中文精排 · TTS 听书 · RSS 订阅） | `ke-2.3.6` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [Android 蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iKphp4ko9l2b) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6) |
 
 ---
 
@@ -37,3 +39,9 @@ Software-Download/
 ```
 
 > 后续新增软件时，只需新增对应软件文件夹、在根目录本表格补充一行，并在 `index.html` 的 `APPS` 列表中追加配置即可。
+
+---
+
+## 免责声明
+
+本仓库发布的「拾卷 · Folio」等软件均为**本地优先的开源阅读、排版与效率工具**，不制作、不提供、不存储、不分发任何受版权保护的小说、漫画、音频或其他出版物内容。任何第三方规则、订阅地址或外部网络内容均由用户自行配置、导入与访问；严禁将相关工具用于侵权盗版或其他违法用途。软件按“现状”提供，完全免费、无广告，严禁修改包名或二次收费倒卖。

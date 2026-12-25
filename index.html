@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>软件下载中心 · 拾卷 Folio</title>
-  <meta name="description" content="提供拾卷 · Folio 正式签名 Android 安装包（APK）与 iOS 最终纪念版（无签名 IPA）下载，纯净无广告、零账号。" />
+  <meta name="description" content="拾卷 · Folio：本地优先的开源阅读器与文本排版工具，专注本地电子书阅读、中文精排、语音听书（TTS）与 RSS 订阅聚合，零广告、零账号。" />
   <style>
     :root {
       --bg: #f6f3ed;
@@ -859,6 +859,7 @@
         <a class="chip-link" href="#downloads">下载包列表</a>
         <a class="chip-link" href="#ios">iOS 最终版</a>
         <a class="chip-link" href="#videos">演示视频</a>
+        <a class="chip-link" href="#disclaimer">免责声明</a>
         <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">仓库介绍</a>
         <a class="chip-link" href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">全部版本</a>
       </div>
@@ -869,8 +870,8 @@
 
     <footer>
       <p>Android 正式版提供 <strong>蓝奏云高速下载</strong>（提取码 <code>2222</code>）与 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.3.6" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速双通道；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
-      <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · 下载后可核对页面公布的 MD5 / SHA-256 校验值以确保文件完整。</p>
-      <p>本软件由 <strong>kein</strong> 独立开发维护，完全免费、零广告、零账号，严禁篡改、重打包或二次倒卖。</p>
+      <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · <a href="#disclaimer">免责声明与版权说明</a> · 下载后可核对 MD5 / SHA-256 校验值以确保文件完整。</p>
+      <p>本工具定位为本地优先的开源阅读器与文本排版工具，完全免费、零广告、零账号，不提供或存储任何版权内容；严禁篡改、重打包或二次倒卖。</p>
     </footer>
   </div>
 
@@ -912,9 +913,9 @@
         releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.3.6，启用官方直链与加速线路
         icon: "folio/icon.png",
         heroImage: "folio/screenshots/03_home_bookmall.png",
-        tagline: "零广告、零账号、纯本地优先的三合一数字书房阅读器，集小说、漫画、听书、开放文学与期刊杂志于一体。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
+        tagline: "本地优先的开源阅读器与文本排版工具，专注本地电子书阅读（TXT / EPUB / DOCX / CBZ / ZIP）、中文精排、语音听书（TTS）、RSS 订阅聚合与多设备同步。完全免费、零广告、零账号；Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
         badges: [
-          { text: "正式签名加固版", ok: true },
+          { text: "本地优先开源工具", ok: true },
           { text: "Android 主力版" },
           { text: "iOS 最终纪念版", warn: true },
           { text: "零广告 · 零账号", ok: true }
@@ -930,8 +931,8 @@
           { title: "阅读界面流畅度大修复", body: "锁定小说与漫画阅读页安全区与软键盘高度，呼出菜单、打开弹窗、弹键盘时文字不再跳动或全章重排；全项目 BackdropFilter 清零。" },
           { title: "轻量 3D 曲面卷页 Shader", body: "新增 shaders/page_curl.frag 单层圆柱卷曲高光与阴影渲染（自动回退贝塞尔曲线），消除仿真翻页双倍离屏合成。" },
           { title: "免网盘本地 / 局域网双向同步", body: "新增本地/Syncthing 目录双向合并同步，以及同一 Wi-Fi 下双机直连一次性令牌双向同步。" },
-          { title: "原生拖选光标划线与书源订阅管理", body: "升级选段面板为原生 SelectableText 蓝条光标划词；新增书源订阅管理面板与重启自动恢复定时检查。" },
-          { title: "系统能力与回归验证", body: "新增 Android 桌面小组件、App Shortcuts、更新检查、FTS5 正文全文搜索、「用拾卷打开」TXT/EPUB；flutter analyze 0 问题，177/177 测试全部通过。" }
+          { title: "原生拖选光标划线与自定义订阅管理", body: "升级选段面板为原生 SelectableText 蓝条光标划词；新增自定义订阅管理面板与重启自动恢复定时检查。" },
+          { title: "系统能力与回归验证", body: "新增 Android 桌面小组件、App Shortcuts、更新检查、FTS5 本地离线全文搜索、「用拾卷打开」本地 TXT/EPUB；flutter analyze 0 问题，177/177 测试全部通过。" }
         ],
         apks: [
           {
@@ -974,11 +975,11 @@
             url: "https://kein2.lanzouw.com/i8YYB4knusne",
             code: "2222"
           },
-          notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA · 资产已加密）」。7 份内置资产已全部通过 AES-256-GCM 加密为 .fenc 并启用 Dart 混淆（解压无法直接提取明文书源与规则）。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架限制较多，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
+          notice: "重要说明：本文件为「iOS 最终纪念版（无签名 IPA · 资产已加密）」。随包默认配置文件已通过 AES-256-GCM 加密为 .fenc 并启用 Dart 混淆。因 iOS 免费自签 7 天过期、正式签名分发需 $99/年开发者账号且上架维护成本较高，自 ke-2.3.5 后本项目仅继续开发与维护 Android 版，iOS 版不再更新。本包不能直接点开安装，需自行签名后装机。",
           extraNotes: [
-            "本包已在 GitHub Actions macOS-15 环境实编验证通过（含 CryptoKit AES-256-GCM 资产解密、Dart 混淆、屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体 119 个条目校验完好且 0 明文资产泄漏。",
+            "本包已在 macOS-15 CI 环境实编验证通过（含 CryptoKit AES-256-GCM 资产解密、Dart 混淆、屏幕常亮/亮度/电量原生通道、Keychain 安全存储与局域网权限说明），包体 119 个条目校验完好且 0 明文资产泄漏。",
             "因免费分发为无签名 IPA（供用户自签），不包含 Android 端绑定 RSA 正式证书指纹的防重签校验。",
-            "以后仅更新 Android 版不影响已安装的本 iOS 版正常打开；本地 TXT/EPUB 阅读、系统 TTS 和自行导入的常规书源可长期使用。",
+            "以后仅更新 Android 版不影响已安装的本 iOS 版正常打开；本地 TXT/EPUB 阅读、系统离线 TTS 和用户自行导入的常规规则 / RSS 可长期使用。",
             "若未来 Android 新版升级备份格式或数据库结构，老 iOS 版可能无法恢复新版备份，建议定期用 backup.zip 或 WebDAV 保存数据。"
           ],
           methods: [
@@ -1162,35 +1163,35 @@
         },
         features: [
           {
-            title: "三合一阅读引擎 + 开放文学杂志",
-            desc: "小说支持仿真/覆盖/平移/滚动/E-Ink 5 种翻页、避头尾排版与横屏双栏；漫画支持条漫/左翻/右翻/双页与白边裁剪；听书支持 Edge Neural TTS、系统 TTS、HTTP TTS、伴读 BGM 与睡眠定时；另含开放文学馆与开源期刊/RSS 订阅。"
+            title: "本地多格式阅读与中文精排",
+            desc: "支持 TXT / EPUB / DOCX / CBZ / ZIP 本地导入与 TXT / EPUB 导出；自研中文分页引擎，支持仿真（含 3D 卷页 Shader）/覆盖/平移/滚动/E-Ink 5 种翻页、避头尾排版、横屏双栏与 FTS5 离线正文全文搜索。"
           },
           {
-            title: "书源生态、净化与实时调试",
-            desc: "兼容主流 Legado JSON 书源规则与跨端 JS 沙盒，支持 QueryTTF 混淆字体解码、异常源「停用不删除」、净化替换、正则高亮、划词词典、坏章质量体检与自动换源。"
+            title: "语音听书（TTS）与伴读白噪",
+            desc: "支持系统离线 TTS、微软 Edge Neural TTS、qsread HTTP TTS 自定义导入、±15s 快进快退、睡眠定时、独立伴读氛围 BGM 与侧边悬浮书签。"
           },
           {
-            title: "局域网书房控制台（本版升级）",
-            desc: "手机扫码直连电脑浏览器，四标签管理台支持拖拽传 TXT/EPUB、大屏编辑/启停/测速书源、实时调试未保存草稿、管理净化规则与一键导出恢复备份。"
+            title: "RSS 订阅聚合与开放文学",
+            desc: "支持 RSS 2.0 / Atom / RSSHub / OPML 批量导入导出，内置公版诗词与开放文学阅读示例，配合宣纸风金句卡片与跨书摘录中心。"
           },
           {
-            title: "装扮中心、笔记金句与本地导入",
-            desc: "支持 TXT / EPUB / DOCX / CBZ / ZIP 导入及 TXT / EPUB 导出；内置 8 套主题配色、WCAG 对比度校验、壁纸与自定义字体、物理按键录制、宣纸风金句卡片与阅读统计。"
+            title: "开源工具与自定义规则解析",
+            desc: "兼容通用 JSON 规则解析与跨端 JS 沙盒，支持用户自管规则订阅、异常规则「停用不删除」、净化替换、正则高亮、划词词典与局域网 Web 控制台实时调试。"
           },
           {
-            title: "零账号一键换机（folio_full_v2）",
-            desc: "无需注册账号或自建服务器，在「我的 → 一键全量搬家」导出备份包，即可完整带走书架、进度、分组、书签、书源、本地导入书籍、自定义字体、自选封面与壁纸。"
+            title: "装扮中心与效率工具",
+            desc: "内置 8 套主题配色、12 套排版方案、WCAG 对比度校验、20 项页眉页脚与真实电量、壁纸与自定义字体、物理按键录制、养肥区与阅读时长统计。"
           },
           {
-            title: "WebDAV 加密同步与正式版加固",
-            desc: "支持自有 WebDAV 端到端加密（PBKDF2 + AES-256-GCM）同步进度与规则；Android 正式版经 Dart 混淆、R8 压缩、NDK 防篡改库与随包资产 AES-256-GCM 加密加固。"
+            title: "零账号同步与一键全量搬家",
+            desc: "无需注册账号或自建服务器，支持 WebDAV 端到端加密同步（PBKDF2 + AES-256-GCM）、免网盘本地/局域网双机双向同步，以及打包带走本地书、字体、封面与壁纸的 folio_full_v2 搬家包。"
           }
         ],
         videos: [
           {
             id: "quick",
             label: "精简快览版 · 30s",
-            desc: "30 秒快速浏览核心界面与 ke-2.3.6 新版亮点（2.3 MB · 无旁白淡入淡出）",
+            desc: "30 秒快速浏览核心界面与 ke-2.3.6 流畅度亮点（2.3 MB · 无旁白淡入淡出）",
             src: "folio/videos/folio_ke236_30s.mp4",
             poster: "folio/screenshots/01_welcome_ke236.png",
             size: "2.3 MB"
@@ -1198,7 +1199,7 @@
           {
             id: "standard",
             label: "标准讲解版 · 3m05s",
-            desc: "3 分 05 秒讲解流畅度优化、书源订阅、FTS5 搜索、免网盘同步与核心功能（5.1 MB · 含旁白字幕）",
+            desc: "3 分 05 秒讲解排版流畅度、自定义订阅、FTS5 搜索、免网盘同步与核心工具功能（5.1 MB · 含旁白字幕）",
             src: "folio/videos/folio_ke236_3m05s.mp4",
             poster: "folio/screenshots/30_sync_lan_dir_ke236.png",
             size: "5.1 MB"
@@ -1206,7 +1207,7 @@
           {
             id: "full",
             label: "全功能完整版 · 6m33s",
-            desc: "6 分 33 秒逐项演示全部核心功能、ke-2.3.6 新特性与四标签页 Web 控制台（11.5 MB · 含旁白字幕）",
+            desc: "6 分 33 秒逐项演示本地阅读、排版、听书、RSS 与四标签页 Web 控制台（11.5 MB · 含旁白字幕）",
             src: "folio/videos/folio_ke236_6m33s.mp4",
             poster: "folio/screenshots/35_fts5_search_ke236.png",
             size: "11.5 MB"
@@ -1215,19 +1216,27 @@
         screenshots: [
           { src: "folio/screenshots/01_welcome_ke236.png", caption: "欢迎引导页 · ke-2.3.6", badge: "ke-2.3.6" },
           { src: "folio/screenshots/30_sync_lan_dir_ke236.png", caption: "免网盘本地 / 局域网双机同步", badge: "ke-2.3.6 升级" },
-          { src: "folio/screenshots/34_source_sub_ke236.png", caption: "书源订阅管理（定时自动检查）", badge: "ke-2.3.6 新增" },
+          { src: "folio/screenshots/34_source_sub_ke236.png", caption: "自定义订阅管理（定时自动检查）", badge: "ke-2.3.6 新增" },
           { src: "folio/screenshots/35_fts5_search_ke236.png", caption: "FTS5 离线正文全文搜索", badge: "ke-2.3.6 新增" },
           { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连（含二维码与令牌）" },
-          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 书源编辑调试 / 净化规则 / 备份恢复）", wide: true },
+          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 规则编辑调试 / 净化规则 / 备份恢复）", wide: true },
           { src: "folio/screenshots/36_profile_update_ke236.png", caption: "只读检查版本更新（无强制弹窗）", badge: "ke-2.3.6 新增" },
-          { src: "folio/screenshots/03_home_bookmall.png", caption: "首页聚合书城" },
-          { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 书架" },
-          { src: "folio/screenshots/10_clean_reader.png", caption: "纯净阅读体验" },
+          { src: "folio/screenshots/03_home_bookmall.png", caption: "首页布局与频道" },
+          { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 本地书架" },
+          { src: "folio/screenshots/10_clean_reader.png", caption: "纯净中文精排体验" },
           { src: "folio/screenshots/14_typography_panel.png", caption: "排版工坊" },
           { src: "folio/screenshots/18_quote_card.png", caption: "宣纸风金句卡片" },
           { src: "folio/screenshots/19_audio_bgm.png", caption: "听书与伴读 BGM" },
           { src: "folio/screenshots/22_appearance_themes.png", caption: "8 套主题装扮" },
           { src: "folio/screenshots/29_full_backup.png", caption: "一键全量搬家" }
+        ],
+        disclaimer: [
+          "<strong>工具定位：</strong>「拾卷 · Folio」是一款<strong>本地优先的开源阅读器与文本排版工具</strong>，专注本地电子书阅读（TXT / EPUB / DOCX / CBZ / ZIP）、中文精排、语音听书（TTS）、RSS 订阅聚合及通用规则解析能力。",
+          "<strong>内容中立：</strong>本软件及本下载页<strong>不制作、不提供、不存储、不分发</strong>任何受版权保护的小说、漫画、音频或其他出版物内容；界面截图与视频中的条目仅用于功能演示。",
+          "<strong>用户自管：</strong>任何第三方规则、订阅地址或外部网络内容均由用户自行配置、导入与访问；软件本身无法控制也不对第三方站点内容的合法性、准确性或可用性承担责任。",
+          "<strong>合规使用：</strong>请严格遵守所在地区法律法规与知识产权规定，严禁将本软件用于侵权盗版或其他违法用途。如认为相关示例或外部索引涉嫌侵权，请直接联系对应内容站点处理，或通过发行渠道反馈移除。",
+          "<strong>免费与反倒卖：</strong>本软件坚持完全免费、零广告、零账号，严禁修改包名、更换图标、植入广告 SDK、重新打包上架或进行任何收费倒卖。",
+          "<strong>风险提示：</strong>软件按“现状”提供，使用前请妥善备份个人数据与本地文件；因使用第三方网络接口或自定义规则产生的风险与责任由使用者自行承担。"
         ],
         tips: [
           "Android 机型选择：绝大多数近 6 年发布的手机直接安装 arm64-v8a（推荐）；极老的 32 位手机选 armeabi-v7a；电脑模拟器或 x86 平板选 x86_64。",
@@ -1598,6 +1607,18 @@
             ${app.tips.map(t => `<li>${t}</li>`).join("")}
           </ul>
         </section>
+
+        ${app.disclaimer && app.disclaimer.length ? `
+        <section class="section-card" id="disclaimer">
+          <h2 class="section-title">免责声明与版权说明</h2>
+          <p class="section-sub">下载与使用本软件前，请仔细阅读以下条款。</p>
+          <div class="notice-box" style="margin-bottom:0;background:var(--surface-soft);border-color:var(--border);color:var(--ink-secondary);">
+            <ul class="tips-list">
+              ${app.disclaimer.map(d => `<li>${d}</li>`).join("")}
+            </ul>
+          </div>
+        </section>
+        ` : ""}
       `;
 
       document.querySelectorAll("[data-copy]").forEach(btn => {
@@ -1641,7 +1662,7 @@
       }
     }
 
-    const SECTION_ANCHORS = new Set(["changelog", "downloads", "ios", "features", "videos", "screenshots", "tips"]);
+    const SECTION_ANCHORS = new Set(["changelog", "downloads", "ios", "features", "videos", "screenshots", "tips", "disclaimer"]);
     function handleHash() {
       const hash = (location.hash || "").replace("#", "");
       if (SECTION_ANCHORS.has(hash)) {
