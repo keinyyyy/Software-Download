@@ -7,7 +7,7 @@
 - **公开下载页（推荐）**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 蓝奏云镜像（暂为 `ke-2.3.6`，提取码 `2222`）**：https://kein2.lanzouw.com/iKphp4ko9l2b（最新 `ke-2.4.5` 请优先使用下方 GitHub Releases）
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iqxmu4kshsdg
 - **GitHub Releases（`folio-ke-2.4.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5
 
 ---
@@ -16,7 +16,7 @@
 
 | 软件 | 简介 | 当前版本 | 平台 | 说明与下载 |
 | :--- | :--- | :---: | :---: | :--- |
-| **[拾卷 · Folio](folio/)** | 本地优先的开源阅读器与文本排版工具（本地电子书 · 中文精排 · TTS 听书 · RSS 订阅） | `ke-2.4.5` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5) · [蓝奏云（旧版 `ke-2.3.6`，密码 `2222`）](https://kein2.lanzouw.com/iKphp4ko9l2b) |
+| **[拾卷 · Folio](folio/)** | 本地优先的开源阅读器与文本排版工具（本地电子书 · 中文精排 · TTS 听书 · RSS 订阅） | `ke-2.4.5` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5) · [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/iqxmu4kshsdg) |
 
 ---
 

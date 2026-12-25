@@ -696,6 +696,7 @@
       display: block;
       width: 100%;
       max-height: 540px;
+      object-fit: contain;
       background: #141210;
     }
     .video-meta {
@@ -869,7 +870,7 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>Android 最新版 <strong><code>ke-2.4.5</code></strong> 请优先通过 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速下载（蓝奏云镜像暂为 <code>ke-2.3.6</code>，提取码 <code>2222</code>）；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
+      <p>Android 最新版 <strong><code>ke-2.4.5</code></strong> 支持 <a href="https://kein2.lanzouw.com/iqxmu4kshsdg" target="_blank" rel="noopener">蓝奏云高速分流</a>（提取码 <code>2222</code>）及 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
       <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · <a href="#disclaimer">免责声明与版权说明</a> · 下载后可核对 MD5 / SHA-256 校验值以确保文件完整。</p>
       <p>本工具定位为本地优先的开源阅读器与文本排版工具，完全免费、零广告、零账号，不提供或存储任何版权内容；严禁篡改、重打包或二次倒卖。</p>
     </footer>
@@ -912,7 +913,7 @@
         tag: "folio-ke-2.4.5",
         releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.4.5，启用官方直链与加速线路
         icon: "folio/icon.png",
-        heroImage: "folio/screenshots/03_home_bookmall.png",
+        heroImage: "folio/screenshots/41_vertical_classical_ke245.png",
         tagline: "本地优先 · 开放标准（EPUB / TXT / RSS / WebDAV / OPML）· 零广告开源阅读器——断网也能安心精排、全文搜索与离线听书。第三方规则抓取与免费在线接口标为「尽力而为」，均配离线或备用方案。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
         badges: [
           { text: "本地优先开源工具", ok: true },
@@ -922,10 +923,10 @@
         ],
         readmeUrl: "https://github.com/keinyyyy/Software-Download/tree/main/folio",
         androidLanzou: {
-          label: "蓝奏云镜像（暂为 ke-2.3.6）",
-          url: "https://kein2.lanzouw.com/iKphp4ko9l2b",
+          label: "蓝奏云高速下载（推荐）",
+          url: "https://kein2.lanzouw.com/iqxmu4kshsdg",
           code: "2222",
-          note: "国内分流镜像暂为 ke-2.3.6，获取最新 ke-2.4.5 请优先使用下方 GitHub Releases 官方直链或备用加速"
+          note: "国内不限速直下最新 ke-2.4.5（如遇下载后缀变为 .apk.1 或 .zip，去掉多余后缀/解压后安装）"
         },
         changelog: [
           { title: "零配置开箱体验 & 「工坊」重构（ke-2.4.0～2.4.5）", body: "默认 4 栏底栏「首页 | 书架 | 工坊 | 我的」（启动直达书架，支持收起为 3 栏），进阶配置统一收纳进工坊；首次启动默认将两本随包公版典藏（《红楼梦》120 回、《Pride and Prejudice》61 章）加入书架并完成离线缓存（移出后不强行加回）；书架新增「笔记」专区。" },
@@ -1191,42 +1192,49 @@
           {
             id: "quick",
             label: "精简快览版 · 30s",
-            desc: "30 秒快速浏览核心界面与 ke-2.3.6 流畅度亮点（2.3 MB · 无旁白淡入淡出）",
-            src: "folio/videos/folio_ke236_30s.mp4",
-            poster: "folio/screenshots/01_welcome_ke236.png",
-            size: "2.3 MB"
+            desc: "30 秒速览 ke-2.4.5 核心亮点：古籍竖排、随包双典藏、15 家 AI 与五标签网页接力（2.7 MB · 无旁白）",
+            src: "folio/videos/folio_ke245_30s.mp4",
+            poster: "folio/videos/poster_ke245_30s.png",
+            size: "2.7 MB"
           },
           {
             id: "standard",
-            label: "标准讲解版 · 3m05s",
-            desc: "3 分 05 秒讲解排版流畅度、自定义订阅、FTS5 搜索、免网盘同步与核心工具功能（5.1 MB · 含旁白字幕）",
-            src: "folio/videos/folio_ke236_3m05s.mp4",
-            poster: "folio/screenshots/30_sync_lan_dir_ke236.png",
-            size: "5.1 MB"
+            label: "标准讲解版 · 3m35s",
+            desc: "3 分 35 秒讲解 3 屏欢迎引导、真·古籍竖排、AI 预设、听书伴读、数字藏书阁与 Legado 迁入（6.4 MB · 含旁白字幕）",
+            src: "folio/videos/folio_ke245_3m35s.mp4",
+            poster: "folio/videos/poster_ke245_3m35s.png",
+            size: "6.4 MB"
           },
           {
             id: "full",
-            label: "全功能完整版 · 6m33s",
-            desc: "6 分 33 秒逐项演示本地阅读、排版、听书、RSS 与四标签页 Web 控制台（11.5 MB · 含旁白字幕）",
-            src: "folio/videos/folio_ke236_6m33s.mp4",
-            poster: "folio/screenshots/35_fts5_search_ke236.png",
-            size: "11.5 MB"
+            label: "全功能完整版 · 6m34s",
+            desc: "6 分 34 秒完整演示 22 幕全功能与合规口径（11.8 MB · 含旁白字幕，文件内嵌竖版封面）",
+            src: "folio/videos/folio_ke245_6m34s.mp4",
+            poster: "folio/videos/poster_ke245_6m34s.png",
+            size: "11.8 MB"
           }
         ],
         screenshots: [
-          { src: "folio/screenshots/01_welcome_ke236.png", caption: "欢迎引导页 · ke-2.3.6", badge: "ke-2.3.6" },
-          { src: "folio/screenshots/30_sync_lan_dir_ke236.png", caption: "免网盘本地 / 局域网双机同步", badge: "ke-2.3.6 升级" },
-          { src: "folio/screenshots/34_source_sub_ke236.png", caption: "自定义订阅管理（定时自动检查）", badge: "ke-2.3.6 新增" },
-          { src: "folio/screenshots/35_fts5_search_ke236.png", caption: "FTS5 离线正文全文搜索", badge: "ke-2.3.6 新增" },
-          { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连（含二维码与令牌）" },
-          { src: "folio/screenshots/33_lan_web_console.png", caption: "四标签页电脑端 Web 控制台（书架传书 / 规则编辑调试 / 净化规则 / 备份恢复）", wide: true },
-          { src: "folio/screenshots/36_profile_update_ke236.png", caption: "只读检查版本更新（无强制弹窗）", badge: "ke-2.3.6 新增" },
-          { src: "folio/screenshots/03_home_bookmall.png", caption: "首页布局与频道" },
-          { src: "folio/screenshots/07_bookshelf.png", caption: "拾卷书房 · 本地书架" },
+          { src: "folio/screenshots/01_welcome_ke245.png", caption: "3 屏零术语欢迎引导", badge: "ke-2.4.5" },
+          { src: "folio/screenshots/41_vertical_classical_ke245.png", caption: "真·古籍竖排（朱砂句读）", badge: "ke-2.4.5 新增" },
+          { src: "folio/screenshots/38_ai_config_ke245.png", caption: "15 家主流 AI 接口预设", badge: "ke-2.4.5 新增" },
+          { src: "folio/screenshots/43_companion_ke245.png", caption: "零剧透前情回顾与人物卡", badge: "ke-2.4.5 新增" },
+          { src: "folio/screenshots/07_bookshelf.png", caption: "默认入架双典藏 + 笔记专区", badge: "ke-2.4.5 升级" },
+          { src: "folio/screenshots/37_workshop_ke245.png", caption: "工坊中心 · 同步与 Legado 迁入", badge: "ke-2.4.5 新增" },
+          { src: "folio/screenshots/40_reading_stats_ke245.png", caption: "数字藏书阁月度/年度报告", badge: "ke-2.4.5 新增" },
+          { src: "folio/screenshots/25_immersion_modes_ke245.png", caption: "微排版 / 墨水屏 / 线香番茄钟", badge: "ke-2.4.5 升级" },
+          { src: "folio/screenshots/33_lan_web_console.png", caption: "五标签页电脑端 Web 控制台（书架传书 / 接力阅读 / 规则调试 / 净化 / 备份）", badge: "ke-2.4.5 升级", wide: true },
+          { src: "folio/screenshots/42_web_relay_reader_ke245.png", caption: "网页端接力阅读器（宣纸 / 护眼 / 夜间 · 15 秒自动回写手机进度）", badge: "ke-2.4.5 新增", wide: true },
+          { src: "folio/screenshots/01b_welcome_classics_ke245.png", caption: "随包《红楼梦》与《傲慢与偏见》", badge: "ke-2.4.5" },
+          { src: "folio/screenshots/39_ai_detail_ke245.png", caption: "自动拉取模型与连接测试", badge: "ke-2.4.5" },
+          { src: "folio/screenshots/19_audio_bgm.png", caption: "多角色听书与独立 BGM", badge: "ke-2.4.5 升级" },
+          { src: "folio/screenshots/36_profile_update_ke245.png", caption: "只读检查更新与免责声明", badge: "ke-2.4.5" },
+          { src: "folio/screenshots/30_sync_lan_dir_ke236.png", caption: "免网盘本地 / 局域网双机同步" },
+          { src: "folio/screenshots/34_source_sub_ke236.png", caption: "自定义订阅管理（定时检查）" },
+          { src: "folio/screenshots/35_fts5_search_ke236.png", caption: "FTS5 离线正文全文搜索" },
+          { src: "folio/screenshots/31_lan_qr_ke235.png", caption: "局域网扫码直连与令牌" },
           { src: "folio/screenshots/10_clean_reader.png", caption: "纯净中文精排体验" },
-          { src: "folio/screenshots/14_typography_panel.png", caption: "排版工坊" },
           { src: "folio/screenshots/18_quote_card.png", caption: "宣纸风金句卡片" },
-          { src: "folio/screenshots/19_audio_bgm.png", caption: "听书与伴读 BGM" },
           { src: "folio/screenshots/22_appearance_themes.png", caption: "8 套主题装扮" },
           { src: "folio/screenshots/29_full_backup.png", caption: "一键全量搬家" }
         ],
@@ -1465,7 +1473,7 @@
 
         <section class="section-card" id="downloads">
           <h2 class="section-title">下载安装包（Android 正式加固版）</h2>
-          <p class="section-sub">最新 <code>ke-2.4.5</code> 请优先使用 GitHub Releases 官方直链或备用加速 1 / 2 / 3（蓝奏云镜像暂为 <code>ke-2.3.6</code>），下载后可核对 MD5 / SHA-256。</p>
+          <p class="section-sub">国内用户推荐优先使用<strong>蓝奏云高速分流</strong>（已同步最新 <code>ke-2.4.5</code>），亦支持 GitHub Releases 官方直链或备用加速 1 / 2 / 3，下载后可核对 MD5 / SHA-256。</p>
           ${app.androidLanzou ? `
           <div class="apk-row recommended" style="margin-bottom:14px;">
             <div>
@@ -1507,7 +1515,7 @@
             }).join("")}
           </div>
           <p class="download-meta" style="margin-top:12px;">
-            Android 版支持 GitHub Releases（<code>${app.tag}</code>）及「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）；蓝奏云镜像（提取码 <code>${app.androidLanzou.code}</code>）暂为旧版 <code>ke-2.3.6</code>。<a href="https://github.com/keinyyyy/Software-Download/releases/tag/${app.tag}" target="_blank" rel="noopener" style="text-decoration:underline;">打开 Release 页面</a>
+            Android 版同时提供蓝奏云高速分流（提取码 <code>${app.androidLanzou.code}</code>）、GitHub Releases（<code>${app.tag}</code>）及「备用加速 1 / 2 / 3」（<code>gh-proxy.com</code> / <code>cdn.gh-proxy.com</code> / <code>gh-proxy.org</code>）。<a href="https://github.com/keinyyyy/Software-Download/releases/tag/${app.tag}" target="_blank" rel="noopener" style="text-decoration:underline;">打开 Release 页面</a>
           </p>
         </section>
 

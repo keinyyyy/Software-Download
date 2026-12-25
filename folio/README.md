@@ -12,7 +12,7 @@
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 蓝奏云镜像（暂为 `ke-2.3.6`，提取码 `2222`）**：https://kein2.lanzouw.com/iKphp4ko9l2b（最新 `ke-2.4.5` 请优先使用 GitHub Releases）
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iqxmu4kshsdg
 - **GitHub Releases（`folio-ke-2.4.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5
 
 ---
@@ -56,7 +56,7 @@
 
 **Android 正式版下载入口**：  
 - **GitHub Releases 官方直链（最新 `ke-2.4.5`，推荐）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
-- **蓝奏云分流（暂为旧版 `ke-2.3.6`）**：https://kein2.lanzouw.com/iKphp4ko9l2b（提取码：**`2222`**）  
+- **国内高速分流（蓝奏云 · 最新 `ke-2.4.5`）**：https://kein2.lanzouw.com/iqxmu4kshsdg（提取码：**`2222`**）  
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
@@ -149,39 +149,43 @@
 
 | 版本 | 时长 | 大小 | 在线观看 / 下载 |
 | :--- | :---: | :---: | :--- |
-| **精简快览版** | 30s | 2.3 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_30s.mp4) |
-| **标准讲解版** | 3m05s | 5.1 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_3m05s.mp4) |
-| **全功能完整版** | 6m33s | 11.5 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke236_6m33s.mp4) |
+| **精简快览版** | 30s | 2.7 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_30s.mp4) · [封面](videos/poster_ke245_30s.png) |
+| **标准讲解版** | 3m35s | 6.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_3m35s.mp4) · [封面](videos/poster_ke245_3m35s.png) |
+| **全功能完整版** | 6m34s | 11.8 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_6m34s.mp4) · [封面](videos/poster_ke245_6m34s.png) |
 
-> 全部视频已同步更新为 `ke-2.3.6` 实拍，演示阅读流畅度修复、3D 卷页 Shader、免网盘双机/目录同步、自定义订阅管理、FTS5 离线全文搜索及桌面小组件生态。
+> 全部视频已同步更新为 `ke-2.4.5` 实拍（**MP4 文件内均已嵌入专属竖版海报封面**），演示 3 屏欢迎引导、随包双典藏默认入架、真·古籍竖排、15 家主流 AI 预设、零剧透伴读、多角色听书、数字藏书阁报告、五标签 Web 接力阅读与 Legado 迁入。
+
+![全功能完整版封面](videos/poster_ke245_6m34s.png)
 
 ---
 
 ## 界面预览
 
-### `ke-2.3.6` 更新内容截图
+### `ke-2.4.5` 更新内容截图
 
-| 欢迎引导页 · `ke-2.3.6` | 免网盘双机 / 目录同步 | 自定义订阅管理 | FTS5 离线正文全文搜索 |
+| 3 屏零术语欢迎引导 | 真·古籍竖排（朱砂句读） | 15 家主流 AI 接口预设 | 零剧透前情回顾与人物卡 |
 | :---: | :---: | :---: | :---: |
-| ![欢迎引导页](screenshots/01_welcome_ke236.png) | ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) |
+| ![欢迎引导页](screenshots/01_welcome_ke245.png) | ![真古籍竖排](screenshots/41_vertical_classical_ke245.png) | ![AI 接口预设](screenshots/38_ai_config_ke245.png) | ![零剧透伴读卡](screenshots/43_companion_ke245.png) |
 
-| 只读检查版本更新 | 局域网扫码直连 |
-| :---: | :---: |
-| ![只读检查版本更新](screenshots/36_profile_update_ke236.png) | ![局域网扫码直连](screenshots/31_lan_qr_ke235.png) |
-
-**四标签页电脑端 Web 控制台（书架传书 / 规则编辑调试 / 净化规则 / 备份恢复）**
-
-![四标签页电脑端 Web 控制台](screenshots/33_lan_web_console.png)
-
-### 核心界面一览
-
-| 首页布局与频道 | 拾卷书房 · 本地书架 | 纯净中文精排体验 | 排版工坊 |
+| 默认入架双典藏 + 笔记 | 工坊中心 · 同步与迁入 | 数字藏书阁统计报告 | 微排版 / 墨水屏 / 线香 |
 | :---: | :---: | :---: | :---: |
-| ![首页布局与频道](screenshots/03_home_bookmall.png) | ![拾卷书房 · 本地书架](screenshots/07_bookshelf.png) | ![纯净中文精排体验](screenshots/10_clean_reader.png) | ![排版工坊](screenshots/14_typography_panel.png) |
+| ![默认入架书架](screenshots/07_bookshelf.png) | ![工坊中心](screenshots/37_workshop_ke245.png) | ![阅读统计报告](screenshots/40_reading_stats_ke245.png) | ![纸书微排版](screenshots/25_immersion_modes_ke245.png) |
 
-| 宣纸风金句卡片 | 听书与伴读 BGM | 8 套主题装扮 | 一键全量搬家 |
+**五标签页电脑端 Web 控制台 & 网页端接力阅读器（每 15 秒回写手机进度）**
+
+![五标签页电脑端 Web 控制台](screenshots/33_lan_web_console.png)
+
+![网页端接力阅读器](screenshots/42_web_relay_reader_ke245.png)
+
+### 更多核心界面
+
+| 免网盘双机 / 目录同步 | 自定义订阅管理 | FTS5 离线正文全文搜索 | 只读检查更新与版权 |
 | :---: | :---: | :---: | :---: |
-| ![宣纸风金句卡片](screenshots/18_quote_card.png) | ![听书与伴读 BGM](screenshots/19_audio_bgm.png) | ![8 套主题装扮](screenshots/22_appearance_themes.png) | ![一键全量搬家](screenshots/29_full_backup.png) |
+| ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) | ![只读检查更新](screenshots/36_profile_update_ke245.png) |
+
+| 纯净中文精排体验 | 宣纸风金句卡片 | 听书与伴读 BGM | 一键全量搬家 |
+| :---: | :---: | :---: | :---: |
+| ![纯净中文精排体验](screenshots/10_clean_reader.png) | ![宣纸风金句卡片](screenshots/18_quote_card.png) | ![听书与伴读 BGM](screenshots/19_audio_bgm.png) | ![一键全量搬家](screenshots/29_full_backup.png) |
 
 ---
 
