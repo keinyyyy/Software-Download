@@ -5,7 +5,9 @@
 ![iOS](https://img.shields.io/badge/iOS-ke--2.3.5%20最终纪念版-8A5A19)
 ![Ad-Free](https://img.shields.io/badge/纯净体验-零广告%20%C2%B7%20零账号-5C7C6B)
 
-**本地优先的开源阅读器与文本排版工具**，专注**本地电子书阅读（TXT / EPUB / DOCX / CBZ / ZIP）、中文精排、语音听书（TTS）、RSS 订阅聚合与多设备同步**。完全免费、零广告、零账号。
+**本地优先 · 开放标准（EPUB / TXT / RSS / WebDAV / OPML）· 零广告开源阅读器**——断网也能安心精排、全文搜索与离线听书。
+
+> **服务稳定性说明**：本地多格式、中文精排、FTS5 离线搜索、系统离线 TTS、RSS/OPML、WebDAV 与一键搬家为**长期稳定核心能力**；第三方规则抓取、Edge 在线语音、Google 免费翻译、外部免费 AI 额度与公版在线镜像均属**「尽力而为（Best-Effort）」增强能力**，波动时提供明确降级与离线切换提示。
 
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
