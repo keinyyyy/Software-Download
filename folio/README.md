@@ -13,7 +13,7 @@
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
 - **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/ivTh64l65kli
-- **GitHub Releases（历史归档）**：https://github.com/keinyyyy/Software-Download/releases
+- **GitHub Releases（`folio-ke-2.5.2`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2
 
 ---
 
@@ -54,18 +54,18 @@
 ## 下载安装包（`ke-2.5.2`）
 
 **Android 正式版下载入口**：  
-- **国内高速分流（蓝奏云 · 最新 `ke-2.5.2`，推荐）**：https://kein2.lanzouw.com/ivTh64l65kli（提取码：**`2222`**）  
-- **GitHub Releases（历史归档）**：https://github.com/keinyyyy/Software-Download/releases（`folio-ke-2.5.2` 待上传归档）
+- **GitHub Releases 官方直链（最新 `ke-2.5.2`，推荐）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
+- **国内高速分流（蓝奏云 · 最新 `ke-2.5.2`）**：https://kein2.lanzouw.com/ivTh64l65kli（提取码：**`2222`**）  
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
 ### Android 正式签名加固版（持续维护主力版）
 
-| 文件名 | 适用设备 | 大小 | 下载入口 | MD5 校验 |
+| 文件名 | 适用设备 | 大小 | 直链下载 | MD5 校验 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Folio-ke-2.5.2-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 36.24 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `8C18B3B9EBE784E229FBCF8AEDEF8D3F` |
-| `Folio-ke-2.5.2-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 34.86 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `9D4A16306DDE3FD46F45B0CD5472313A` |
-| `Folio-ke-2.5.2-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 37.98 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `8D768051FBE2E19074936346B3D4CD9F` |
+| **`Folio-ke-2.5.2-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 36.24 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.5.2/Folio-ke-2.5.2-arm64-v8a-release.apk) | `8C18B3B9EBE784E229FBCF8AEDEF8D3F` |
+| `Folio-ke-2.5.2-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 34.86 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.5.2/Folio-ke-2.5.2-armeabi-v7a-release.apk) | `9D4A16306DDE3FD46F45B0CD5472313A` |
+| `Folio-ke-2.5.2-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 37.98 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.5.2/Folio-ke-2.5.2-x86_64-release.apk) | `8D768051FBE2E19074936346B3D4CD9F` |
 
 <details>
 <summary>查看 Android SHA-256 校验值</summary>

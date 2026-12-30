@@ -870,7 +870,7 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>Android 最新版 <strong><code>ke-2.5.2</code></strong> 支持 <a href="https://kein2.lanzouw.com/ivTh64l65kli" target="_blank" rel="noopener">蓝奏云高速分流</a>（提取码 <code>2222</code>）；历史归档见 <a href="https://github.com/keinyyyy/Software-Download/releases" target="_blank" rel="noopener">GitHub Releases</a>；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
+      <p>Android 最新版 <strong><code>ke-2.5.2</code></strong> 支持 <a href="https://kein2.lanzouw.com/ivTh64l65kli" target="_blank" rel="noopener">蓝奏云高速分流</a>（提取码 <code>2222</code>）及 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
       <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · <a href="#disclaimer">免责声明与版权说明</a> · 下载后可核对 MD5 / SHA-256 校验值以确保文件完整。</p>
       <p>本工具定位为本地优先的开源阅读器与文本排版工具，完全免费、零广告、零账号，不提供或存储任何版权内容；严禁篡改、重打包或二次倒卖。</p>
     </footer>
@@ -911,7 +911,7 @@
         version: "ke-2.5.2",
         buildInfo: "2.5.2+24 · 2026-12-30",
         tag: "folio-ke-2.5.2",
-        releasesUploaded: false, // 新版安装包已先上蓝奏云；待上传至 GitHub Releases folio-ke-2.5.2 后改为 true
+        releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.5.2，启用官方直链与 3 条备用加速线路
         icon: "folio/icon.png",
         heroImage: "folio/screenshots/41_vertical_classical_ke252.png",
         tagline: "本地优先 · 开放标准（EPUB / TXT / PDF / MOBI / RSS / WebDAV / OPML）· 零广告开源阅读器——断网也能安心精排、全文搜索与离线听书。第三方规则抓取与免费在线接口标为「尽力而为」，均配离线或备用方案。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
@@ -1477,7 +1477,7 @@
 
         <section class="section-card" id="downloads">
           <h2 class="section-title">下载安装包（Android 正式加固版）</h2>
-          <p class="section-sub">国内用户请直接使用上方<strong>蓝奏云高速分流</strong>（已同步最新 <code>${app.version}</code>，提取码 <code>${app.androidLanzou.code}</code>），下载后可核对下方三架构 MD5 / SHA-256 校验值。</p>
+          <p class="section-sub">国内用户推荐优先使用<strong>蓝奏云高速分流</strong>（已同步最新 <code>${app.version}</code>，提取码 <code>${app.androidLanzou.code}</code>），亦支持 GitHub Releases 官方直链或备用加速 1 / 2 / 3，下载后可核对 MD5 / SHA-256 校验值。</p>
           ${app.androidLanzou ? `
           <div class="apk-row recommended" style="margin-bottom:14px;">
             <div>
