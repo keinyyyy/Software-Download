@@ -1,6 +1,6 @@
 # 拾卷 · Folio
 
-![Version](https://img.shields.io/badge/version-ke--2.4.5-6B5B45)
+![Version](https://img.shields.io/badge/version-ke--2.5.2-6B5B45)
 ![Android](https://img.shields.io/badge/Android-正式签名加固版-3DDC84)
 ![iOS](https://img.shields.io/badge/iOS-ke--2.3.5%20最终纪念版-8A5A19)
 ![Ad-Free](https://img.shields.io/badge/纯净体验-零广告%20%C2%B7%20零账号-5C7C6B)
@@ -12,20 +12,19 @@
 - **公开下载页**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/iqxmu4kshsdg
-- **GitHub Releases（`folio-ke-2.4.5`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/ivTh64l65kli
+- **GitHub Releases（历史归档）**：https://github.com/keinyyyy/Software-Download/releases
 
 ---
 
-## `ke-2.4.5`（`2.4.5+19`）更新日志
+## `ke-2.5.2`（`2.5.2+24`）更新日志
 
-> 发布日期：2026-12-25 · 汇总自 `ke-2.3.6` 以来（`ke-2.3.7` ～ `ke-2.4.5`）的主要更新，可直接覆盖旧版正式签名版升级，不丢失书架与进度。
+> 发布日期：2026-12-30 · 汇总自 `ke-2.4.5` 以来（`ke-2.4.6` ～ `ke-2.5.2`）的主要更新，可直接覆盖旧版正式签名版升级，不丢失书架与进度。
 
-1. **零配置开箱体验 & 「工坊」重构（`ke-2.4.0` ～ `ke-2.4.5`）**：默认 4 栏底栏 `首页 | 书架 | 工坊 | 我的`（启动直达「书架」，支持收起为 3 栏），将需要自配 Key / 同步服务 / 正则规则的高级能力集中收纳至「工坊」；首次启动默认将两本随包公版典藏（《红楼梦》120 回、《Pride and Prejudice》61 章）加入书架并完成离线缓存（移出后不强行加回）；书架新增「笔记」虚拟板块；欢迎页精简为 3 屏零术语引导。
-2. **独立「AI 接口与模型预设」管理页（`ke-2.4.3` ～ `ke-2.4.4`）**：内置 15 家主流厂商预设与无限自定义 OpenAI 兼容 API（添加即直达详情配置页），支持 `GET /models` 自动获取模型、连接测试、Keystore 本地加密存储与新手配置教程；阅读器 `⋮` 菜单补回「AI 翻译本章 / 双语对照」入口，并统一伴读与规则医生的 AI 配置入口。
-3. **旧机适配、全应用「恢复默认」与剪贴板增强（`ke-2.4.1` ～ `ke-2.4.5`）**：修复 Android 9–14 异形屏阅读页顶部黑边，补齐浅/深底系统栏图标反色与安全区偏移，修复 9 处窄屏横向溢出；14 处可调面板全面配备「恢复默认」（听书与工坊支持撤销）；调试台与 AI 规则医生新增 `?` 详细说明书与异步 `mounted` 守卫；全应用统一补齐报错、日志、规则与 URL 的长按选中与一键复制/粘贴能力。
-4. **出版级排版、伴读与硬件生态（`ke-2.3.7`）**：新增古籍竖排（直书右翻）、行内脚注批注/首字下沉/章末印章、自适应昼夜色温、线香番茄钟、零剧透前情回顾与人物卡、多角色智能分声与听读逐句高亮、2 分钟播客简报、数字藏书阁统计长图、跨书 SRS 温故、墨水屏专项模式、2×2/4×2 双尺寸桌面小组件、漫画夜护眼/双面拆帧/智能切边、局域网网页端接力阅读器与 `.foliopack` 加密离线共享包。
-5. **可靠性与工程验证**：`flutter analyze` 0 问题，**246/246** 自动化测试全部通过。
+1. **Bento 书架、8 套主题焕新与一级「期刊」频道（`ke-2.4.6`）**：书架升级为 Bento 卡片布局（继续阅读卡 + 精装布面书封）；书城新增一级「期刊」RSS 频道；8 套主题重排（宣纸素雅 / 晴空薄荷 / 熟宣暖杏 / 海盐雾蓝 / 黑白素雅 / 星夜深炭 / A屏纯墨 / 墨水纯白）；自定义壁纸新增「原图直出」开关，四栏各自维护独立导航栈。
+2. **纸纹着色器、世界观图谱与原生 PDF/MOBI（`ke-2.4.7` ～ `ke-2.5.0`）**：接入 GPU 宣纸微纹理着色器（0–100%）、16 章预分页 LRU 缓存、3D 翻书转场与随行边注；上线零剧透世界观关系图谱 v2、随景自动配乐（切章淡入淡出）与真·离线通勤广播；新增零体积增量 Android 原生 PdfRenderer 阅读器与轻量 MOBI/AZW/AZW3 解析。
+3. **实时接力、加密共享包与全链路防 OOM（`ke-2.5.0` ～ `ke-2.5.1`）**：局域网五标签 Web 控制台接入 PWA + WebSocket 实时双向进度广播；升级 CRDT 双向增量同步、`.foliopack v2/v3`（210,000 次 PBKDF2 + AES-256-GCM AAD）与全量搬家 2.0；全面改为 SAF 64KB 分块流式导入导出，黑白素雅与 E-Ink 零彩色泄漏。
+4. **词组级简繁精转、三语国际化与听书识别（`ke-2.5.2`）**：升级词组级简繁转换引擎并与阅读器实时同步；完成简 / 繁 / 英 2200+ 对齐词条三语本地化与三语内置使用说明书（「我的」页直达实时切换）；听书新增自动中英识别切换语音，书架异常源支持一键查看换源，合并 PDF/TTS 阅读统计时长。
 
 ---
 
@@ -52,28 +51,28 @@
 
 ---
 
-## 下载安装包（`ke-2.4.5`）
+## 下载安装包（`ke-2.5.2`）
 
 **Android 正式版下载入口**：  
-- **GitHub Releases 官方直链（最新 `ke-2.4.5`，推荐）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.4.5（如需国内加速可打开[公开下载页](https://keinyyyy.github.io/Software-Download/)切换备用加速 1 / 2 / 3）
-- **国内高速分流（蓝奏云 · 最新 `ke-2.4.5`）**：https://kein2.lanzouw.com/iqxmu4kshsdg（提取码：**`2222`**）  
+- **国内高速分流（蓝奏云 · 最新 `ke-2.5.2`，推荐）**：https://kein2.lanzouw.com/ivTh64l65kli（提取码：**`2222`**）  
+- **GitHub Releases（历史归档）**：https://github.com/keinyyyy/Software-Download/releases（`folio-ke-2.5.2` 待上传归档）
 
 下载后可核对下方 MD5 / SHA-256 校验值确保文件完整。
 
 ### Android 正式签名加固版（持续维护主力版）
 
-| 文件名 | 适用设备 | 大小 | 直链下载 | MD5 校验 |
+| 文件名 | 适用设备 | 大小 | 下载入口 | MD5 校验 |
 | :--- | :--- | :---: | :---: | :--- |
-| **`Folio-ke-2.4.5-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 33.33 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.4.5/Folio-ke-2.4.5-arm64-v8a-release.apk) | `D2E6C3F898C15FA543DC35F1CB18A2B9` |
-| `Folio-ke-2.4.5-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 31.64 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.4.5/Folio-ke-2.4.5-armeabi-v7a-release.apk) | `C21430F9BBC34563305DC562906D50A5` |
-| `Folio-ke-2.4.5-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 34.94 MB | [下载 APK](https://github.com/keinyyyy/Software-Download/releases/download/folio-ke-2.4.5/Folio-ke-2.4.5-x86_64-release.apk) | `1CFDCD8E36F04228BBB29D7F813080FF` |
+| **`Folio-ke-2.5.2-arm64-v8a-release.apk`**（推荐） | 主流安卓手机（近 6 年绝大多数机型） | 36.24 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `8C18B3B9EBE784E229FBCF8AEDEF8D3F` |
+| `Folio-ke-2.5.2-armeabi-v7a-release.apk` | 较老的 32 位安卓手机 | 34.86 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `9D4A16306DDE3FD46F45B0CD5472313A` |
+| `Folio-ke-2.5.2-x86_64-release.apk` | 电脑安卓模拟器 / x86 平板 | 37.98 MB | [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) | `8D768051FBE2E19074936346B3D4CD9F` |
 
 <details>
 <summary>查看 Android SHA-256 校验值</summary>
 
-- `Folio-ke-2.4.5-arm64-v8a-release.apk`: `78FF06AD0A1FBC7E0AB779556CB5CCA3C8CCF85C0ACABD9F21D7DC9AA4FDD45C`
-- `Folio-ke-2.4.5-armeabi-v7a-release.apk`: `27362C4B6050BB4127788C9A592CF0EA96021E5ECCFA172C40348007977B8CAD`
-- `Folio-ke-2.4.5-x86_64-release.apk`: `A7495AAE9D2D8246A8DAD3DFFC173B85B4E055A251C90ADD1106D9AB3B959415`
+- `Folio-ke-2.5.2-arm64-v8a-release.apk`: `EF638A096335C83B81A0F2B695966C4D7E864A31D2CD220478FA142D47A3BA31`
+- `Folio-ke-2.5.2-armeabi-v7a-release.apk`: `57C431D9AB5B7735AA915CB03B6476DDEDD70F1CC85DCD0FFE46299C6A830E8D`
+- `Folio-ke-2.5.2-x86_64-release.apk`: `24F80D64654CDD6B678BE5BF8FFEB9C8B5C16CA8F254BCD2DD5FB48E29BD3FE6`
 
 </details>
 
@@ -149,56 +148,56 @@
 
 | 版本 | 时长 | 大小 | 在线观看 / 下载 |
 | :--- | :---: | :---: | :--- |
-| **精简快览版** | 30s | 2.7 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_30s.mp4) · [封面](videos/poster_ke245_30s.png) |
-| **标准讲解版** | 3m35s | 6.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_3m35s.mp4) · [封面](videos/poster_ke245_3m35s.png) |
-| **全功能完整版** | 6m34s | 11.8 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke245_6m34s.mp4) · [封面](videos/poster_ke245_6m34s.png) |
+| **精简快览版** | 30s | 2.5 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_30s.mp4) · [封面](videos/poster_ke252_30s.png) |
+| **标准讲解版** | 4m08s | 7.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_4m08s.mp4) · [封面](videos/poster_ke252_4m08s.png) |
+| **全功能完整版** | 6m50s | 12.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_6m50s.mp4) · [封面](videos/poster_ke252_6m50s.png) |
 
-> 全部视频已同步更新为 `ke-2.4.5` 实拍（**MP4 文件内均已嵌入专属竖版海报封面**），演示 3 屏欢迎引导、随包双典藏默认入架、真·古籍竖排、15 家主流 AI 预设、零剧透伴读、多角色听书、数字藏书阁报告、五标签 Web 接力阅读与 Legado 迁入。
+> 全部视频已同步更新为 `ke-2.5.2` 实拍（**MP4 文件内均已嵌入专属竖版海报封面**），演示新版 Bento 书架、8 套主题与 GPU 宣纸肌理、真·古籍竖排、词组级简繁精转、零剧透世界观关系图谱、随景自动配乐听书、简/繁/英三语界面与 PWA/WebSocket 实时网页接力阅读。
 
-![全功能完整版封面](videos/poster_ke245_6m34s.png)
+![全功能完整版封面](videos/poster_ke252_6m50s.png)
 
 ---
 
 ## 界面预览
 
-### `ke-2.4.5` 更新内容截图
+### `ke-2.5.2` 更新内容截图
 
-| 3 屏零术语欢迎引导 | 真·古籍竖排（朱砂句读） | 15 家主流 AI 接口预设 | 零剧透前情回顾与人物卡 |
+| 3 屏零术语欢迎引导 | 全新 Bento 书架 | 真·古籍竖排（朱砂句读） | 零剧透世界观关系图谱 |
 | :---: | :---: | :---: | :---: |
-| ![欢迎引导页](screenshots/01_welcome_ke245.png) | ![真古籍竖排](screenshots/41_vertical_classical_ke245.png) | ![AI 接口预设](screenshots/38_ai_config_ke245.png) | ![零剧透伴读卡](screenshots/43_companion_ke245.png) |
+| ![欢迎引导页](screenshots/01_welcome_ke252.png) | ![新版 Bento 书架](screenshots/07_bookshelf_ke252.png) | ![真古籍竖排](screenshots/41_vertical_classical_ke252.png) | ![世界观图谱](screenshots/46_world_graph_ke252.png) |
 
-| 默认入架双典藏 + 笔记 | 工坊中心 · 同步与迁入 | 数字藏书阁统计报告 | 微排版 / 墨水屏 / 线香 |
+| 8 套主题 + WCAG 检测 | GPU 宣纸肌理与壁纸 | 随景自动配乐听书 | 简 / 繁 / 英三语切换 |
 | :---: | :---: | :---: | :---: |
-| ![默认入架书架](screenshots/07_bookshelf.png) | ![工坊中心](screenshots/37_workshop_ke245.png) | ![阅读统计报告](screenshots/40_reading_stats_ke245.png) | ![纸书微排版](screenshots/25_immersion_modes_ke245.png) |
+| ![8 套主题](screenshots/22_appearance_themes_ke252.png) | ![宣纸肌理与壁纸](screenshots/22b_paper_wallpaper_ke252.png) | ![随景自动配乐](screenshots/19_audio_bgm_ke252.png) | ![三语切换](screenshots/45_language_ke252.png) |
 
-**五标签页电脑端 Web 控制台 & 网页端接力阅读器（每 15 秒回写手机进度）**
+**五标签页电脑端 Web 控制台 & 网页端接力阅读器（WebSocket 实时双向同步）**
 
-![五标签页电脑端 Web 控制台](screenshots/33_lan_web_console.png)
+![五标签页电脑端 Web 控制台](screenshots/33_lan_web_console_ke252.png)
 
-![网页端接力阅读器](screenshots/42_web_relay_reader_ke245.png)
+![网页端接力阅读器](screenshots/42_web_relay_reader_ke252.png)
 
 ### 更多核心界面
 
+| 一级「期刊」RSS 频道 | 零剧透伴读 & 随行边注 | 15 家主流 AI 接口预设 | 词组级简繁精转设置 |
+| :---: | :---: | :---: | :---: |
+| ![期刊 RSS](screenshots/05_rss_journal_ke252.png) | ![零剧透伴读](screenshots/43_companion_ke252.png) | ![AI 接口预设](screenshots/38_ai_config_ke245.png) | ![词组级简繁精转](screenshots/15_reader_settings_ke252.png) |
+
 | 免网盘双机 / 目录同步 | 自定义订阅管理 | FTS5 离线正文全文搜索 | 只读检查更新与版权 |
 | :---: | :---: | :---: | :---: |
-| ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) | ![只读检查更新](screenshots/36_profile_update_ke245.png) |
-
-| 纯净中文精排体验 | 宣纸风金句卡片 | 听书与伴读 BGM | 一键全量搬家 |
-| :---: | :---: | :---: | :---: |
-| ![纯净中文精排体验](screenshots/10_clean_reader.png) | ![宣纸风金句卡片](screenshots/18_quote_card.png) | ![听书与伴读 BGM](screenshots/19_audio_bgm.png) | ![一键全量搬家](screenshots/29_full_backup.png) |
+| ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) | ![只读检查更新](screenshots/36_profile_update_ke252.png) |
 
 ---
 
 ## 常见问题
 
 **1. Android 应该选哪个安装包？**  
-不确定机型时，直接下载 **`Folio-ke-2.4.5-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
+不确定机型时，直接下载 **`Folio-ke-2.5.2-arm64-v8a-release.apk`**（推荐）即可；极老的 32 位手机选 `armeabi-v7a`，模拟器/x86 平板选 `x86_64`。
 
 **2. 蓝奏云下载后文件后缀不对怎么办？**  
 部分手机浏览器可能会把文件名改成 `.apk.1`、`.ipa.1` 或打成 `.zip`。只需重命名去掉多余后缀（或先解压）即可正常安装 / 导入自签工具。
 
-**3. 从旧版升级到 `ke-2.4.5` 会丢书架吗？**  
-从 `ke-2.3.4` 等正式签名版升级可直接覆盖安装，数据完整保留；若之前安装的是签名不同的测试版（debug），请先在 **「我的 → 一键全量搬家」** 导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。
+**3. 从旧版升级到 `ke-2.5.2` 会丢书架吗？**  
+从 `ke-2.3.x` / `ke-2.4.x` / `ke-2.5.x` 等正式签名版升级可直接覆盖安装，数据完整保留；若之前安装的是签名不同的测试版（debug），请先在 **「我的 → 一键全量搬家」** 导出备份包 → 卸载旧版 → 安装正式版 → 导入恢复。
 
 **4. 换手机怎么迁移数据？**  
 在旧手机打开 **「我的 → 一键全量搬家」** 导出 `.zip` 备份包，传到新手机后同一页面导入即可（支持携带本地书、字体、封面与壁纸）。
