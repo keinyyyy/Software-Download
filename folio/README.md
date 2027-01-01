@@ -149,43 +149,43 @@
 
 | 版本 | 时长 | 大小 | 在线观看 / 下载 |
 | :--- | :---: | :---: | :--- |
-| **精简快览版** | 30s | 2.5 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_30s.mp4) · [封面](videos/poster_ke252_30s.png) |
-| **标准讲解版** | 4m08s | 7.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_4m08s.mp4) · [封面](videos/poster_ke252_4m08s.png) |
-| **全功能完整版** | 6m50s | 12.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke252_6m50s.mp4) · [封面](videos/poster_ke252_6m50s.png) |
+| **精简快览版** | 30s | 2.5 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke253_30s.mp4) · [封面](videos/poster_ke253_30s.png) |
+| **标准讲解版** | 4m37s | 8.2 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke253_4m37s.mp4) · [封面](videos/poster_ke253_4m37s.png) |
+| **全功能完整版** | 7m32s | 13.4 MB | [在线播放](https://keinyyyy.github.io/Software-Download/#videos) · [下载 MP4](videos/folio_ke253_7m32s.mp4) · [封面](videos/poster_ke253_7m32s.png) |
 
-> 全部视频已同步更新为 `ke-2.5.2` 实拍（**MP4 文件内均已嵌入专属竖版海报封面**），演示新版 Bento 书架、8 套主题与 GPU 宣纸肌理、真·古籍竖排、词组级简繁精转、零剧透世界观关系图谱、随景自动配乐听书、简/繁/英三语界面与 PWA/WebSocket 实时网页接力阅读。
+> 全部视频已同步更新为 `ke-2.5.3` 实拍（**MP4 文件内均已嵌入专属竖版海报封面**），重点演示新增「下载与缓存管理中心」、全局后台下载队列与坏章回退、不透明阅读引导、RSS 条件请求、通勤 TTS 并发预合成池、WebDAV 后台 Isolate 与全格式局域网传书。
 
-![全功能完整版封面](videos/poster_ke252_6m50s.png)
+![全功能完整版封面](videos/poster_ke253_7m32s.png)
 
 ---
 
 ## 界面预览
 
-### `ke-2.5.2` 更新内容截图
+### `ke-2.5.3` 更新内容截图
 
-| 3 屏零术语欢迎引导 | 全新 Bento 书架 | 真·古籍竖排（朱砂句读） | 零剧透世界观关系图谱 |
+| 3 屏零术语欢迎引导 | 新增：下载与缓存管理（存储） | 新增：全局后台下载队列 | 不透明阅读引导（零透底） |
 | :---: | :---: | :---: | :---: |
-| ![欢迎引导页](screenshots/01_welcome_ke252.png) | ![新版 Bento 书架](screenshots/07_bookshelf_ke252.png) | ![真古籍竖排](screenshots/41_vertical_classical_ke252.png) | ![世界观图谱](screenshots/46_world_graph_ke252.png) |
+| ![欢迎引导页](screenshots/01_welcome_ke253.png) | ![下载与缓存管理存储](screenshots/48_cache_storage_ke253.png) | ![下载队列](screenshots/47_cache_queue_ke253.png) | ![不透明阅读引导](screenshots/50_reader_guide_2_ke253.png) |
 
-| 8 套主题 + WCAG 检测 | GPU 宣纸肌理与壁纸 | 随景自动配乐听书 | 简 / 繁 / 英三语切换 |
+| 高对比手势热区引导 | 「我的」页（新增缓存管理） | 真·古籍竖排（朱砂句读） | 全新 Bento 书架 |
 | :---: | :---: | :---: | :---: |
-| ![8 套主题](screenshots/22_appearance_themes_ke252.png) | ![宣纸肌理与壁纸](screenshots/22b_paper_wallpaper_ke252.png) | ![随景自动配乐](screenshots/19_audio_bgm_ke252.png) | ![三语切换](screenshots/45_language_ke252.png) |
+| ![手势热区引导](screenshots/49_reader_guide_1_ke253.png) | ![我的页面](screenshots/21_profile_ke253.png) | ![真古籍竖排](screenshots/41_vertical_classical_ke252.png) | ![新版 Bento 书架](screenshots/07_bookshelf_ke252.png) |
 
-**五标签页电脑端 Web 控制台 & 网页端接力阅读器（WebSocket 实时双向同步）**
+**五标签页电脑端 Web 控制台（支持全格式拖拽上传）& 网页端接力阅读器（WebSocket 实时双向同步）**
 
-![五标签页电脑端 Web 控制台](screenshots/33_lan_web_console_ke252.png)
+![五标签页电脑端 Web 控制台](screenshots/33_lan_web_console_ke253.png)
 
 ![网页端接力阅读器](screenshots/42_web_relay_reader_ke252.png)
 
 ### 更多核心界面
 
-| 一级「期刊」RSS 频道 | 零剧透伴读 & 随行边注 | 15 家主流 AI 接口预设 | 词组级简繁精转设置 |
+| 零剧透世界观关系图谱 | 8 套主题 + WCAG 检测 | 随景自动配乐听书 | 简 / 繁 / 英三语切换 |
 | :---: | :---: | :---: | :---: |
-| ![期刊 RSS](screenshots/05_rss_journal_ke252.png) | ![零剧透伴读](screenshots/43_companion_ke252.png) | ![AI 接口预设](screenshots/38_ai_config_ke245.png) | ![词组级简繁精转](screenshots/15_reader_settings_ke252.png) |
+| ![世界观图谱](screenshots/46_world_graph_ke252.png) | ![8 套主题](screenshots/22_appearance_themes_ke252.png) | ![随景自动配乐](screenshots/19_audio_bgm_ke252.png) | ![三语切换](screenshots/45_language_ke252.png) |
 
 | 免网盘双机 / 目录同步 | 自定义订阅管理 | FTS5 离线正文全文搜索 | 只读检查更新与版权 |
 | :---: | :---: | :---: | :---: |
-| ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) | ![只读检查更新](screenshots/36_profile_update_ke252.png) |
+| ![免网盘双机目录同步](screenshots/30_sync_lan_dir_ke236.png) | ![自定义订阅管理](screenshots/34_source_sub_ke236.png) | ![FTS5 离线正文全文搜索](screenshots/35_fts5_search_ke236.png) | ![只读检查更新](screenshots/36_profile_update_ke253.png) |
 
 ---
 
