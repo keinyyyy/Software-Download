@@ -870,7 +870,7 @@
     <main id="appRoot"></main>
 
     <footer>
-      <p>Android 最新版 <strong><code>ke-2.5.2</code></strong> 支持 <a href="https://kein2.lanzouw.com/ivTh64l65kli" target="_blank" rel="noopener">蓝奏云高速分流</a>（提取码 <code>2222</code>）及 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
+      <p>Android 最新版 <strong><code>ke-2.5.3</code></strong> 支持 <a href="https://kein2.lanzouw.com/izXCb4lh5nfg" target="_blank" rel="noopener">蓝奏云高速分流</a>（提取码 <code>2222</code>）及 <a href="https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.3" target="_blank" rel="noopener">GitHub Releases</a> 直链 / 备用加速；iOS 最终纪念版另在下方专栏提供专属蓝奏云链接。</p>
       <p>仓库说明页见 <a href="https://github.com/keinyyyy/Software-Download/tree/main/folio" target="_blank" rel="noopener">folio/README.md</a> · <a href="#disclaimer">免责声明与版权说明</a> · 下载后可核对 MD5 / SHA-256 校验值以确保文件完整。</p>
       <p>本工具定位为本地优先的开源阅读器与文本排版工具，完全免费、零广告、零账号，不提供或存储任何版权内容；严禁篡改、重打包或二次倒卖。</p>
     </footer>
@@ -908,10 +908,10 @@
       {
         id: "folio",
         name: "拾卷 · Folio",
-        version: "ke-2.5.2",
-        buildInfo: "2.5.2+24 · 2026-12-30",
-        tag: "folio-ke-2.5.2",
-        releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.5.2，启用官方直链与 3 条备用加速线路
+        version: "ke-2.5.3",
+        buildInfo: "2.5.3+25 · 2027-01-01",
+        tag: "folio-ke-2.5.3",
+        releasesUploaded: true, // 已上传至 GitHub Releases folio-ke-2.5.3，启用官方直链与 3 条备用加速线路
         icon: "folio/icon.png",
         heroImage: "folio/screenshots/41_vertical_classical_ke252.png",
         tagline: "本地优先 · 开放标准（EPUB / TXT / PDF / MOBI / RSS / WebDAV / OPML）· 零广告开源阅读器——断网也能安心精排、全文搜索与离线听书。第三方规则抓取与免费在线接口标为「尽力而为」，均配离线或备用方案。Android 为持续维护主力版，iOS 同步提供 ke-2.3.5 最终纪念版（无签名 IPA）。",
@@ -924,43 +924,43 @@
         readmeUrl: "https://github.com/keinyyyy/Software-Download/tree/main/folio",
         androidLanzou: {
           label: "蓝奏云高速下载（推荐）",
-          url: "https://kein2.lanzouw.com/ivTh64l65kli",
+          url: "https://kein2.lanzouw.com/izXCb4lh5nfg",
           code: "2222",
-          note: "国内不限速直下最新 ke-2.5.2（如遇下载后缀变为 .apk.1 或 .zip，去掉多余后缀/解压后安装）"
+          note: "国内不限速直下最新 ke-2.5.3（如遇下载后缀变为 .apk.1 或 .zip，去掉多余后缀/解压后安装）"
         },
         changelog: [
-          { title: "Bento 书架、8 套主题焕新与一级「期刊」频道（ke-2.4.6）", body: "书架升级为 Bento 卡片布局（继续阅读卡 + 精装布面书封）；书城新增一级「期刊」RSS 频道；8 套主题重排（宣纸素雅 / 晴空薄荷 / 熟宣暖杏 / 海盐雾蓝 / 黑白素雅 / 星夜深炭 / A屏纯墨 / 墨水纯白）；自定义壁纸新增「原图直出」开关，四栏各自维护独立导航栈。" },
-          { title: "纸纹着色器、世界观图谱与原生 PDF/MOBI（ke-2.4.7～2.5.0）", body: "接入 GPU 宣纸微纹理着色器（0–100% 强度）、16 章预分页 LRU 缓存、3D 翻书转场与随行边注；上线零剧透世界观关系图谱 v2（复姓/外文译名/滑窗共现/首次登场原句）、随景自动配乐（切章淡入淡出）与真·离线通勤广播；新增零体积增量 Android 原生 PdfRenderer 阅读器与轻量 MOBI/AZW/AZW3 解析。" },
-          { title: "实时接力、加密共享包与全链路防 OOM（ke-2.5.0～2.5.1）", body: "局域网五标签 Web 控制台接入 PWA + WebSocket 实时双向进度广播；升级 CRDT 双向增量同步、.foliopack v2/v3（210,000 次 PBKDF2 + AES-256-GCM AAD）与全量搬家 2.0；全面改为 SAF 64KB 分块流式导入导出，清零硬编码主题色，黑白素雅与 E-Ink 零彩色泄漏。" },
-          { title: "词组级简繁精转、三语国际化与听书识别（ke-2.5.2）", body: "升级词组级简繁转换引擎并与阅读器实时同步；完成简 / 繁 / 英 2200+ 对齐词条三语本地化与三语内置使用说明书（「我的」页直达实时切换）；听书新增自动中英识别切换语音，书架异常源支持一键查看换源，合并 PDF/TTS 阅读统计时长。" },
+          { title: "书源体检与离线缓存体系重构（ke-2.5.3）", body: "新增坏章/防盗章识别、单章多源回退、全局下载管理器、缓存前预检、坏章标记与 Android dataSync 前台下载通知；缓存管理页升级单条 SQL 聚合统计与状态筛选。" },
+          { title: "全链路数据安全与同步修复（ke-2.5.3）", body: "修复 WebDAV 双向同步覆盖远端书源/规则/分组/设置与哈希幂等问题；书架清理自动保护本地书/PDF 正文，移出书架补二次确认并彻底清理本地托管副本；本地导入改文件内容指纹避免重复导入。" },
+          { title: "阅读器、听书与设置搜索深度优化（ke-2.5.3）", body: "修复小说换源同步章节、滚屏切章回顶、目录索引错位、听书高亮合并与阅读引导卡片透字；修复漫画浅色主题提示色、单页重试/降采样与条漫退出补存进度；统一 PDF/漫画/听书/小说路由分发，补全设置搜索 23 项三语本地化（2402 键全对齐）与「字号/深色/浅色/翻页/字体」关键词命中。" },
+          { title: "词组级简繁精转、三语国际化与听书识别（ke-2.5.2）", body: "升级词组级简繁转换引擎并与阅读器实时同步；完成简 / 繁 / 英三语本地化与内置使用说明书（「我的」页直达实时切换）；听书新增自动中英识别切换语音，合并 PDF/TTS 阅读统计时长。" },
           { title: "升级说明", body: "可从 ke-2.3.x / ke-2.4.x / ke-2.5.x 正式签名版直接覆盖升级，完整保留书架、笔记与阅读进度。" }
         ],
         apks: [
           {
             arch: "arm64-v8a",
-            file: "Folio-ke-2.5.2-arm64-v8a-release.apk",
-            size: "36.24 MB",
+            file: "Folio-ke-2.5.3-arm64-v8a-release.apk",
+            size: "36.22 MB",
             desc: "主流安卓手机首选（近 6 年绝大多数机型）",
-            md5: "8C18B3B9EBE784E229FBCF8AEDEF8D3F",
-            sha256: "EF638A096335C83B81A0F2B695966C4D7E864A31D2CD220478FA142D47A3BA31",
+            md5: "CFB7C978B12DC63F5B9557ED9F24DCFD",
+            sha256: "68724281D08CA2819EAB4DDFE1AF369D92B85B503BF6B116275861BDFBA17088",
             recommended: true
           },
           {
             arch: "armeabi-v7a",
-            file: "Folio-ke-2.5.2-armeabi-v7a-release.apk",
-            size: "34.86 MB",
+            file: "Folio-ke-2.5.3-armeabi-v7a-release.apk",
+            size: "34.88 MB",
             desc: "较老的 32 位安卓手机",
-            md5: "9D4A16306DDE3FD46F45B0CD5472313A",
-            sha256: "57C431D9AB5B7735AA915CB03B6476DDEDD70F1CC85DCD0FFE46299C6A830E8D",
+            md5: "6192627941AF8435F2B97B237635BA6B",
+            sha256: "F8C551CBBEC0E013AC032A28DB0CE49F9029AAE114DFFD2CF0519D9A2687EBB4",
             recommended: false
           },
           {
             arch: "x86_64",
-            file: "Folio-ke-2.5.2-x86_64-release.apk",
-            size: "37.98 MB",
+            file: "Folio-ke-2.5.3-x86_64-release.apk",
+            size: "37.96 MB",
             desc: "电脑安卓模拟器 / x86 平板",
-            md5: "8D768051FBE2E19074936346B3D4CD9F",
-            sha256: "24F80D64654CDD6B678BE5BF8FFEB9C8B5C16CA8F254BCD2DD5FB48E29BD3FE6",
+            md5: "9579C022BE488F4C58EA8C9F9F34AF07",
+            sha256: "D4138A42A7A97340663B49806D658CEF1C282EDA46C36B629EAFD20586398F6B",
             recommended: false
           }
         ],

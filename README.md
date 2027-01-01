@@ -7,8 +7,8 @@
 - **公开下载页（推荐）**：https://keinyyyy.github.io/Software-Download/
 - **演示视频直达**：https://keinyyyy.github.io/Software-Download/#videos
 - **仓库介绍页**：https://github.com/keinyyyy/Software-Download/tree/main/folio
-- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/ivTh64l65kli
-- **GitHub Releases（`folio-ke-2.5.2`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2
+- **Android 正式版蓝奏云下载（提取码 `2222`）**：https://kein2.lanzouw.com/izXCb4lh5nfg
+- **GitHub Releases（`folio-ke-2.5.3`）**：https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.3
 
 ---
 
@@ -16,14 +16,14 @@
 
 | 软件 | 简介 | 当前版本 | 平台 | 说明与下载 |
 | :--- | :--- | :---: | :---: | :--- |
-| **[拾卷 · Folio](folio/)** | 本地优先的开源阅读器与文本排版工具（本地电子书 · 中文精排 · TTS 听书 · RSS 订阅） | `ke-2.5.2` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.2) · [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/ivTh64l65kli) |
+| **[拾卷 · Folio](folio/)** | 本地优先的开源阅读器与文本排版工具（本地电子书 · 中文精排 · TTS 听书 · RSS 订阅） | `ke-2.5.3` | Android 正式版<br>iOS 最终纪念版 (`ke-2.3.5`) | [详情介绍](folio/) · [GitHub Releases](https://github.com/keinyyyy/Software-Download/releases/tag/folio-ke-2.5.3) · [蓝奏云（密码 `2222`）](https://kein2.lanzouw.com/izXCb4lh5nfg) |
 
 ---
 
 ## 快速选包说明
 
-1. **Android 主流手机**：优先下载 **`Folio-ke-2.5.2-arm64-v8a-release.apk`**（推荐）。
-2. **Android 老旧 32 位手机**：下载 **`Folio-ke-2.5.2-armeabi-v7a-release.apk`**；电脑模拟器或 x86 平板选择 **`Folio-ke-2.5.2-x86_64-release.apk`**。
+1. **Android 主流手机**：优先下载 **`Folio-ke-2.5.3-arm64-v8a-release.apk`**（推荐）。
+2. **Android 老旧 32 位手机**：下载 **`Folio-ke-2.5.3-armeabi-v7a-release.apk`**；电脑模拟器或 x86 平板选择 **`Folio-ke-2.5.3-x86_64-release.apk`**。
 3. **iOS 最终纪念版**：下载 **`Folio-ke-2.3.5-ios-unsigned.ipa`**（无签名安装包，需自行签名或通过 TrollStore 安装；详见 [folio/README.md](folio/README.md#ios-最终纪念版下载与安装说明)）。
 4. 所有安装包均为官方校验版本，下载后建议核对详情页公布的 **MD5 / SHA-256** 校验值以确保文件完整。
 
